@@ -1,0 +1,142 @@
+{
+  "id": "211c59f6-b445-8088-8009-04c031a955c2",
+  "name": "External pedal confirmation \/ Label",
+  "type": "text",
+  "x": 4460,
+  "y": 56956,
+  "width": 535,
+  "height": 42,
+  "rotation": 0,
+  "selrect": {
+    "x": 4460,
+    "y": 56956,
+    "width": 535,
+    "height": 42,
+    "x1": 4460,
+    "y1": 56956,
+    "x2": 4995,
+    "y2": 56998
+  },
+  "points": [
+    {
+      "x": 4460,
+      "y": 56956
+    },
+    {
+      "x": 4995,
+      "y": 56956
+    },
+    {
+      "x": 4995,
+      "y": 56998
+    },
+    {
+      "x": 4460,
+      "y": 56998
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "211c59f6-b445-8088-8009-04c031a925fd",
+  "frameId": "211c59f6-b445-8088-8009-04c031a925fd",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.1053",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.1053",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "38",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#c4cdde",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "External pedal \u00b7 multiple targets"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "38",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#c4cdde",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "pageId": "6da07bc4-5eef-8034-8008-dc503d2ad35f",
+  "positionData": [
+    {
+      "x": 4460,
+      "y": 56998.5,
+      "width": 534.3333129882812,
+      "height": 43,
+      "x1": 0,
+      "y1": -0.5,
+      "x2": 534.3333129882812,
+      "y2": 42.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "38px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#c4cdde",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "External pedal \u00b7 multiple targets"
+    }
+  ]
+}

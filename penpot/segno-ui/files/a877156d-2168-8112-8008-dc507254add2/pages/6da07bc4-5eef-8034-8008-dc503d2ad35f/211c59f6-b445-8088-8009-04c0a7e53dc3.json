@@ -1,0 +1,143 @@
+{
+  "id": "211c59f6-b445-8088-8009-04c0a7e53dc3",
+  "name": "Summary \u00b7 same event",
+  "type": "text",
+  "x": 5136,
+  "y": 57672,
+  "width": 608,
+  "height": 36,
+  "rotation": 0,
+  "selrect": {
+    "x": 5136,
+    "y": 57672,
+    "width": 608,
+    "height": 36,
+    "x1": 5136,
+    "y1": 57672,
+    "x2": 5744,
+    "y2": 57708
+  },
+  "points": [
+    {
+      "x": 5136,
+      "y": 57672
+    },
+    {
+      "x": 5744,
+      "y": 57672
+    },
+    {
+      "x": 5744,
+      "y": 57708
+    },
+    {
+      "x": 5136,
+      "y": 57708
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "211c59f6-b445-8088-8009-04c09440db25",
+  "frameId": "211c59f6-b445-8088-8009-04c09440db25",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-700",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#f3f4f7",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "New session \u00b7 4 targets changed"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-700",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#f3f4f7",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 5136,
+      "y": 57704.55000305176,
+      "width": 434.04998779296875,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 1.0500030517578125,
+      "x2": 434.04998779296875,
+      "y2": 32.55000305175781,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "700",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#f3f4f7",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "New session \u00b7 4 targets changed"
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc503d2ad35f"
+}
