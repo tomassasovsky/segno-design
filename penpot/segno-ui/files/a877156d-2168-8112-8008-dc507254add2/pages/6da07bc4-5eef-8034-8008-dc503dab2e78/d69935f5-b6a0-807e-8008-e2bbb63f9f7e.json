@@ -85,7 +85,7 @@
                   }
                 ],
                 "fontFamily": "Inter",
-                "text": "Restarting shows only while a staged update installs during the restart, and always names it: \"Installing Segno <version>\" (owner, 2026-11-02, #1553). A plain restart shows no face: both screens show the plain dark field until the boot splash (see Restart \u00b7 no update). A screen shows only when it tells the player something: the console coming back on a new version is news, a plain restart is not. No restart icon on the main screen's Restarting view (owner, 2026-11-02, #1543): the headline and its sub lines carry it. The sub lines are the saved session with its time, then the version that installs. The 7\" readout keeps the restart icon with \"Restarting\", and shows no Segno logo."
+                "text": "Restarting shows only while a staged update installs during the restart, and always names it: \"Installing Segno <version>\" (owner, 2026-11-02, #1553). A plain restart shows no face: both screens show the plain dark field until the boot splash (see Restart \u00b7 no update). A screen shows only when it tells the player something: the console coming back on a new version is news, a plain restart is not. No restart icon on the main screen's Restarting view (owner, 2026-11-02, #1543): the headline and its sub lines carry it. The sub lines are the saved session with its time, then the version that installs. The 7\" readout shows a progress ring with \"Restarting\", and shows no Segno logo. The ring is the accent on the surface line, and its stroke is one twenty-eighth of the 96-unit slot (owner, 2026-11-30)."
               }
             ],
             "textTransform": "none",
@@ -166,11 +166,11 @@
     {
       "x": 9972,
       "y": 66749.75,
-      "width": 630.9000244140625,
+      "width": 1353.9166259765625,
       "height": 16.5,
       "x1": 0,
       "y1": 37.25,
-      "x2": 630.9000244140625,
+      "x2": 1353.9166259765625,
       "y2": 53.75,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -186,7 +186,7 @@
       ],
       "direction": "ltr",
       "fontFamily": "Inter",
-      "text": "version that installs. The 7\" readout keeps the restart icon with \"Restarting\", and shows no Segno logo."
+      "text": "version that installs. The 7\" readout shows a progress ring with \"Restarting\", and shows no Segno logo. The ring is the accent on the surface line, and its stroke is one twenty-eighth of the 96-unit slot (owner, 2026-11-30)."
     }
   ],
   "pageId": "6da07bc4-5eef-8034-8008-dc503dab2e78"

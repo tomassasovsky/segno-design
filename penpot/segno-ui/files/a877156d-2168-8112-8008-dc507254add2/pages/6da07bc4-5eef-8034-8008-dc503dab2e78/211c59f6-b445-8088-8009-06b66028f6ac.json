@@ -1,7 +1,7 @@
 {
-  "id": "d69935f5-b6a0-807e-8008-e2ba0a6ccf48",
-  "name": "base-background",
-  "type": "rect",
+  "id": "211c59f6-b445-8088-8009-06b66028f6ac",
+  "name": "track",
+  "type": "circle",
   "x": 12420,
   "y": 65803.5,
   "width": 96,
@@ -51,33 +51,22 @@
     "e": 0.0,
     "f": 0.0
   },
-  "parentId": "d69935f5-b6a0-807e-8008-e2ba0a6af6f7",
-  "frameId": "d69935f5-b6a0-807e-8008-e2ba0a421589",
+  "parentId": "211c59f6-b445-8088-8009-06b66028f6ab",
+  "frameId": "211c59f6-b445-8088-8009-06b66028f6ab",
   "flipX": null,
   "flipY": null,
-  "svgAttrs": {
-    "fill": "none",
-    "id": "base-background"
-  },
-  "r2": 0,
   "proportionLock": false,
-  "pageId": "6da07bc4-5eef-8034-8008-dc503dab2e78",
-  "r3": 0,
-  "r1": 0,
-  "hidden": true,
-  "svgViewbox": {
-    "x": 0,
-    "y": 0,
-    "width": 24,
-    "height": 24,
-    "x1": 0,
-    "y1": 0,
-    "x2": 24,
-    "y2": 24
-  },
-  "svgDefs": {},
-  "strokes": [],
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "strokes": [
+    {
+      "strokeColor": "#2a2a2e",
+      "strokeOpacity": 1,
+      "strokeAlignment": "inner",
+      "strokeWidth": 3.4285714285714284
+    }
+  ],
   "proportion": 1,
-  "r4": 0,
-  "fills": []
+  "fills": [],
+  "pageId": "6da07bc4-5eef-8034-8008-dc503dab2e78"
 }
