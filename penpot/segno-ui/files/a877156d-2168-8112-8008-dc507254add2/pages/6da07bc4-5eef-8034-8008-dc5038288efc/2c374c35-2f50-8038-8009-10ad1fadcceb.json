@@ -1,0 +1,381 @@
+{
+  "id": "2c374c35-2f50-8038-8009-10ad1fadcceb",
+  "name": "c \/ EQ frequency ranges (SEG-129)",
+  "type": "text",
+  "x": 10980,
+  "y": 3740,
+  "width": 1840,
+  "height": 236,
+  "rotation": 0,
+  "selrect": {
+    "x": 10980,
+    "y": 3740,
+    "width": 1840,
+    "height": 236,
+    "x1": 10980,
+    "y1": 3740,
+    "x2": 12820,
+    "y2": 3976
+  },
+  "points": [
+    {
+      "x": 10980,
+      "y": 3740
+    },
+    {
+      "x": 12820,
+      "y": 3740
+    },
+    {
+      "x": 12820,
+      "y": 3976
+    },
+    {
+      "x": 10980,
+      "y": 3976
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "e26a5a68-b621-4dce-aa59-e300905ee295",
+  "frameId": "e26a5a68-b621-4dce-aa59-e300905ee295",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-height",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "c\/ EQ frequency ranges (SEG-129, SEG-133)"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": ""
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "The EQ's rows are the Looper X's own controls. Lo mid freq, and the Drum Rack's Mid freq (the same band), span 40 Hz to 8.0 kHz; Hi mid freq spans 120 Hz to 16.0 kHz. Both were 20 Hz to 20.0 kHz. The Parametric EQ's single band (Dub, Lo-Fi and Rhythmic racks) is the high-mid band, as on the Looper X, so its Mid freq spans 120 Hz to 16.0 kHz. The readings are unchanged; each slider sits where that frequency falls on the new range. In the Drum Rack's shelves layout, Low and High still read \u00b118 dB and Q 0.4 to 10, as the Looper X shows them, and apply \u00b112 dB and Q 0.4 to 2, as the Looper X's shelves do."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 10980,
+      "y": 3772.550003051758,
+      "width": 566.433349609375,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 1.0500030517578125,
+      "x2": 566.433349609375,
+      "y2": 32.55000305175781,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "c\/ EQ frequency ranges (SEG-129, SEG-133)"
+    },
+    {
+      "x": 10980,
+      "y": 3806.1499938964844,
+      "width": 7.7833404541015625,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 34.649993896484375,
+      "x2": 7.7833404541015625,
+      "y2": 66.14999389648438,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "\u00a0"
+    },
+    {
+      "x": 10980,
+      "y": 3839.75,
+      "width": 1785.2333984375,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 68.25,
+      "x2": 1785.2333984375,
+      "y2": 99.75,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "The EQ's rows are the Looper X's own controls. Lo mid freq, and the Drum Rack's Mid freq (the same band), span 40 Hz to 8.0 kHz; Hi mid freq "
+    },
+    {
+      "x": 10980,
+      "y": 3873.3500061035156,
+      "width": 1804.13330078125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 101.85000610351562,
+      "x2": 1804.13330078125,
+      "y2": 133.35000610351562,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "spans 120 Hz to 16.0 kHz. Both were 20 Hz to 20.0 kHz. The Parametric EQ's single band (Dub, Lo-Fi and Rhythmic racks) is the high-mid band, "
+    },
+    {
+      "x": 10980,
+      "y": 3906.949996948242,
+      "width": 1808.300048828125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 135.4499969482422,
+      "x2": 1808.300048828125,
+      "y2": 166.9499969482422,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "as on the Looper X, so its Mid freq spans 120 Hz to 16.0 kHz. The readings are unchanged; each slider sits where that frequency falls on the new "
+    },
+    {
+      "x": 10980,
+      "y": 3940.550003051758,
+      "width": 1800.88330078125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 169.0500030517578,
+      "x2": 1800.88330078125,
+      "y2": 200.5500030517578,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "range. In the Drum Rack's shelves layout, Low and High still read \u00b118 dB and Q 0.4 to 10, as the Looper X shows them, and apply \u00b112 dB and Q "
+    },
+    {
+      "x": 10980,
+      "y": 3974.1499938964844,
+      "width": 475.3833312988281,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 202.64999389648438,
+      "x2": 475.3833312988281,
+      "y2": 234.14999389648438,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "0.4 to 2, as the Looper X's shelves do."
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc5038288efc"
+}
