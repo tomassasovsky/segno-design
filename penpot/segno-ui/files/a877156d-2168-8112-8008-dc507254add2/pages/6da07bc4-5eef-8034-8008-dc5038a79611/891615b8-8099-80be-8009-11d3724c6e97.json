@@ -1,0 +1,312 @@
+{
+  "id": "891615b8-8099-80be-8009-11d3724c6e97",
+  "name": "c \/ Controls on a built-in pedal run in FX mode only \u00b7 decision 4",
+  "type": "text",
+  "x": 10980,
+  "y": 25161,
+  "width": 1840,
+  "height": 173,
+  "rotation": 0,
+  "selrect": {
+    "x": 10980,
+    "y": 25161,
+    "width": 1840,
+    "height": 173,
+    "x1": 10980,
+    "y1": 25161,
+    "x2": 12820,
+    "y2": 25334
+  },
+  "points": [
+    {
+      "x": 10980,
+      "y": 25161
+    },
+    {
+      "x": 12820,
+      "y": 25161
+    },
+    {
+      "x": 12820,
+      "y": 25334
+    },
+    {
+      "x": 10980,
+      "y": 25334
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "72bdd679-3afe-4c43-a3fc-144e3f0489f1",
+  "frameId": "72bdd679-3afe-4c43-a3fc-144e3f0489f1",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-height",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "24",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "c\/ Controls on a built-in pedal run in FX mode only \u00b7 decision 4"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "24",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "24",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "A built-in pedal keeps Press, Hold and its two colours. Those are what it does in Custom mode, and in Custom mode it runs its Press or its Hold and nothing else. Its Controls list (activations and parameter values, each with a condition) runs in FX mode only, so its heading reads \"Controls \u00b7 FX mode \u00b7 N\". A jack\u2019s Controls run in every mode, so a jack\u2019s heading reads \"Controls \u00b7 N\" and its sub line reads \"Every mode\". Each track pedal starts with one control, \"TRACK n \u00b7 Every effect \u00b7 On\", which is what a track pedal does in FX mode today. The grid has three columns and three rows; with more than nine controls the ninth place reads \"N more\" and pages the grid (frame 10). The Controls heading, Add control and the tiles on a built-in pedal ship with Part 5. Before Part 5 that space is empty: no heading and no grid."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "24",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 10980,
+      "y": 25188.5,
+      "width": 661.6796875,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 1,
+      "x2": 661.6796875,
+      "y2": 27.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "c\/ Controls on a built-in pedal run in FX mode only \u00b7 decision 4"
+    },
+    {
+      "x": 10980,
+      "y": 25217.296875,
+      "width": 1749.75,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 29.796875,
+      "x2": 1749.75,
+      "y2": 56.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "A built-in pedal keeps Press, Hold and its two colours. Those are what it does in Custom mode, and in Custom mode it runs its Press or its Hold and nothing else. Its "
+    },
+    {
+      "x": 10980,
+      "y": 25246.09375,
+      "width": 1795.6328125,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 58.59375,
+      "x2": 1795.6328125,
+      "y2": 85.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Controls list (activations and parameter values, each with a condition) runs in FX mode only, so its heading reads \"Controls \u00b7 FX mode \u00b7 N\". A jack\u2019s Controls run in every "
+    },
+    {
+      "x": 10980,
+      "y": 25274.890625,
+      "width": 1828.375,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 87.390625,
+      "x2": 1828.375,
+      "y2": 113.890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "mode, so a jack\u2019s heading reads \"Controls \u00b7 N\" and its sub line reads \"Every mode\". Each track pedal starts with one control, \"TRACK n \u00b7 Every effect \u00b7 On\", which is what a "
+    },
+    {
+      "x": 10980,
+      "y": 25303.6875,
+      "width": 1819.3515625,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 116.1875,
+      "x2": 1819.3515625,
+      "y2": 142.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "track pedal does in FX mode today. The grid has three columns and three rows; with more than nine controls the ninth place reads \"N more\" and pages the grid (frame 10). "
+    },
+    {
+      "x": 10980,
+      "y": 25332.484375,
+      "width": 1499.59375,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 144.984375,
+      "x2": 1499.59375,
+      "y2": 171.484375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "The Controls heading, Add control and the tiles on a built-in pedal ship with Part 5. Before Part 5 that space is empty: no heading and no grid."
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc5038a79611"
+}

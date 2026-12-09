@@ -1,0 +1,143 @@
+{
+  "id": "891615b8-8099-80be-8009-11d2d580ee17",
+  "name": "Screen label \/ Clear custom assignments \/ Dialog",
+  "type": "text",
+  "x": 6820,
+  "y": 15872,
+  "width": 495,
+  "height": 39,
+  "rotation": 0,
+  "selrect": {
+    "x": 6820,
+    "y": 15872,
+    "width": 495,
+    "height": 39,
+    "x1": 6820,
+    "y1": 15872,
+    "x2": 7315,
+    "y2": 15911
+  },
+  "points": [
+    {
+      "x": 6820,
+      "y": 15872
+    },
+    {
+      "x": 7315,
+      "y": 15872
+    },
+    {
+      "x": 7315,
+      "y": 15911
+    },
+    {
+      "x": 6820,
+      "y": 15911
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "891615b8-8099-80be-8009-11d2d56347b0",
+  "frameId": "891615b8-8099-80be-8009-11d2d56347b0",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "32",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#c7cdd6",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Clear custom assignments \/ Dialog"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "32",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#c7cdd6",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 6820,
+      "y": 15909,
+      "width": 494.421875,
+      "height": 36,
+      "x1": 0,
+      "y1": 1,
+      "x2": 494.421875,
+      "y2": 37,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "32px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#c7cdd6",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Clear custom assignments \/ Dialog"
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc5038a79611"
+}
