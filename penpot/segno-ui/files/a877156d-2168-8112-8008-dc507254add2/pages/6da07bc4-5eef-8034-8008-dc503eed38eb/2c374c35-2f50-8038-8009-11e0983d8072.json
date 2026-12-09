@@ -1,0 +1,143 @@
+{
+  "id": "2c374c35-2f50-8038-8009-11e0983d8072",
+  "name": "edit hint",
+  "type": "text",
+  "x": 2409,
+  "y": 107417,
+  "width": 1782,
+  "height": 24,
+  "rotation": 0,
+  "selrect": {
+    "x": 2409,
+    "y": 107417,
+    "width": 1782,
+    "height": 24,
+    "x1": 2409,
+    "y1": 107417,
+    "x2": 4191,
+    "y2": 107441
+  },
+  "points": [
+    {
+      "x": 2409,
+      "y": 107417
+    },
+    {
+      "x": 4191,
+      "y": 107417
+    },
+    {
+      "x": 4191,
+      "y": 107441
+    },
+    {
+      "x": 2409,
+      "y": 107441
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2c374c35-2f50-8038-8009-11e097d86bef",
+  "frameId": "2c374c35-2f50-8038-8009-11e097d86bef",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-height",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "20",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#99a8be",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Moving a control is heard at once. The sound is saved when you let go."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "right",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "20",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#99a8be",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 3560.9000244140625,
+      "y": 107440.5,
+      "width": 630.0999755859375,
+      "height": 23,
+      "x1": 1151.9000244140625,
+      "y1": 0.5,
+      "x2": 1782,
+      "y2": 23.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#99a8be",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Moving a control is heard at once. The sound is saved when you let go."
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc503eed38eb"
+}

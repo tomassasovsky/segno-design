@@ -1,0 +1,142 @@
+{
+  "id": "2c374c35-2f50-8038-8009-11e03453e8f8",
+  "name": "SETTINGS \/ Instruments",
+  "type": "text",
+  "x": 384,
+  "y": 106557,
+  "width": 222,
+  "height": 20,
+  "rotation": 0,
+  "selrect": {
+    "x": 384,
+    "y": 106557,
+    "width": 222,
+    "height": 20,
+    "x1": 384,
+    "y1": 106557,
+    "x2": 606,
+    "y2": 106577
+  },
+  "points": [
+    {
+      "x": 384,
+      "y": 106557
+    },
+    {
+      "x": 606,
+      "y": 106557
+    },
+    {
+      "x": 606,
+      "y": 106577
+    },
+    {
+      "x": 384,
+      "y": 106577
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2c374c35-2f50-8038-8009-11e03453e8f3",
+  "frameId": "2c374c35-2f50-8038-8009-11e03453e8f3",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "20",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#b5b5b5",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "SETTINGS \/ Instruments"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "20",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#b5b5b5",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "pageId": "6da07bc4-5eef-8034-8008-dc503eed38eb",
+  "positionData": [
+    {
+      "x": 384,
+      "y": 106578.5,
+      "width": 221.0833282470703,
+      "height": 23,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 221.0833282470703,
+      "y2": 21.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#b5b5b5",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "SETTINGS \/ Instruments"
+    }
+  ]
+}

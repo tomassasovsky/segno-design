@@ -1,0 +1,143 @@
+{
+  "id": "2c374c35-2f50-8038-8009-11e03493c879",
+  "name": "h1: Glass Sub",
+  "type": "text",
+  "x": 296,
+  "y": 106666,
+  "width": 194,
+  "height": 51,
+  "rotation": 0,
+  "selrect": {
+    "x": 296,
+    "y": 106666,
+    "width": 194,
+    "height": 51,
+    "x1": 296,
+    "y1": 106666,
+    "x2": 490,
+    "y2": 106717
+  },
+  "points": [
+    {
+      "x": 296,
+      "y": 106666
+    },
+    {
+      "x": 490,
+      "y": 106666
+    },
+    {
+      "x": 490,
+      "y": 106717
+    },
+    {
+      "x": 296,
+      "y": 106717
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2c374c35-2f50-8038-8009-11e0348c0f57",
+  "frameId": "2c374c35-2f50-8038-8009-11e0348c0f57",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "42",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#e7edf6",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Glass Sub"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "42",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#e7edf6",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 296,
+      "y": 106714.94999694824,
+      "width": 193.78334045410156,
+      "height": 47.5,
+      "x1": 0,
+      "y1": 1.4499969482421875,
+      "x2": 193.78334045410156,
+      "y2": 48.94999694824219,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "42px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#e7edf6",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Glass Sub"
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc503eed38eb"
+}
