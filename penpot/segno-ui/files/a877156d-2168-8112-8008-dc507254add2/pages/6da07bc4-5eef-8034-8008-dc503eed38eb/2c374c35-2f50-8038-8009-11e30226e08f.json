@@ -5,17 +5,17 @@
   "x": 2340,
   "y": 103836,
   "width": 1840,
-  "height": 392,
+  "height": 510,
   "rotation": 0,
   "selrect": {
     "x": 2340,
     "y": 103836,
     "width": 1840,
-    "height": 392,
+    "height": 510,
     "x1": 2340,
     "y1": 103836,
     "x2": 4180,
-    "y2": 104228
+    "y2": 104346
   },
   "points": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "x": 4180,
-      "y": 104228
+      "y": 104346
     },
     {
       "x": 2340,
-      "y": 104228
+      "y": 104346
     }
   ],
   "transform": {
@@ -325,6 +325,94 @@
               }
             ],
             "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "From Choose sound, the preset the dialog opens on counts as no change: Use sound is off on it, so confirming never resets an instrument whose preset was edited (SEG-109 P6)."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "When several presets share the instrument's name and none matches its values, the dialog opens on their folder with nothing picked (SEG-109 P6)."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
           }
         ]
       }
@@ -582,6 +670,81 @@
       "direction": "ltr",
       "fontFamily": "Arimo",
       "text": "The instrument keeps the preset's values, not the file: removing the drive later does not change it."
+    },
+    {
+      "x": 2340,
+      "y": 104263.35000610352,
+      "width": 1806.199951171875,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 395.8500061035156,
+      "x2": 1806.199951171875,
+      "y2": 427.3500061035156,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "From Choose sound, the preset the dialog opens on counts as no change: Use sound is off on it, so confirming never resets an instrument whose "
+    },
+    {
+      "x": 2340,
+      "y": 104302.54998779297,
+      "width": 410.816650390625,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 435.04998779296875,
+      "x2": 410.816650390625,
+      "y2": 466.54998779296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "preset was edited (SEG-109 P6)."
+    },
+    {
+      "x": 2340,
+      "y": 104341.75,
+      "width": 1830.699951171875,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 474.25,
+      "x2": 1830.699951171875,
+      "y2": 505.75,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "When several presets share the instrument's name and none matches its values, the dialog opens on their folder with nothing picked (SEG-109 P6)."
     }
   ],
   "pageId": "6da07bc4-5eef-8034-8008-dc503eed38eb"
