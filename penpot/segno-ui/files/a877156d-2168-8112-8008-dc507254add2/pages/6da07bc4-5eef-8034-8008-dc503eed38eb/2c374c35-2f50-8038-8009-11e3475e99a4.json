@@ -5,17 +5,17 @@
   "x": 4420,
   "y": 107636,
   "width": 1840,
-  "height": 157,
+  "height": 353,
   "rotation": 0,
   "selrect": {
     "x": 4420,
     "y": 107636,
     "width": 1840,
-    "height": 157,
+    "height": 353,
     "x1": 4420,
     "y1": 107636,
     "x2": 6260,
-    "y2": 107793
+    "y2": 107989
   },
   "points": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "x": 6260,
-      "y": 107793
+      "y": 107989
     },
     {
       "x": 4420,
-      "y": 107793
+      "y": 107989
     }
   ],
   "transform": {
@@ -173,7 +173,95 @@
                   }
                 ],
                 "fontFamily": "Arimo",
-                "text": "LFO: Rate mode and Shape (stepped whole numbers, see Envelopes), Amount and Retrigger. Rate: Rate (Hz), Ratio, Time and Synced rate. Modulation: one source and its amount. 10 values."
+                "text": "LFO: Shape, Amount and Retrigger. Rate: Rate mode and the one rate control that mode uses. Modulation: one source and its amount. 10 values; the editor shows 7 at a time."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Shape is a picker (9 options), named by the wave the engine draws for each value (lfo_shape() in drift_voice.c): Sine, Triangle, Saw up, Saw down, Square, Random steps (a new random value each half cycle), Random smooth (random values joined by smooth slopes), Fall once and Fall once, curved (a straight or curved fall from full to nothing that then holds; the engine restarts it on every note)."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Rate mode and Synced rate work as on the Envelopes tab: Frequency, Time, Ratio or Sync, and only the chosen mode's control is shown, in the third column."
               }
             ],
             "textTransform": "none",
@@ -254,11 +342,11 @@
     {
       "x": 4420,
       "y": 107749.75,
-      "width": 1755.8333740234375,
+      "width": 1817.699951171875,
       "height": 31.5,
       "x1": 0,
       "y1": 82.25,
-      "x2": 1755.8333740234375,
+      "x2": 1817.699951171875,
       "y2": 113.75,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -274,16 +362,16 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "LFO: Rate mode and Shape (stepped whole numbers, see Envelopes), Amount and Retrigger. Rate: Rate (Hz), Ratio, Time and Synced rate. "
+      "text": "LFO: Shape, Amount and Retrigger. Rate: Rate mode and the one rate control that mode uses. Modulation: one source and its amount. 10 values; "
     },
     {
       "x": 4420,
       "y": 107788.94999694824,
-      "width": 625.5999755859375,
+      "width": 350.1333312988281,
       "height": 31.5,
       "x1": 0,
       "y1": 121.44999694824219,
-      "x2": 625.5999755859375,
+      "x2": 350.1333312988281,
       "y2": 152.9499969482422,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -299,7 +387,132 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "Modulation: one source and its amount. 10 values."
+      "text": "the editor shows 7 at a time."
+    },
+    {
+      "x": 4420,
+      "y": 107828.14999389648,
+      "width": 1827.4000244140625,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 160.64999389648438,
+      "x2": 1827.4000244140625,
+      "y2": 192.14999389648438,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Shape is a picker (9 options), named by the wave the engine draws for each value (lfo_shape() in drift_voice.c): Sine, Triangle, Saw up, Saw down, "
+    },
+    {
+      "x": 4420,
+      "y": 107867.35000610352,
+      "width": 1817.449951171875,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 199.85000610351562,
+      "x2": 1817.449951171875,
+      "y2": 231.35000610351562,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Square, Random steps (a new random value each half cycle), Random smooth (random values joined by smooth slopes), Fall once and Fall once, "
+    },
+    {
+      "x": 4420,
+      "y": 107906.55000305176,
+      "width": 1277.566650390625,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 239.0500030517578,
+      "x2": 1277.566650390625,
+      "y2": 270.5500030517578,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "curved (a straight or curved fall from full to nothing that then holds; the engine restarts it on every note)."
+    },
+    {
+      "x": 4420,
+      "y": 107945.75,
+      "width": 1793.38330078125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 278.25,
+      "x2": 1793.38330078125,
+      "y2": 309.75,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Rate mode and Synced rate work as on the Envelopes tab: Frequency, Time, Ratio or Sync, and only the chosen mode's control is shown, in the "
+    },
+    {
+      "x": 4420,
+      "y": 107984.95001220703,
+      "width": 160.25,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 317.45001220703125,
+      "x2": 160.25,
+      "y2": 348.95001220703125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "third column."
     }
   ],
   "pageId": "6da07bc4-5eef-8034-8008-dc503eed38eb"

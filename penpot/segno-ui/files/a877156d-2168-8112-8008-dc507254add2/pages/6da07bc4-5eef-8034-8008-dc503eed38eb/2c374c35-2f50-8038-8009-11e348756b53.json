@@ -5,17 +5,17 @@
   "x": 4420,
   "y": 109536,
   "width": 1840,
-  "height": 314,
+  "height": 353,
   "rotation": 0,
   "selrect": {
     "x": 4420,
     "y": 109536,
     "width": 1840,
-    "height": 314,
+    "height": 353,
     "x1": 4420,
     "y1": 109536,
     "x2": 6260,
-    "y2": 109850
+    "y2": 109889
   },
   "points": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "x": 6260,
-      "y": 109850
+      "y": 109889
     },
     {
       "x": 4420,
-      "y": 109850
+      "y": 109889
     }
   ],
   "transform": {
@@ -173,7 +173,7 @@
                   }
                 ],
                 "fontFamily": "Arimo",
-                "text": "The Keyboard button in the heading shows the touch keyboard under the panel: the same keys, \"Play the keyboard\", octave pager and playing-note readout as on the Instruments page. It is hidden by default. A player with a MIDI controller plays the controller to audition, and the panel keeps its full height. The editor remembers the choice while the console is on."
+                "text": "The Keyboard button in the heading shows the touch keyboard under the panel: the same keys, \"Play the keyboard\", octave pager and playing-note readout as on the Instruments page. It is hidden by default. It sits 52 px under the panel and the feedback line 14 px under it, so the octave pager stays on screen. A player with a MIDI controller plays the controller to audition, and the panel keeps its full height. The editor remembers the choice while the console is on."
               }
             ],
             "textTransform": "none",
@@ -367,11 +367,11 @@
     {
       "x": 4420,
       "y": 109688.94999694824,
-      "width": 1802.0833740234375,
+      "width": 1802.25,
       "height": 31.5,
       "x1": 0,
       "y1": 121.44999694824219,
-      "x2": 1802.0833740234375,
+      "x2": 1802.25,
       "y2": 152.9499969482422,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -387,16 +387,16 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "readout as on the Instruments page. It is hidden by default. A player with a MIDI controller plays the controller to audition, and the panel keeps its "
+      "text": "readout as on the Instruments page. It is hidden by default. It sits 52 px under the panel and the feedback line 14 px under it, so the octave pager "
     },
     {
       "x": 4420,
       "y": 109728.14999389648,
-      "width": 843.38330078125,
+      "width": 1829.949951171875,
       "height": 31.5,
       "x1": 0,
       "y1": 160.64999389648438,
-      "x2": 843.38330078125,
+      "x2": 1829.949951171875,
       "y2": 192.14999389648438,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -412,17 +412,42 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "full height. The editor remembers the choice while the console is on."
+      "text": "stays on screen. A player with a MIDI controller plays the controller to audition, and the panel keeps its full height. The editor remembers the choice "
     },
     {
       "x": 4420,
       "y": 109767.35000610352,
-      "width": 1517.2666015625,
+      "width": 289.45001220703125,
       "height": 31.5,
       "x1": 0,
       "y1": 199.85000610351562,
-      "x2": 1517.2666015625,
+      "x2": 289.45001220703125,
       "y2": 231.35000610351562,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "while the console is on."
+    },
+    {
+      "x": 4420,
+      "y": 109806.55000305176,
+      "width": 1517.2666015625,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 239.0500030517578,
+      "x2": 1517.2666015625,
+      "y2": 270.5500030517578,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -441,13 +466,13 @@
     },
     {
       "x": 4420,
-      "y": 109806.55000305176,
+      "y": 109845.75,
       "width": 1796.949951171875,
       "height": 31.5,
       "x1": 0,
-      "y1": 239.0500030517578,
+      "y1": 278.25,
       "x2": 1796.949951171875,
-      "y2": 270.5500030517578,
+      "y2": 309.75,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -466,13 +491,13 @@
     },
     {
       "x": 4420,
-      "y": 109845.75,
+      "y": 109884.95001220703,
       "width": 315.91668701171875,
       "height": 31.5,
       "x1": 0,
-      "y1": 278.25,
+      "y1": 317.45001220703125,
       "x2": 315.91668701171875,
-      "y2": 309.75,
+      "y2": 348.95001220703125,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",

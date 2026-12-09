@@ -173,7 +173,7 @@
                   }
                 ],
                 "fontFamily": "Arimo",
-                "text": "Voices: Voice mode spans two columns so each of its four options keeps a 48 px target; Voice count; Glide (0 to 2 s); Legato. Depth: Mono, Stereo and Unison depth, and Drift. Pitch and level: Transpose and Pitch bend range in semitones, Volume, Velocity to volume. Engine: Reset oscillator phase and High quality. 14 values."
+                "text": "Voices: Voice mode spans two columns so each of its four options keeps a 48 px target; Voice count; Glide (0 to 2 s, on a curve that gives the short glides most of the travel, so 40 ms sits at 38%); Legato. Depth: Mono, Stereo and Unison depth, and Drift. Pitch and level: Transpose and Pitch bend range in semitones, Volume, Velocity to volume. Engine: Reset oscillator phase and High quality. 14 values."
               }
             ],
             "textTransform": "none",
@@ -217,7 +217,7 @@
                   }
                 ],
                 "fontFamily": "Arimo",
-                "text": "Voice count is a stepped whole number until its list of voice counts is settled."
+                "text": "Voice count is a picker (5 options) named by the number of voices the engine runs for each value (kVoiceLanes in drift_voice.c): 4, 8, 16, 24, 32."
               }
             ],
             "textTransform": "none",
@@ -298,11 +298,11 @@
     {
       "x": 2340,
       "y": 109649.75,
-      "width": 1820.816650390625,
+      "width": 1827.0333251953125,
       "height": 31.5,
       "x1": 0,
       "y1": 82.25,
-      "x2": 1820.816650390625,
+      "x2": 1827.0333251953125,
       "y2": 113.75,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -318,16 +318,16 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "Voices: Voice mode spans two columns so each of its four options keeps a 48 px target; Voice count; Glide (0 to 2 s); Legato. Depth: Mono, Stereo "
+      "text": "Voices: Voice mode spans two columns so each of its four options keeps a 48 px target; Voice count; Glide (0 to 2 s, on a curve that gives the short "
     },
     {
       "x": 2340,
       "y": 109688.94999694824,
-      "width": 1791.699951171875,
+      "width": 1779.2666015625,
       "height": 31.5,
       "x1": 0,
       "y1": 121.44999694824219,
-      "x2": 1791.699951171875,
+      "x2": 1779.2666015625,
       "y2": 152.9499969482422,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -343,16 +343,16 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "and Unison depth, and Drift. Pitch and level: Transpose and Pitch bend range in semitones, Volume, Velocity to volume. Engine: Reset oscillator "
+      "text": "glides most of the travel, so 40 ms sits at 38%); Legato. Depth: Mono, Stereo and Unison depth, and Drift. Pitch and level: Transpose and Pitch "
     },
     {
       "x": 2340,
       "y": 109728.14999389648,
-      "width": 425.8999938964844,
+      "width": 1400.050048828125,
       "height": 31.5,
       "x1": 0,
       "y1": 160.64999389648438,
-      "x2": 425.8999938964844,
+      "x2": 1400.050048828125,
       "y2": 192.14999389648438,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -368,16 +368,16 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "phase and High quality. 14 values."
+      "text": "bend range in semitones, Volume, Velocity to volume. Engine: Reset oscillator phase and High quality. 14 values."
     },
     {
       "x": 2340,
       "y": 109767.35000610352,
-      "width": 944.5999755859375,
+      "width": 1783.38330078125,
       "height": 31.5,
       "x1": 0,
       "y1": 199.85000610351562,
-      "x2": 944.5999755859375,
+      "x2": 1783.38330078125,
       "y2": 231.35000610351562,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -393,7 +393,7 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "Voice count is a stepped whole number until its list of voice counts is settled."
+      "text": "Voice count is a picker (5 options) named by the number of voices the engine runs for each value (kVoiceLanes in drift_voice.c): 4, 8, 16, 24, 32."
     }
   ],
   "pageId": "6da07bc4-5eef-8034-8008-dc503eed38eb"
