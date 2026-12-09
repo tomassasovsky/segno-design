@@ -1,0 +1,143 @@
+{
+  "id": "fc649f5e-e9c5-800d-8009-11b7e8394267",
+  "name": "chip-label",
+  "type": "text",
+  "x": 5202,
+  "y": 13762,
+  "width": 340,
+  "height": 24,
+  "rotation": 0,
+  "selrect": {
+    "x": 5202,
+    "y": 13762,
+    "width": 340,
+    "height": 24,
+    "x1": 5202,
+    "y1": 13762,
+    "x2": 5542,
+    "y2": 13786
+  },
+  "points": [
+    {
+      "x": 5202,
+      "y": 13762
+    },
+    {
+      "x": 5542,
+      "y": 13762
+    },
+    {
+      "x": 5542,
+      "y": 13786
+    },
+    {
+      "x": 5202,
+      "y": 13786
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "fc649f5e-e9c5-800d-8009-11b7e8487150",
+  "frameId": "fc649f5e-e9c5-800d-8009-11b7e8487150",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+                "fontSize": "24",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0.25",
+                "fills": [
+                  {
+                    "fillColor": "#f3f4f7",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter",
+                "text": "TRACK 3 \u00b7 Record on the grid"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+            "fontSize": "24",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0.25",
+            "fills": [
+              {
+                "fillColor": "#f3f4f7",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 5202,
+      "y": 13788.5,
+      "width": 339.1953125,
+      "height": 29.5,
+      "x1": 0,
+      "y1": -3,
+      "x2": 339.1953125,
+      "y2": 26.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.25px",
+      "fills": [
+        {
+          "fillColor": "#f3f4f7",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "TRACK 3 \u00b7 Record on the grid"
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc5038748efa"
+}

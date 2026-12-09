@@ -1,0 +1,193 @@
+{
+  "id": "fc649f5e-e9c5-800d-8009-11b7e826c6ce",
+  "name": "panel-body",
+  "type": "text",
+  "x": 4537,
+  "y": 13717,
+  "width": 566,
+  "height": 101,
+  "rotation": 0,
+  "selrect": {
+    "x": 4537,
+    "y": 13717,
+    "width": 566,
+    "height": 101,
+    "x1": 4537,
+    "y1": 13717,
+    "x2": 5103,
+    "y2": 13818
+  },
+  "points": [
+    {
+      "x": 4537,
+      "y": 13717
+    },
+    {
+      "x": 5103,
+      "y": 13717
+    },
+    {
+      "x": 5103,
+      "y": 13818
+    },
+    {
+      "x": 4537,
+      "y": 13818
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "fc649f5e-e9c5-800d-8009-11b7e809d3b1",
+  "frameId": "fc649f5e-e9c5-800d-8009-11b7e809d3b1",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-height",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.45",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.45",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+                "fontSize": "23",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0.25",
+                "fills": [
+                  {
+                    "fillColor": "#9a9aa2",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter",
+                "text": "A queued action must fire or be cancelled first. You can cancel it here, then Free starts. Playing loops will stop."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+            "fontSize": "23",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0.25",
+            "fills": [
+              {
+                "fillColor": "#9a9aa2",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 4537,
+      "y": 13747.5,
+      "width": 528.2578125,
+      "height": 28,
+      "x1": 0,
+      "y1": 2.5,
+      "x2": 528.2578125,
+      "y2": 30.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "23px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.25px",
+      "fills": [
+        {
+          "fillColor": "#9a9aa2",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "A queued action must fire or be cancelled first. "
+    },
+    {
+      "x": 4537,
+      "y": 13780.84375,
+      "width": 535.15625,
+      "height": 28,
+      "x1": 0,
+      "y1": 35.84375,
+      "x2": 535.15625,
+      "y2": 63.84375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "23px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.25px",
+      "fills": [
+        {
+          "fillColor": "#9a9aa2",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "You can cancel it here, then Free starts. Playing "
+    },
+    {
+      "x": 4537,
+      "y": 13814.1875,
+      "width": 165.7890625,
+      "height": 28,
+      "x1": 0,
+      "y1": 69.1875,
+      "x2": 165.7890625,
+      "y2": 97.1875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "23px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.25px",
+      "fills": [
+        {
+          "fillColor": "#9a9aa2",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "loops will stop."
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc5038748efa"
+}
