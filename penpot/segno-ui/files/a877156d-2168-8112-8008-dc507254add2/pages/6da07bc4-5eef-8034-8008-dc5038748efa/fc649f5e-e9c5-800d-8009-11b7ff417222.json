@@ -1,0 +1,143 @@
+{
+  "id": "fc649f5e-e9c5-800d-8009-11b7ff417222",
+  "name": "panel-body",
+  "type": "text",
+  "x": 377,
+  "y": 12445,
+  "width": 566,
+  "height": 34,
+  "rotation": 0,
+  "selrect": {
+    "x": 377,
+    "y": 12445,
+    "width": 566,
+    "height": 34,
+    "x1": 377,
+    "y1": 12445,
+    "x2": 943,
+    "y2": 12479
+  },
+  "points": [
+    {
+      "x": 377,
+      "y": 12445
+    },
+    {
+      "x": 943,
+      "y": 12445
+    },
+    {
+      "x": 943,
+      "y": 12479
+    },
+    {
+      "x": 377,
+      "y": 12479
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "fc649f5e-e9c5-800d-8009-11b7ff26383f",
+  "frameId": "fc649f5e-e9c5-800d-8009-11b7ff26383f",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-height",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.45",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.45",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+                "fontSize": "23",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0.25",
+                "fills": [
+                  {
+                    "fillColor": "#9a9aa2",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter",
+                "text": "Playing loops will stop. Recordings stay intact."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+            "fontSize": "23",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0.25",
+            "fills": [
+              {
+                "fillColor": "#9a9aa2",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 377,
+      "y": 12475.5,
+      "width": 513.546875,
+      "height": 28,
+      "x1": 0,
+      "y1": 2.5,
+      "x2": 513.546875,
+      "y2": 30.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "23px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.25px",
+      "fills": [
+        {
+          "fillColor": "#9a9aa2",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "Playing loops will stop. Recordings stay intact."
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc5038748efa"
+}

@@ -5,17 +5,17 @@
   "x": 300,
   "y": 55122,
   "width": 640,
-  "height": 192,
+  "height": 224,
   "rotation": 0,
   "selrect": {
     "x": 300,
     "y": 55122,
     "width": 640,
-    "height": 192,
+    "height": 224,
     "x1": 300,
     "y1": 55122,
     "x2": 940,
-    "y2": 55314
+    "y2": 55346
   },
   "points": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "x": 940,
-      "y": 55314
+      "y": 55346
     },
     {
       "x": 300,
-      "y": 55314
+      "y": 55346
     }
   ],
   "transform": {
@@ -85,7 +85,7 @@
                   }
                 ],
                 "fontFamily": "Inter",
-                "text": "The 7\u2033 readout as shipped, at the panel's native 1024\u00d7600 (640\u00d7375 logical at \u00d71.6, #1591) in the readout palette (#1674). It updates 'Selected track \u00b7 7-inch' above, whose bottom row of plain facts became this strip; the readout runs at the panel's 640\u00d7375 here, not that tile's 16:9. The footer is one touch target, 55 high across the content width (inset 24.5, 16 above the bottom edge, at least the 48 minimum): the tempo in JetBrains Mono, BPM, the signature, then the length and start of the selected track's next take (its own values when it has them, see 02), and at the right the function and bank with the sliders glyph, which says the strip opens something. Touching anywhere on it opens the Loop panel (03). Owner decision 2026-11-04, layout B of the #1654 brainstorm: the readout itself does not change, so the two-metre glance stays as it was and the controls appear only under a hand. The facts scale down before they run under the function, and length and start are left out until the main screen's settings have loaded, rather than showing fallbacks. Drawn from test\/screenshots\/readout_controls_screenshots_test.dart."
+                "text": "The 7\u2033 readout as shipped, at the panel's native 1024\u00d7600 (640\u00d7375 logical at \u00d71.6, #1591) in the readout palette (#1674). It updates 'Selected track \u00b7 7-inch' above, whose bottom row of plain facts became this strip; the readout runs at the panel's 640\u00d7375 here, not that tile's 16:9. The footer is one touch target, 55 high across the content width (inset 24.5, 16 above the bottom edge, at least the 48 minimum): the tempo in JetBrains Mono, BPM, the signature, then the length and start of the selected track's next take (its own values when it has them, see 02), and at the right the function and bank with the sliders glyph, which says the strip opens something. Touching anywhere on it opens the Loop panel (03). Owner decision 2026-11-04, layout B of the #1654 brainstorm: the readout itself does not change, so the two-metre glance stays as it was and the controls appear only under a hand. The facts scale down before they run under the function, and length and start are left out until the main screen's settings have loaded, rather than showing fallbacks. Drawn from test\/screenshots\/readout_controls_screenshots_test.dart. The readout does not paint notices. A notice stays on the main screen's top bar; the band that used to echo it under the readout's top edge is gone (owner, 2026-11-30)."
               }
             ],
             "textTransform": "none",
@@ -391,11 +391,11 @@
     {
       "x": 300,
       "y": 55314.25,
-      "width": 244.98333740234375,
+      "width": 636.25,
       "height": 16.5,
       "x1": 0,
       "y1": 175.75,
-      "x2": 244.98333740234375,
+      "x2": 636.25,
       "y2": 192.25,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -411,7 +411,57 @@
       ],
       "direction": "ltr",
       "fontFamily": "Inter",
-      "text": "readout_controls_screenshots_test.dart."
+      "text": "readout_controls_screenshots_test.dart. The readout does not paint notices. A notice stays on the main "
+    },
+    {
+      "x": 300,
+      "y": 55330.25,
+      "width": 567.7999877929688,
+      "height": 16.5,
+      "x1": 0,
+      "y1": 191.75,
+      "x2": 567.7999877929688,
+      "y2": 208.25,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#9ea3b0",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "screen's top bar; the band that used to echo it under the readout's top edge is gone (owner, "
+    },
+    {
+      "x": 300,
+      "y": 55346.25,
+      "width": 79.25,
+      "height": 16.5,
+      "x1": 0,
+      "y1": 207.75,
+      "x2": 79.25,
+      "y2": 224.25,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#9ea3b0",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "2026-11-30)."
     }
   ],
   "pageId": "6da07bc4-5eef-8034-8008-dc503d2ad35f"

@@ -1,0 +1,108 @@
+{
+  "id": "891615b8-8099-80be-8009-11d05bf9809c",
+  "name": "Tapered metal body",
+  "type": "path",
+  "x": null,
+  "y": null,
+  "width": null,
+  "height": null,
+  "rotation": 0,
+  "selrect": {
+    "x": 9561.324853515625,
+    "y": 22697,
+    "width": 108.495849609375,
+    "height": 156.145751953125,
+    "x1": 9561.324853515625,
+    "y1": 22697,
+    "x2": 9669.820703125,
+    "y2": 22853.145751953125
+  },
+  "points": [
+    {
+      "x": 9561.324853515625,
+      "y": 22697
+    },
+    {
+      "x": 9669.820703125,
+      "y": 22697
+    },
+    {
+      "x": 9669.820703125,
+      "y": 22853.145751953125
+    },
+    {
+      "x": 9561.324853515625,
+      "y": 22853.145751953125
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "891615b8-8099-80be-8009-11d05bf98099",
+  "frameId": "891615b8-8099-80be-8009-11d052a71a78",
+  "flipX": null,
+  "flipY": null,
+  "content": "M9561.3251953125,22697.0L9669.8203125,22697.0L9667.490234375,22853.14453125L9563.6552734375,22853.14453125Z",
+  "proportionLock": false,
+  "pageId": "6da07bc4-5eef-8034-8008-dc5038a79611",
+  "strokes": [
+    {
+      "strokeColor": "#565f69",
+      "strokeOpacity": 1,
+      "strokeWidth": 0.6631510416666666,
+      "strokeAlignment": "center",
+      "strokeStyle": "solid",
+      "strokeCapStart": "round",
+      "strokeCapEnd": "round"
+    }
+  ],
+  "proportion": 1,
+  "fills": [
+    {
+      "fillColorGradient": {
+        "type": "linear",
+        "startX": 0,
+        "startY": 0.5,
+        "endX": 1,
+        "endY": 0.5,
+        "width": 1,
+        "stops": [
+          {
+            "color": "#2b3035",
+            "opacity": 1,
+            "offset": 0
+          },
+          {
+            "color": "#737b83",
+            "opacity": 1,
+            "offset": 0.18
+          },
+          {
+            "color": "#333a42",
+            "opacity": 1,
+            "offset": 0.85
+          },
+          {
+            "color": "#737b83",
+            "opacity": 1,
+            "offset": 1
+          }
+        ]
+      },
+      "fillOpacity": 1
+    }
+  ]
+}

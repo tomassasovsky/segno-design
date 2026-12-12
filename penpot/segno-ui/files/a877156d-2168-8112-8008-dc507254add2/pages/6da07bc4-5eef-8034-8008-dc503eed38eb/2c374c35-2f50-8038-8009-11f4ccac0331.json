@@ -5,17 +5,17 @@
   "x": 6580,
   "y": 101840,
   "width": 1840,
-  "height": 353,
+  "height": 549,
   "rotation": 0,
   "selrect": {
     "x": 6580,
     "y": 101840,
     "width": 1840,
-    "height": 353,
+    "height": 549,
     "x1": 6580,
     "y1": 101840,
     "x2": 8420,
-    "y2": 102193
+    "y2": 102389
   },
   "points": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "x": 8420,
-      "y": 102193
+      "y": 102389
     },
     {
       "x": 6580,
-      "y": 102193
+      "y": 102389
     }
   ],
   "transform": {
@@ -218,6 +218,50 @@
                 ],
                 "fontFamily": "Arimo",
                 "text": "Channel, lowest note and highest note are number fields: the encoder press opens a field, turning steps it, digits type a value, and Escape cancels."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Minus and plus sit on either side of each of the three fields, for the touch screen, where the fields otherwise change only with the encoder. Each button is 48 wide and 64 high, 8 from its field, which narrows to 246. A tap steps the value by 1 through the same change the field commits, and a button is off at its limit: the channel runs All, 1 to 16; the lowest note stops at the highest note and the highest note at the lowest, so the lowest stays at or below the highest. A step replaces a value the field has open. Holding a button does not repeat. The mapping editor's MIDI note number has the same minus and plus (frame Instruments \u00b7 Learn notes and chords)."
               }
             ],
             "textTransform": "none",
@@ -503,12 +547,137 @@
     {
       "x": 6580,
       "y": 102071.35000610352,
-      "width": 1753.9000244140625,
+      "width": 1781.88330078125,
       "height": 31.5,
       "x1": 0,
       "y1": 199.85000610351562,
-      "x2": 1753.9000244140625,
+      "x2": 1781.88330078125,
       "y2": 231.35000610351562,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Minus and plus sit on either side of each of the three fields, for the touch screen, where the fields otherwise change only with the encoder. Each "
+    },
+    {
+      "x": 6580,
+      "y": 102110.55000305176,
+      "width": 1808.3333740234375,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 239.0500030517578,
+      "x2": 1808.3333740234375,
+      "y2": 270.5500030517578,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "button is 48 wide and 64 high, 8 from its field, which narrows to 246. A tap steps the value by 1 through the same change the field commits, and a "
+    },
+    {
+      "x": 6580,
+      "y": 102149.75,
+      "width": 1834.4000244140625,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 278.25,
+      "x2": 1834.4000244140625,
+      "y2": 309.75,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "button is off at its limit: the channel runs All, 1 to 16; the lowest note stops at the highest note and the highest note at the lowest, so the lowest stays "
+    },
+    {
+      "x": 6580,
+      "y": 102188.95001220703,
+      "width": 1807.4833984375,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 317.45001220703125,
+      "x2": 1807.4833984375,
+      "y2": 348.95001220703125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "at or below the highest. A step replaces a value the field has open. Holding a button does not repeat. The mapping editor's MIDI note number has "
+    },
+    {
+      "x": 6580,
+      "y": 102228.14999389648,
+      "width": 890.0166625976562,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 356.6499938964844,
+      "x2": 890.0166625976562,
+      "y2": 388.1499938964844,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "the same minus and plus (frame Instruments \u00b7 Learn notes and chords)."
+    },
+    {
+      "x": 6580,
+      "y": 102267.35000610352,
+      "width": 1753.9000244140625,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 395.8500061035156,
+      "x2": 1753.9000244140625,
+      "y2": 427.3500061035156,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -527,13 +696,13 @@
     },
     {
       "x": 6580,
-      "y": 102110.55000305176,
+      "y": 102306.54998779297,
       "width": 1213.7166748046875,
       "height": 31.5,
       "x1": 0,
-      "y1": 239.0500030517578,
+      "y1": 435.04998779296875,
       "x2": 1213.7166748046875,
-      "y2": 270.5500030517578,
+      "y2": 466.54998779296875,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -552,13 +721,13 @@
     },
     {
       "x": 6580,
-      "y": 102149.75,
+      "y": 102345.75,
       "width": 7.7833404541015625,
       "height": 31.5,
       "x1": 0,
-      "y1": 278.25,
+      "y1": 474.25,
       "x2": 7.7833404541015625,
-      "y2": 309.75,
+      "y2": 505.75,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -577,13 +746,13 @@
     },
     {
       "x": 6580,
-      "y": 102188.95001220703,
+      "y": 102384.95001220703,
       "width": 350.1499938964844,
       "height": 31.5,
       "x1": 0,
-      "y1": 317.45001220703125,
+      "y1": 513.4500122070312,
       "x2": 350.1499938964844,
-      "y2": 348.95001220703125,
+      "y2": 544.9500122070312,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
