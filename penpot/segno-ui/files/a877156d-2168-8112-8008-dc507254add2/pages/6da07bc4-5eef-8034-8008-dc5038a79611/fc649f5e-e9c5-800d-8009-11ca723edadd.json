@@ -1,0 +1,143 @@
+{
+  "id": "fc649f5e-e9c5-800d-8009-11ca723edadd",
+  "name": "note",
+  "type": "text",
+  "x": 11344,
+  "y": 18142,
+  "width": 1400,
+  "height": 28,
+  "rotation": 0,
+  "selrect": {
+    "x": 11344,
+    "y": 18142,
+    "width": 1400,
+    "height": 28,
+    "x1": 11344,
+    "y1": 18142,
+    "x2": 12744,
+    "y2": 18170
+  },
+  "points": [
+    {
+      "x": 11344,
+      "y": 18142
+    },
+    {
+      "x": 12744,
+      "y": 18142
+    },
+    {
+      "x": 12744,
+      "y": 18170
+    },
+    {
+      "x": 11344,
+      "y": 18170
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "fc649f5e-e9c5-800d-8009-11ca7260a3f7",
+  "frameId": "fc649f5e-e9c5-800d-8009-11ca313ddd8a",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-height",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+                "fontSize": "20",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0.25",
+                "fills": [
+                  {
+                    "fillColor": "#9a9aa2",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter",
+                "text": "In Custom, FX and the other modes, MODE exits. That cannot be changed."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+            "fontSize": "20",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0.25",
+            "fills": [
+              {
+                "fillColor": "#9a9aa2",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "positionData": [
+    {
+      "x": 11344,
+      "y": 18168,
+      "width": 719.984375,
+      "height": 24.5,
+      "x1": 0,
+      "y1": 1.5,
+      "x2": 719.984375,
+      "y2": 26,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.25px",
+      "fills": [
+        {
+          "fillColor": "#9a9aa2",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "In Custom, FX and the other modes, MODE exits. That cannot be changed."
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc5038a79611"
+}

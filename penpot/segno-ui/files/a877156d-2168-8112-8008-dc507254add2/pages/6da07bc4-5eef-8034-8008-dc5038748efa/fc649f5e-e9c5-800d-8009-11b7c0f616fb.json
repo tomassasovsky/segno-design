@@ -1,0 +1,144 @@
+{
+  "id": "fc649f5e-e9c5-800d-8009-11b7c0f616fb",
+  "name": "label",
+  "type": "text",
+  "x": 1663,
+  "y": 13740,
+  "width": 480,
+  "height": 64,
+  "rotation": 0,
+  "selrect": {
+    "x": 1663,
+    "y": 13740,
+    "width": 480,
+    "height": 64,
+    "x1": 1663,
+    "y1": 13740,
+    "x2": 2143,
+    "y2": 13804
+  },
+  "points": [
+    {
+      "x": 1663,
+      "y": 13740
+    },
+    {
+      "x": 2143,
+      "y": 13740
+    },
+    {
+      "x": 2143,
+      "y": 13804
+    },
+    {
+      "x": 1663,
+      "y": 13804
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "fc649f5e-e9c5-800d-8009-11b7c0f13ba8",
+  "frameId": "fc649f5e-e9c5-800d-8009-11b7c0f13ba8",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+                "fontSize": "24",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#f3f4f7",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter",
+                "text": "Keep Song"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+            "fontSize": "24",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#f3f4f7",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "center"
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 1841.3515625,
+      "y": 13786.5,
+      "width": 123.296875,
+      "height": 29.5,
+      "x1": 178.3515625,
+      "y1": 17,
+      "x2": 301.6484375,
+      "y2": 46.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#f3f4f7",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "Keep Song"
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc5038748efa"
+}

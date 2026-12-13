@@ -1,0 +1,387 @@
+{
+  "id": "891615b8-8099-80be-8009-11d372896c40",
+  "name": "c \/ Sizes \u00b7 O3",
+  "type": "text",
+  "x": 10980,
+  "y": 25382,
+  "width": 1840,
+  "height": 260.00000000000364,
+  "rotation": 0,
+  "selrect": {
+    "x": 10980,
+    "y": 25382,
+    "width": 1840,
+    "height": 260.00000000000364,
+    "x1": 10980,
+    "y1": 25382,
+    "x2": 12820,
+    "y2": 25642.000000000004
+  },
+  "points": [
+    {
+      "x": 10980,
+      "y": 25382
+    },
+    {
+      "x": 12820,
+      "y": 25382
+    },
+    {
+      "x": 12820,
+      "y": 25642.000000000004
+    },
+    {
+      "x": 10980,
+      "y": 25642.000000000004
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "72bdd679-3afe-4c43-a3fc-144e3f0489f1",
+  "frameId": "72bdd679-3afe-4c43-a3fc-144e3f0489f1",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-height",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "24",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "c\/ Sizes \u00b7 O3"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "24",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "24",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "The editor under the map and the control dialog use sizes that belong to this screen: value fields 72 px high, chips and small buttons 56 px, control tiles 72 px. On the console 56 px is about 10 mm and 72 px about 13 mm. Everything else keeps the app\u2019s sizes: the top bar, the title row\u2019s 64 px buttons, the Calibrate page, and the pickers shared with Settings > MIDI (the action sheet, the destination page and the control page keep their 96 px rows and are not redrawn here). The map is three quarters of the LED colors map: caps 123 by 162, LED bars 86 by 9. Press and Hold are 497 px wide, and every action name in English and Spanish has to fit them. A value that needs more than one line wraps to a second line inside the 72 px box, which two lines at 26 px fit: in English every action name takes one line; in Spanish the long track operations (\"Pista seleccionada \u00b7 Deshacer edici\u00f3n de audio\") and the Record and Mute hold \"Mantener \u00b7 Preparar sobregrabaci\u00f3n\" take two. A track name longer than two lines ends in an ellipsis. Device check before the first view part merges: a finger hits a 56 px chip and a 72 px field without touching its neighbour. If it does not, chips and small buttons go to 64 px; the layout has about 28 px of spare height for that."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "24",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 10980,
+      "y": 25409.5,
+      "width": 137.3671875,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 1,
+      "x2": 137.3671875,
+      "y2": 27.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "c\/ Sizes \u00b7 O3"
+    },
+    {
+      "x": 10980,
+      "y": 25438.296875,
+      "width": 1759.7109375,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 29.796875,
+      "x2": 1759.7109375,
+      "y2": 56.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "The editor under the map and the control dialog use sizes that belong to this screen: value fields 72 px high, chips and small buttons 56 px, control tiles 72 px. On the "
+    },
+    {
+      "x": 10980,
+      "y": 25467.09375,
+      "width": 1813.5234375,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 58.59375,
+      "x2": 1813.5234375,
+      "y2": 85.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "console 56 px is about 10 mm and 72 px about 13 mm. Everything else keeps the app\u2019s sizes: the top bar, the title row\u2019s 64 px buttons, the Calibrate page, and the pickers "
+    },
+    {
+      "x": 10980,
+      "y": 25495.890625,
+      "width": 1813.2890625,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 87.390625,
+      "x2": 1813.2890625,
+      "y2": 113.890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "shared with Settings > MIDI (the action sheet, the destination page and the control page keep their 96 px rows and are not redrawn here). The map is three quarters of the "
+    },
+    {
+      "x": 10980,
+      "y": 25524.6875,
+      "width": 1793.0625,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 116.1875,
+      "x2": 1793.0625,
+      "y2": 142.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "LED colors map: caps 123 by 162, LED bars 86 by 9. Press and Hold are 497 px wide, and every action name in English and Spanish has to fit them. A value that needs "
+    },
+    {
+      "x": 10980,
+      "y": 25553.484375,
+      "width": 1833.0703125,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 144.984375,
+      "x2": 1833.0703125,
+      "y2": 171.484375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "more than one line wraps to a second line inside the 72 px box, which two lines at 26 px fit: in English every action name takes one line; in Spanish the long track operations "
+    },
+    {
+      "x": 10980,
+      "y": 25582.28125,
+      "width": 1820.4375,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 173.78125,
+      "x2": 1820.4375,
+      "y2": 200.28125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "(\"Pista seleccionada \u00b7 Deshacer edici\u00f3n de audio\") and the Record and Mute hold \"Mantener \u00b7 Preparar sobregrabaci\u00f3n\" take two. A track name longer than two lines ends "
+    },
+    {
+      "x": 10980,
+      "y": 25611.078125,
+      "width": 1830.34375,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 202.578125,
+      "x2": 1830.34375,
+      "y2": 229.078125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "in an ellipsis. Device check before the first view part merges: a finger hits a 56 px chip and a 72 px field without touching its neighbour. If it does not, chips and small buttons "
+    },
+    {
+      "x": 10980,
+      "y": 25639.875,
+      "width": 667.125,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 231.375,
+      "x2": 667.125,
+      "y2": 257.875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "go to 64 px; the layout has about 28 px of spare height for that."
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc5038a79611"
+}

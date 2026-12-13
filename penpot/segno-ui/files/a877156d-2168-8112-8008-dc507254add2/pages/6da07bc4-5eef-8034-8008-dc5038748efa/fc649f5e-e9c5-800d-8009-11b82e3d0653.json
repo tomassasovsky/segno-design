@@ -1,0 +1,758 @@
+{
+  "id": "fc649f5e-e9c5-800d-8009-11b82e3d0653",
+  "name": "c \/ Loop mode \u00b7 blocked mode panel",
+  "type": "text",
+  "x": 2380,
+  "y": 14160,
+  "width": 1840,
+  "height": 567,
+  "rotation": 0,
+  "selrect": {
+    "x": 2380,
+    "y": 14160,
+    "width": 1840,
+    "height": 567,
+    "x1": 2380,
+    "y1": 14160,
+    "x2": 4220,
+    "y2": 14727
+  },
+  "points": [
+    {
+      "x": 2380,
+      "y": 14160
+    },
+    {
+      "x": 4220,
+      "y": 14160
+    },
+    {
+      "x": 4220,
+      "y": 14727
+    },
+    {
+      "x": 2380,
+      "y": 14727
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "6ea69905-6077-444e-976d-758754f8b9fa",
+  "frameId": "6ea69905-6077-444e-976d-758754f8b9fa",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-height",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.35",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.35",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "c\/ Loop mode \u00b7 a blocked mode shows its cause and the action that clears it (SEG-195, SEG-158)"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.35",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.35",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "A mode the loops do not allow stays on the page. Its name greys, its diagram dims to 35%, a lock takes the place of the check, one line names the cause, and \"See how\" opens a panel under the cards (03, 12, 13, 14). Before this the page refused the tap with a line of text and the player could not act on it from here."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.35",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.35",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "The panel names the cause and has two buttons: keep the current mode, or the one action that clears the block and switches. The causes are checked in this order: a take in progress (13), a queued action (14), track lengths that do not fit (12). For lengths, each row shows a track against the longest one and the track that would be cleared is outlined. The engine names the fewest tracks to clear. On an even split it keeps the lower-numbered group; Sync and Band keep the timing track."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.35",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.35",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "A mode that is available asks its stop-and-switch question in the same panel (10). The confirm dialog is removed."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.35",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.35",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Owner decisions: the copy says \"press Undo\" for getting a cleared track back. Clearing is the only fix offered, with no Multiply or Divide. Stopping a take from the panel keeps the take. While a take is ending, the second button reads \"Finishing the take\" and does nothing; a count-in is cancelled and names no track."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.35",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.35",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "After the switch the panel closes and one line under the cards says what happened (15)."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.35",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.35",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Frames 03, 10 and 12 to 15 follow the app's Loop settings page as built (four tabs, 1920\u00d71080, Inter). Frames 04 to 09 and 11 are not redrawn here. Frame 07 still shows the earlier refusal, with the reason in place of the description; 03 is the current drawing of a refused card."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "pageId": "6da07bc4-5eef-8034-8008-dc5038748efa",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 2380,
+      "y": 14194.5,
+      "width": 1212.4140625,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 3,
+      "x2": 1212.4140625,
+      "y2": 34.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "c\/ Loop mode \u00b7 a blocked mode shows its cause and the action that clears it (SEG-195, SEG-158)"
+    },
+    {
+      "x": 2380,
+      "y": 14232.296875,
+      "width": 1819.46875,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 40.796875,
+      "x2": 1819.46875,
+      "y2": 72.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "A mode the loops do not allow stays on the page. Its name greys, its diagram dims to 35%, a lock takes the place of the check, one line names the "
+    },
+    {
+      "x": 2380,
+      "y": 14270.09375,
+      "width": 1802.171875,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 78.59375,
+      "x2": 1802.171875,
+      "y2": 110.09375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "cause, and \"See how\" opens a panel under the cards (03, 12, 13, 14). Before this the page refused the tap with a line of text and the player could "
+    },
+    {
+      "x": 2380,
+      "y": 14307.890625,
+      "width": 280.140625,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 116.390625,
+      "x2": 280.140625,
+      "y2": 147.890625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "not act on it from here."
+    },
+    {
+      "x": 2380,
+      "y": 14345.6875,
+      "width": 1766.09375,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 154.1875,
+      "x2": 1766.09375,
+      "y2": 185.6875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "The panel names the cause and has two buttons: keep the current mode, or the one action that clears the block and switches. The causes are "
+    },
+    {
+      "x": 2380,
+      "y": 14383.484375,
+      "width": 1797.609375,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 191.984375,
+      "x2": 1797.609375,
+      "y2": 223.484375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "checked in this order: a take in progress (13), a queued action (14), track lengths that do not fit (12). For lengths, each row shows a track against "
+    },
+    {
+      "x": 2380,
+      "y": 14421.28125,
+      "width": 1784.7578125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 229.78125,
+      "x2": 1784.7578125,
+      "y2": 261.28125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "the longest one and the track that would be cleared is outlined. The engine names the fewest tracks to clear. On an even split it keeps the lower-"
+    },
+    {
+      "x": 2380,
+      "y": 14459.078125,
+      "width": 684.8515625,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 267.578125,
+      "x2": 684.8515625,
+      "y2": 299.078125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "numbered group; Sync and Band keep the timing track."
+    },
+    {
+      "x": 2380,
+      "y": 14496.875,
+      "width": 1398.6328125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 305.375,
+      "x2": 1398.6328125,
+      "y2": 336.875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "A mode that is available asks its stop-and-switch question in the same panel (10). The confirm dialog is removed."
+    },
+    {
+      "x": 2380,
+      "y": 14534.671875,
+      "width": 1821.5859375,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 343.171875,
+      "x2": 1821.5859375,
+      "y2": 374.671875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Owner decisions: the copy says \"press Undo\" for getting a cleared track back. Clearing is the only fix offered, with no Multiply or Divide. Stopping a "
+    },
+    {
+      "x": 2380,
+      "y": 14572.46875,
+      "width": 1805.2265625,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 380.96875,
+      "x2": 1805.2265625,
+      "y2": 412.46875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "take from the panel keeps the take. While a take is ending, the second button reads \"Finishing the take\" and does nothing; a count-in is cancelled "
+    },
+    {
+      "x": 2380,
+      "y": 14610.265625,
+      "width": 253.6953125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 418.765625,
+      "x2": 253.6953125,
+      "y2": 450.265625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "and names no track."
+    },
+    {
+      "x": 2380,
+      "y": 14648.0625,
+      "width": 1094.234375,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 456.5625,
+      "x2": 1094.234375,
+      "y2": 488.0625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "After the switch the panel closes and one line under the cards says what happened (15)."
+    },
+    {
+      "x": 2380,
+      "y": 14685.859375,
+      "width": 1770.71875,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 494.359375,
+      "x2": 1770.71875,
+      "y2": 525.859375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Frames 03, 10 and 12 to 15 follow the app's Loop settings page as built (four tabs, 1920\u00d71080, Inter). Frames 04 to 09 and 11 are not redrawn "
+    },
+    {
+      "x": 2380,
+      "y": 14723.65625,
+      "width": 1629.5,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 532.15625,
+      "x2": 1629.5,
+      "y2": 563.65625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "here. Frame 07 still shows the earlier refusal, with the reason in place of the description; 03 is the current drawing of a refused card."
+    }
+  ]
+}
