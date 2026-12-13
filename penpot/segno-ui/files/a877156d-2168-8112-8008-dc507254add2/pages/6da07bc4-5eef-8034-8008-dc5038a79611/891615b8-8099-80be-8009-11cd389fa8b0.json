@@ -1,0 +1,193 @@
+{
+  "id": "891615b8-8099-80be-8009-11cd389fa8b0",
+  "name": "note",
+  "type": "text",
+  "x": 9777,
+  "y": 20580,
+  "width": 498,
+  "height": 72,
+  "rotation": 0,
+  "selrect": {
+    "x": 9777,
+    "y": 20580,
+    "width": 498,
+    "height": 72,
+    "x1": 9777,
+    "y1": 20580,
+    "x2": 10275,
+    "y2": 20652
+  },
+  "points": [
+    {
+      "x": 9777,
+      "y": 20580
+    },
+    {
+      "x": 10275,
+      "y": 20580
+    },
+    {
+      "x": 10275,
+      "y": 20652
+    },
+    {
+      "x": 9777,
+      "y": 20652
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "891615b8-8099-80be-8009-11cd39893f31",
+  "frameId": "891615b8-8099-80be-8009-11cd0494b74c",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-height",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.411764705882353",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.411764705882353",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+                "fontSize": "17",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0.25",
+                "fills": [
+                  {
+                    "fillColor": "#9a9aa2",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter",
+                "text": "Each change of contact runs the action once. A latching switch cannot report how long a foot stayed on it, so it has no hold."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+            "fontSize": "17",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0.25",
+            "fills": [
+              {
+                "fillColor": "#9a9aa2",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "positionData": [
+    {
+      "x": 9777,
+      "y": 20602,
+      "width": 468,
+      "height": 20.5,
+      "x1": 0,
+      "y1": 1.5,
+      "x2": 468,
+      "y2": 22,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.25px",
+      "fills": [
+        {
+          "fillColor": "#9a9aa2",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "Each change of contact runs the action once. A latching "
+    },
+    {
+      "x": 9777,
+      "y": 20626,
+      "width": 489.3046875,
+      "height": 20.5,
+      "x1": 0,
+      "y1": 25.5,
+      "x2": 489.3046875,
+      "y2": 46,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.25px",
+      "fills": [
+        {
+          "fillColor": "#9a9aa2",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "switch cannot report how long a foot stayed on it, so it has "
+    },
+    {
+      "x": 9777,
+      "y": 20650,
+      "width": 66.6953125,
+      "height": 20.5,
+      "x1": 0,
+      "y1": 49.5,
+      "x2": 66.6953125,
+      "y2": 70,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.25px",
+      "fills": [
+        {
+          "fillColor": "#9a9aa2",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "no hold."
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc5038a79611"
+}
