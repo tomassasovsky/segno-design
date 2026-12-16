@@ -1,20 +1,20 @@
 {
   "id": "03768417-be1f-4532-8cdd-b5edb4ee7960",
-  "name": "14 presets",
+  "name": "testing status",
   "type": "text",
   "x": 11016,
   "y": 5074.375,
-  "width": 93.391,
+  "width": 374,
   "height": 20,
   "rotation": 0,
   "selrect": {
     "x": 11016,
     "y": 5074.375,
-    "width": 93.391,
+    "width": 374,
     "height": 20,
     "x1": 11016,
     "y1": 5074.375,
-    "x2": 11109.391,
+    "x2": 11390,
     "y2": 5094.375
   },
   "points": [
@@ -23,11 +23,11 @@
       "y": 5074.375
     },
     {
-      "x": 11109.391,
+      "x": 11390,
       "y": 5074.375
     },
     {
-      "x": 11109.391,
+      "x": 11390,
       "y": 5094.375
     },
     {
@@ -58,7 +58,6 @@
   "growType": "auto-width",
   "content": {
     "type": "root",
-    "verticalAlign": "top",
     "children": [
       {
         "type": "paragraph-set",
@@ -71,9 +70,11 @@
                 "lineHeight": "1",
                 "fontStyle": "normal",
                 "textTransform": "none",
+                "textAlign": "left",
                 "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
                 "fontSize": "20",
                 "fontWeight": "400",
+                "textDirection": "ltr",
                 "fontVariantId": "normal-400",
                 "textDecoration": "none",
                 "letterSpacing": "0",
@@ -84,7 +85,7 @@
                   }
                 ],
                 "fontFamily": "Arimo",
-                "text": "14 presets"
+                "text": "Testing Clean Rhythm. Choose it to add it."
               }
             ],
             "textTransform": "none",
@@ -92,6 +93,7 @@
             "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
             "fontSize": "20",
             "fontWeight": "400",
+            "textDirection": "ltr",
             "type": "paragraph",
             "fontVariantId": "normal-400",
             "textDecoration": "none",
@@ -106,20 +108,26 @@
           }
         ]
       }
-    ]
+    ],
+    "verticalAlign": "top"
   },
   "pageId": "6da07bc4-5eef-8034-8008-dc5038578a80",
   "positionData": [
     {
+      "x": 11016,
       "y": 5095.375,
+      "width": 373.53125,
+      "height": 22,
+      "x1": 0,
+      "y1": -1,
+      "x2": 373.53125,
+      "y2": 21,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "20px",
       "fontWeight": "400",
-      "width": 93.391,
       "textDecoration": "none",
-      "letterSpacing": "0px",
-      "x": 11016,
+      "letterSpacing": "normal",
       "fills": [
         {
           "fillColor": "#b5b5b5",
@@ -128,8 +136,7 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "height": 22,
-      "text": "14 presets"
+      "text": "Testing Clean Rhythm. Choose it to add it."
     }
   ]
 }
