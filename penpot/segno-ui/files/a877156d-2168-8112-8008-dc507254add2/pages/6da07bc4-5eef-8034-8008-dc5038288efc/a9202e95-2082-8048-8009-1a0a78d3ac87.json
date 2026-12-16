@@ -5,17 +5,17 @@
   "x": 8900,
   "y": 4376,
   "width": 1840,
-  "height": 437.0000000000009,
+  "height": 504,
   "rotation": 0,
   "selrect": {
     "x": 8900,
     "y": 4376,
     "width": 1840,
-    "height": 437.0000000000009,
+    "height": 504,
     "x1": 8900,
     "y1": 4376,
     "x2": 10740,
-    "y2": 4813.000000000001
+    "y2": 4880
   },
   "points": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "x": 10740,
-      "y": 4813.000000000001
+      "y": 4880
     },
     {
       "x": 8900,
-      "y": 4813.000000000001
+      "y": 4880
     }
   ],
   "transform": {
@@ -173,7 +173,7 @@
                   }
                 ],
                 "fontFamily": "Arimo",
-                "text": "The Harmonizer has 26 settings, more than any other pedal. Its list shows only those its mode reads: Key, Scale and each voice's scale interval in Scale, each voice's chord interval in Auto. The card shows the one scrolling list as columns, read top to bottom and then left to right."
+                "text": "The Harmonizer has 27 settings, more than any other pedal. Its list shows only those its mode reads: Key, Scale and each voice's scale interval in Scale, Chords from and each voice's chord interval in Auto. The card shows the one scrolling list as columns, read top to bottom and then left to right."
               }
             ],
             "textTransform": "none",
@@ -349,7 +349,7 @@
                   }
                 ],
                 "fontFamily": "Arimo",
-                "text": "Auto says under Mode that it sings on an A major chord and does not follow chords yet. The line goes when chords are detected. Auto Source and Tightness are not shown: they change nothing in the sound today."
+                "text": "Chords from lists Input 1 to Input 4 and MIDI: where Auto finds the chord it sings on. An input is heard before any effect; MIDI reads the notes held on any port and channel. Auto starts on A major, and keeps the last chord through silence and once the notes are let go. Tightness is not shown: it changes nothing in the sound."
               }
             ],
             "textTransform": "none",
@@ -626,16 +626,16 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "The Harmonizer has 26 settings, more than any other pedal. Its list shows only those its mode reads: Key, Scale and each voice's scale interval in "
+      "text": "The Harmonizer has 27 settings, more than any other pedal. Its list shows only those its mode reads: Key, Scale and each voice's scale interval in "
     },
     {
       "x": 8900,
       "y": 4509.28125,
-      "width": 1629.71875,
+      "width": 1783.7890625,
       "height": 31.5,
       "x1": 0,
       "y1": 101.78125,
-      "x2": 1629.71875,
+      "x2": 1783.7890625,
       "y2": 133.28125,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -651,17 +651,42 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "Scale, each voice's chord interval in Auto. The card shows the one scrolling list as columns, read top to bottom and then left to right."
+      "text": "Scale, Chords from and each voice's chord interval in Auto. The card shows the one scrolling list as columns, read top to bottom and then left to "
     },
     {
       "x": 8900,
       "y": 4542.875,
-      "width": 7.78125,
+      "width": 62.25,
       "height": 31.5,
       "x1": 0,
       "y1": 135.375,
-      "x2": 7.78125,
+      "x2": 62.25,
       "y2": 166.875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "right."
+    },
+    {
+      "x": 8900,
+      "y": 4576.46875,
+      "width": 7.78125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 168.96875,
+      "x2": 7.78125,
+      "y2": 200.46875,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -680,13 +705,13 @@
     },
     {
       "x": 8900,
-      "y": 4576.46875,
+      "y": 4610.0625,
       "width": 1692.484375,
       "height": 31.5,
       "x1": 0,
-      "y1": 168.96875,
+      "y1": 202.5625,
       "x2": 1692.484375,
-      "y2": 200.46875,
+      "y2": 234.0625,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -705,37 +730,12 @@
     },
     {
       "x": 8900,
-      "y": 4610.0625,
+      "y": 4643.65625,
       "width": 7.78125,
       "height": 31.5,
       "x1": 0,
-      "y1": 202.5625,
-      "x2": 7.78125,
-      "y2": 234.0625,
-      "fontStyle": "normal",
-      "textTransform": "none",
-      "fontSize": "28px",
-      "fontWeight": "400",
-      "textDecoration": "none",
-      "letterSpacing": "normal",
-      "fills": [
-        {
-          "fillColor": "#a3adbd",
-          "fillOpacity": 1
-        }
-      ],
-      "direction": "ltr",
-      "fontFamily": "Arimo",
-      "text": "\u00a0"
-    },
-    {
-      "x": 8900,
-      "y": 4643.65625,
-      "width": 1815.4375,
-      "height": 31.5,
-      "x1": 0,
       "y1": 236.15625,
-      "x2": 1815.4375,
+      "x2": 7.78125,
       "y2": 267.65625,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -751,16 +751,16 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "Auto says under Mode that it sings on an A major chord and does not follow chords yet. The line goes when chords are detected. Auto Source and "
+      "text": "\u00a0"
     },
     {
       "x": 8900,
       "y": 4677.25,
-      "width": 814.109375,
+      "width": 1814.2734375,
       "height": 31.5,
       "x1": 0,
       "y1": 269.75,
-      "x2": 814.109375,
+      "x2": 1814.2734375,
       "y2": 301.25,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -776,16 +776,16 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "Tightness are not shown: they change nothing in the sound today."
+      "text": "Chords from lists Input 1 to Input 4 and MIDI: where Auto finds the chord it sings on. An input is heard before any effect; MIDI reads the notes held "
     },
     {
       "x": 8900,
       "y": 4710.84375,
-      "width": 7.78125,
+      "width": 1811.828125,
       "height": 31.5,
       "x1": 0,
       "y1": 303.34375,
-      "x2": 7.78125,
+      "x2": 1811.828125,
       "y2": 334.84375,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -801,16 +801,16 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "\u00a0"
+      "text": "on any port and channel. Auto starts on A major, and keeps the last chord through silence and once the notes are let go. Tightness is not shown: it "
     },
     {
       "x": 8900,
       "y": 4744.4375,
-      "width": 1323.046875,
+      "width": 373.625,
       "height": 31.5,
       "x1": 0,
       "y1": 336.9375,
-      "x2": 1323.046875,
+      "x2": 373.625,
       "y2": 368.4375,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -826,7 +826,7 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "Changing the mode keeps both intervals, and a pedal or MIDI control assigned to a hidden setting keeps it."
+      "text": "changes nothing in the sound."
     },
     {
       "x": 8900,
@@ -856,12 +856,62 @@
     {
       "x": 8900,
       "y": 4811.625,
-      "width": 1407.7265625,
+      "width": 1323.046875,
       "height": 31.5,
       "x1": 0,
       "y1": 404.125,
-      "x2": 1407.7265625,
+      "x2": 1323.046875,
       "y2": 435.625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Changing the mode keeps both intervals, and a pedal or MIDI control assigned to a hidden setting keeps it."
+    },
+    {
+      "x": 8900,
+      "y": 4845.21875,
+      "width": 7.78125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 437.71875,
+      "x2": 7.78125,
+      "y2": 469.21875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "\u00a0"
+    },
+    {
+      "x": 8900,
+      "y": 4878.8125,
+      "width": 1407.7265625,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 471.3125,
+      "x2": 1407.7265625,
+      "y2": 502.8125,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
