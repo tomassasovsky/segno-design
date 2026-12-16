@@ -5,17 +5,17 @@
   "x": 10980,
   "y": 25882,
   "width": 1840,
-  "height": 144,
+  "height": 173,
   "rotation": 0,
   "selrect": {
     "x": 10980,
     "y": 25882,
     "width": 1840,
-    "height": 144,
+    "height": 173,
     "x1": 10980,
     "y1": 25882,
     "x2": 12820,
-    "y2": 26026
+    "y2": 26055
   },
   "points": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "x": 12820,
-      "y": 26026
+      "y": 26055
     },
     {
       "x": 10980,
-      "y": 26026
+      "y": 26055
     }
   ],
   "transform": {
@@ -129,7 +129,7 @@
                   }
                 ],
                 "fontFamily": "Arimo",
-                "text": "The title row has one message place, left of its buttons. It shows \"Saved\" after a save (frame 25). In the warning colour it shows a failed or uncertain save (frame 24), or that the saved setup cannot be read (frame 22; Save is enabled there and enables the replacement setup). While saving, Save reads \"Saving\" and input is absorbed (frame 23). Loading and a failed load show the top bar, the title and one centred line (frames 20 and 21). A control whose target no longer exists stays in the list with a warning (frame 11). The clear dialog\u2019s second paragraph is the text that ships with Part 5; until then the app\u2019s text ends \"Track controls stay as set.\""
+                "text": "The title row has one message place, left of its buttons. It shows \"Saved\" after a save (frame 25). In the warning colour it shows the first of these that applies: a Press that sounds an instrument While held with a Hold beside it, as \"Track 1: While held needs Hold set to None.\", which keeps Save off until that Hold is None; an uncertain save, then a failed one (frame 24); or that the saved setup cannot be read (frame 22; Save is enabled there and enables the replacement setup). While saving, Save reads \"Saving\" and input is absorbed (frame 23). Loading and a failed load show the top bar, the title and one centred line (frames 20 and 21). A control whose target no longer exists stays in the list with a warning (frame 11). The clear dialog ships with the text drawn in its frame."
               }
             ],
             "textTransform": "none",
@@ -185,11 +185,11 @@
     {
       "x": 10980,
       "y": 25938.296875,
-      "width": 1831.265625,
+      "width": 1805.9453125,
       "height": 26.5,
       "x1": 0,
       "y1": 29.796875,
-      "x2": 1831.265625,
+      "x2": 1805.9453125,
       "y2": 56.296875,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -205,16 +205,16 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "The title row has one message place, left of its buttons. It shows \"Saved\" after a save (frame 25). In the warning colour it shows a failed or uncertain save (frame 24), or that "
+      "text": "The title row has one message place, left of its buttons. It shows \"Saved\" after a save (frame 25). In the warning colour it shows the first of these that applies: a Press that "
     },
     {
       "x": 10980,
       "y": 25967.09375,
-      "width": 1828.796875,
+      "width": 1798,
       "height": 26.5,
       "x1": 0,
       "y1": 58.59375,
-      "x2": 1828.796875,
+      "x2": 1798,
       "y2": 85.09375,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -230,16 +230,16 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "the saved setup cannot be read (frame 22; Save is enabled there and enables the replacement setup). While saving, Save reads \"Saving\" and input is absorbed (frame 23). "
+      "text": "sounds an instrument While held with a Hold beside it, as \"Track 1: While held needs Hold set to None.\", which keeps Save off until that Hold is None; an uncertain save, "
     },
     {
       "x": 10980,
       "y": 25995.890625,
-      "width": 1806.3984375,
+      "width": 1754.390625,
       "height": 26.5,
       "x1": 0,
       "y1": 87.390625,
-      "x2": 1806.3984375,
+      "x2": 1754.390625,
       "y2": 113.890625,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -255,16 +255,16 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "Loading and a failed load show the top bar, the title and one centred line (frames 20 and 21). A control whose target no longer exists stays in the list with a warning (frame "
+      "text": "then a failed one (frame 24); or that the saved setup cannot be read (frame 22; Save is enabled there and enables the replacement setup). While saving, Save reads "
     },
     {
       "x": 10980,
       "y": 26024.6875,
-      "width": 1392.4609375,
+      "width": 1795.5234375,
       "height": 26.5,
       "x1": 0,
       "y1": 116.1875,
-      "x2": 1392.4609375,
+      "x2": 1795.5234375,
       "y2": 142.6875,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -280,7 +280,32 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "11). The clear dialog\u2019s second paragraph is the text that ships with Part 5; until then the app\u2019s text ends \"Track controls stay as set.\""
+      "text": "\"Saving\" and input is absorbed (frame 23). Loading and a failed load show the top bar, the title and one centred line (frames 20 and 21). A control whose target no longer "
+    },
+    {
+      "x": 10980,
+      "y": 26053.484375,
+      "width": 1084.8984375,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 144.984375,
+      "x2": 1084.8984375,
+      "y2": 171.484375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "exists stays in the list with a warning (frame 11). The clear dialog ships with the text drawn in its frame."
     }
   ],
   "pageId": "6da07bc4-5eef-8034-8008-dc5038a79611"
