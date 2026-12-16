@@ -1,0 +1,143 @@
+{
+  "id": "891615b8-8099-80be-8009-11cc90b3c953",
+  "name": "Record and Mute caption",
+  "type": "text",
+  "x": 11012,
+  "y": 19416,
+  "width": 142,
+  "height": 24,
+  "rotation": 0,
+  "selrect": {
+    "x": 11012,
+    "y": 19416,
+    "width": 142,
+    "height": 24,
+    "x1": 11012,
+    "y1": 19416,
+    "x2": 11154,
+    "y2": 19440
+  },
+  "points": [
+    {
+      "x": 11012,
+      "y": 19416
+    },
+    {
+      "x": 11154,
+      "y": 19416
+    },
+    {
+      "x": 11154,
+      "y": 19440
+    },
+    {
+      "x": 11012,
+      "y": 19440
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "891615b8-8099-80be-8009-11cc9267139d",
+  "frameId": "891615b8-8099-80be-8009-11cc50636d3c",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.411764705882353",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.411764705882353",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+                "fontSize": "17",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0.25",
+                "fills": [
+                  {
+                    "fillColor": "#9a9aa2",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter",
+                "text": "Record and Mute"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+            "fontSize": "17",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0.25",
+            "fills": [
+              {
+                "fillColor": "#9a9aa2",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "positionData": [
+    {
+      "x": 11012,
+      "y": 19438,
+      "width": 141.0625,
+      "height": 20.5,
+      "x1": 0,
+      "y1": 1.5,
+      "x2": 141.0625,
+      "y2": 22,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "0.25px",
+      "fills": [
+        {
+          "fillColor": "#9a9aa2",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "Record and Mute"
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc5038a79611"
+}

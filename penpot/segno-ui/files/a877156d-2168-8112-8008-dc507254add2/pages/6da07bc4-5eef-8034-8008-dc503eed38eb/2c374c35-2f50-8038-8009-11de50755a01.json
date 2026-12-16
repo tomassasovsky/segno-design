@@ -1,0 +1,139 @@
+{
+  "id": "2c374c35-2f50-8038-8009-11de50755a01",
+  "name": "Assign notes, sustain or sound controls",
+  "type": "text",
+  "x": 3726,
+  "y": 103234,
+  "width": 314,
+  "height": 18,
+  "rotation": 0,
+  "selrect": {
+    "x": 3726,
+    "y": 103234,
+    "width": 314,
+    "height": 18,
+    "x1": 3726,
+    "y1": 103234,
+    "x2": 4040,
+    "y2": 103252
+  },
+  "points": [
+    {
+      "x": 3726,
+      "y": 103234
+    },
+    {
+      "x": 4040,
+      "y": 103234
+    },
+    {
+      "x": 4040,
+      "y": 103252
+    },
+    {
+      "x": 3726,
+      "y": 103252
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2c374c35-2f50-8038-8009-11de50755a00",
+  "frameId": "2c374c35-2f50-8038-8009-11de50755a00",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "verticalAlign": "top",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "18",
+                "fontWeight": "400",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#b6c7de",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Assign notes, sustain or sound controls"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "18",
+            "fontWeight": "400",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#b6c7de",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ]
+  },
+  "pageId": "6da07bc4-5eef-8034-8008-dc503eed38eb",
+  "positionData": [
+    {
+      "x": 3726,
+      "y": 103253.25,
+      "width": 313.26666259765625,
+      "height": 20.5,
+      "x1": 0,
+      "y1": -1.25,
+      "x2": 313.26666259765625,
+      "y2": 19.25,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#b6c7de",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Assign notes, sustain or sound controls"
+    }
+  ]
+}

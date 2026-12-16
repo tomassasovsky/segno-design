@@ -1,0 +1,143 @@
+{
+  "id": "2c374c35-2f50-8038-8009-11f456a2ff63",
+  "name": "Key refused message",
+  "type": "text",
+  "x": 6981,
+  "y": 101037,
+  "width": 368,
+  "height": 23,
+  "rotation": 0,
+  "selrect": {
+    "x": 6981,
+    "y": 101037,
+    "width": 368,
+    "height": 23,
+    "x1": 6981,
+    "y1": 101037,
+    "x2": 7349,
+    "y2": 101060
+  },
+  "points": [
+    {
+      "x": 6981,
+      "y": 101037
+    },
+    {
+      "x": 7349,
+      "y": 101037
+    },
+    {
+      "x": 7349,
+      "y": 101060
+    },
+    {
+      "x": 6981,
+      "y": 101060
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2c374c35-2f50-8038-8009-11f4450f469d",
+  "frameId": "2c374c35-2f50-8038-8009-11f4450f469d",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "19",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#e0a94a",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Choose a letter, number or punctuation key."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "19",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#e0a94a",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 6981,
+      "y": 101059.39999389648,
+      "width": 367.25,
+      "height": 22,
+      "x1": 0,
+      "y1": 0.399993896484375,
+      "x2": 367.25,
+      "y2": 22.399993896484375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "19px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#e0a94a",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Choose a letter, number or punctuation key."
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc503eed38eb"
+}
