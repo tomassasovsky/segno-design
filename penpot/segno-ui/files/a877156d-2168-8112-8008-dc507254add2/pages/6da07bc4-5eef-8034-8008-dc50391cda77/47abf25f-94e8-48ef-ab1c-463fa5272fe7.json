@@ -2,37 +2,37 @@
   "id": "47abf25f-94e8-48ef-ab1c-463fa5272fe7",
   "name": "Volume",
   "type": "text",
-  "x": 2509,
-  "y": 19233,
-  "width": 83.391,
+  "x": 4589,
+  "y": 17961,
+  "width": 84,
   "height": 25,
   "rotation": 0,
   "selrect": {
-    "x": 2509,
-    "y": 19233,
-    "width": 83.391,
+    "x": 4589,
+    "y": 17961,
+    "width": 84,
     "height": 25,
-    "x1": 2509,
-    "y1": 19233,
-    "x2": 2592.391,
-    "y2": 19258
+    "x1": 4589,
+    "y1": 17961,
+    "x2": 4673,
+    "y2": 17986
   },
   "points": [
     {
-      "x": 2509,
-      "y": 19233
+      "x": 4589,
+      "y": 17961
     },
     {
-      "x": 2592.391,
-      "y": 19233
+      "x": 4673,
+      "y": 17961
     },
     {
-      "x": 2592.391,
-      "y": 19258
+      "x": 4673,
+      "y": 17986
     },
     {
-      "x": 2509,
-      "y": 19258
+      "x": 4589,
+      "y": 17986
     }
   ],
   "transform": {
@@ -111,15 +111,20 @@
   "pageId": "6da07bc4-5eef-8034-8008-dc50391cda77",
   "positionData": [
     {
-      "y": 19259,
+      "x": 4589,
+      "y": 17987.5,
+      "width": 83.390625,
+      "height": 28,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 83.390625,
+      "y2": 26.5,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "25px",
       "fontWeight": "400",
-      "width": 83.391,
       "textDecoration": "none",
-      "letterSpacing": "0px",
-      "x": 2509,
+      "letterSpacing": "normal",
       "fills": [
         {
           "fillColor": "#e7edf6",
@@ -128,7 +133,6 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "height": 28,
       "text": "Volume"
     }
   ]

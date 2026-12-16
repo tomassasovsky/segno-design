@@ -2,37 +2,37 @@
   "id": "e9ae851a-70d3-4b7c-afef-bfae7678fac6",
   "name": "Input 3 \u00b7 Keyboard left",
   "type": "text",
-  "x": 433,
-  "y": 19393,
-  "width": 285.344,
+  "x": 2513,
+  "y": 18121,
+  "width": 286,
   "height": 29,
   "rotation": 0,
   "selrect": {
-    "x": 433,
-    "y": 19393,
-    "width": 285.344,
+    "x": 2513,
+    "y": 18121,
+    "width": 286,
     "height": 29,
-    "x1": 433,
-    "y1": 19393,
-    "x2": 718.344,
-    "y2": 19422
+    "x1": 2513,
+    "y1": 18121,
+    "x2": 2799,
+    "y2": 18150
   },
   "points": [
     {
-      "x": 433,
-      "y": 19393
+      "x": 2513,
+      "y": 18121
     },
     {
-      "x": 718.344,
-      "y": 19393
+      "x": 2799,
+      "y": 18121
     },
     {
-      "x": 718.344,
-      "y": 19422
+      "x": 2799,
+      "y": 18150
     },
     {
-      "x": 433,
-      "y": 19422
+      "x": 2513,
+      "y": 18150
     }
   ],
   "transform": {
@@ -111,15 +111,20 @@
   "pageId": "6da07bc4-5eef-8034-8008-dc50391cda77",
   "positionData": [
     {
-      "y": 19423,
+      "x": 2513,
+      "y": 18151.5,
+      "width": 285.34375,
+      "height": 32.5,
+      "x1": 0,
+      "y1": -2,
+      "x2": 285.34375,
+      "y2": 30.5,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "29px",
       "fontWeight": "400",
-      "width": 285.344,
       "textDecoration": "none",
-      "letterSpacing": "0px",
-      "x": 433,
+      "letterSpacing": "normal",
       "fills": [
         {
           "fillColor": "#e7edf6",
@@ -128,7 +133,6 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "height": 32,
       "text": "Input 3 \u00b7 Keyboard left"
     }
   ]

@@ -3,36 +3,36 @@
   "name": "c \/ States and messages \u00b7 O2",
   "type": "text",
   "x": 10980,
-  "y": 25882,
+  "y": 25939,
   "width": 1840,
-  "height": 173,
+  "height": 231,
   "rotation": 0,
   "selrect": {
     "x": 10980,
-    "y": 25882,
+    "y": 25939,
     "width": 1840,
-    "height": 173,
+    "height": 231,
     "x1": 10980,
-    "y1": 25882,
+    "y1": 25939,
     "x2": 12820,
-    "y2": 26055
+    "y2": 26170
   },
   "points": [
     {
       "x": 10980,
-      "y": 25882
+      "y": 25939
     },
     {
       "x": 12820,
-      "y": 25882
+      "y": 25939
     },
     {
       "x": 12820,
-      "y": 26055
+      "y": 26170
     },
     {
       "x": 10980,
-      "y": 26055
+      "y": 26170
     }
   ],
   "transform": {
@@ -129,7 +129,7 @@
                   }
                 ],
                 "fontFamily": "Arimo",
-                "text": "The title row has one message place, left of its buttons. It shows \"Saved\" after a save (frame 25). In the warning colour it shows the first of these that applies: a Press that sounds an instrument While held with a Hold beside it, as \"Track 1: While held needs Hold set to None.\", which keeps Save off until that Hold is None; an uncertain save, then a failed one (frame 24); or that the saved setup cannot be read (frame 22; Save is enabled there and enables the replacement setup). While saving, Save reads \"Saving\" and input is absorbed (frame 23). Loading and a failed load show the top bar, the title and one centred line (frames 20 and 21). A control whose target no longer exists stays in the list with a warning (frame 11). The clear dialog ships with the text drawn in its frame."
+                "text": "The title row has one message place, left of its buttons. It shows \"Saved\" after a save (frame 25). In the warning colour it shows the first of these that applies: a Press that sounds an instrument While held with a Hold beside it, as \"Track 1: While held needs Hold set to None.\", which keeps Save off until that Hold is None; an uncertain save, then one refused because the controls are more than the pedals can hold, which keeps the draft, then a failed one (frame 24); or that the saved setup cannot be read (frame 22; Save is enabled there and enables the replacement setup). While saving, Save reads \"Saving\" and input is absorbed (frame 23). Loading and a failed load show the top bar, the title and one centred line (frames 20 and 21). A jack's switch is named in the first message as \"CTRL 1\", or \"CTRL 1 \u00b7 Button 2\" on a dual switch. A control whose target no longer exists stays in the list with a warning (frame 11). A control that cannot be moved now shows its value in its tile and the reason in its dialog, in place of the line over the values. The clear dialog ships with the text drawn in its frame."
               }
             ],
             "textTransform": "none",
@@ -159,7 +159,7 @@
   "positionData": [
     {
       "x": 10980,
-      "y": 25909.5,
+      "y": 25966.5,
       "width": 309.484375,
       "height": 26.5,
       "x1": 0,
@@ -184,7 +184,7 @@
     },
     {
       "x": 10980,
-      "y": 25938.296875,
+      "y": 25995.296875,
       "width": 1805.9453125,
       "height": 26.5,
       "x1": 0,
@@ -209,7 +209,7 @@
     },
     {
       "x": 10980,
-      "y": 25967.09375,
+      "y": 26024.09375,
       "width": 1798,
       "height": 26.5,
       "x1": 0,
@@ -234,12 +234,12 @@
     },
     {
       "x": 10980,
-      "y": 25995.890625,
-      "width": 1754.390625,
+      "y": 26052.890625,
+      "width": 1834.46875,
       "height": 26.5,
       "x1": 0,
       "y1": 87.390625,
-      "x2": 1754.390625,
+      "x2": 1834.46875,
       "y2": 113.890625,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -255,16 +255,16 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "then a failed one (frame 24); or that the saved setup cannot be read (frame 22; Save is enabled there and enables the replacement setup). While saving, Save reads "
+      "text": "then one refused because the controls are more than the pedals can hold, which keeps the draft, then a failed one (frame 24); or that the saved setup cannot be read (frame "
     },
     {
       "x": 10980,
-      "y": 26024.6875,
-      "width": 1795.5234375,
+      "y": 26081.6875,
+      "width": 1827.53125,
       "height": 26.5,
       "x1": 0,
       "y1": 116.1875,
-      "x2": 1795.5234375,
+      "x2": 1827.53125,
       "y2": 142.6875,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -280,16 +280,16 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "\"Saving\" and input is absorbed (frame 23). Loading and a failed load show the top bar, the title and one centred line (frames 20 and 21). A control whose target no longer "
+      "text": "22; Save is enabled there and enables the replacement setup). While saving, Save reads \"Saving\" and input is absorbed (frame 23). Loading and a failed load show the top "
     },
     {
       "x": 10980,
-      "y": 26053.484375,
-      "width": 1084.8984375,
+      "y": 26110.484375,
+      "width": 1797.7734375,
       "height": 26.5,
       "x1": 0,
       "y1": 144.984375,
-      "x2": 1084.8984375,
+      "x2": 1797.7734375,
       "y2": 171.484375,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -305,7 +305,57 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "exists stays in the list with a warning (frame 11). The clear dialog ships with the text drawn in its frame."
+      "text": "bar, the title and one centred line (frames 20 and 21). A jack's switch is named in the first message as \"CTRL 1\", or \"CTRL 1 \u00b7 Button 2\" on a dual switch. A control whose "
+    },
+    {
+      "x": 10980,
+      "y": 26139.28125,
+      "width": 1839.2109375,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 173.78125,
+      "x2": 1839.2109375,
+      "y2": 200.28125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "target no longer exists stays in the list with a warning (frame 11). A control that cannot be moved now shows its value in its tile and the reason in its dialog, in place of the line "
+    },
+    {
+      "x": 10980,
+      "y": 26168.078125,
+      "width": 746.59375,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 202.578125,
+      "x2": 746.59375,
+      "y2": 229.078125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "over the values. The clear dialog ships with the text drawn in its frame."
     }
   ],
   "pageId": "6da07bc4-5eef-8034-8008-dc5038a79611"

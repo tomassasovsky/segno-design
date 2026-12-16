@@ -5,17 +5,17 @@
   "x": 10980,
   "y": 24940,
   "width": 1840,
-  "height": 173,
+  "height": 202,
   "rotation": 0,
   "selrect": {
     "x": 10980,
     "y": 24940,
     "width": 1840,
-    "height": 173,
+    "height": 202,
     "x1": 10980,
     "y1": 24940,
     "x2": 12820,
-    "y2": 25113
+    "y2": 25142
   },
   "points": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "x": 12820,
-      "y": 25113
+      "y": 25142
     },
     {
       "x": 10980,
-      "y": 25113
+      "y": 25142
     }
   ],
   "transform": {
@@ -129,7 +129,7 @@
                   }
                 ],
                 "fontFamily": "Arimo",
-                "text": "Settings > Pedals is one screen for the ten console pedals and both CTRL jacks. It replaces the Track controls tab and the Custom controls tab that frames 01 and 02 of this page used to draw, the External pedals page (pages 09 and 24), and Effects > Pedal assignments. The top bar has two tabs, Pedals and LED colors. LED colors (frames 03, 04, 05) is not changed. Selecting a pedal or a jack on the map shows its editor under the map. One draft and one Save cover everything on the tab. Frames 01, 02, 06 to 25 and the clear dialog draw the finished screen. It ships in parts. Part 1 is the built-in pedals\u2019 editor: Press, Hold, the two colours, the Record and Mute field, MODE and BANK. Until Part 2 the map has no jack tiles and the title row keeps an External pedals button that opens the old page."
+                "text": "Settings > Pedals is one screen for the ten console pedals and both CTRL jacks. It replaces the Track controls tab and the Custom controls tab that frames 01 and 02 of this page used to draw, the External pedals page (pages 09 and 24), and Effects > Pedal assignments. The top bar has two tabs, Pedals and LED colors. LED colors (frames 03, 04, 05) is not changed. Selecting a pedal or a jack on the map shows its editor under the map. One draft and one Save cover everything on the tab. Frames 01, 02, 06 to 25 and the clear dialog draw the finished screen. It ships in parts. Part 1 is the built-in pedals\u2019 editor: Press, Hold, the two colours, the Record and Mute field, MODE and BANK. Part 2 is the two jacks, frames 12 to 19 and the \"more\" place of frame 10; the External pedals page and its button are gone. Calibrate, Choose a destination and Choose a control stay pages of their own (page 09)."
               }
             ],
             "textTransform": "none",
@@ -285,11 +285,11 @@
     {
       "x": 10980,
       "y": 25111.484375,
-      "width": 1179.3984375,
+      "width": 1812.796875,
       "height": 26.5,
       "x1": 0,
       "y1": 144.984375,
-      "x2": 1179.3984375,
+      "x2": 1812.796875,
       "y2": 171.484375,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -305,7 +305,32 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "Until Part 2 the map has no jack tiles and the title row keeps an External pedals button that opens the old page."
+      "text": "Part 2 is the two jacks, frames 12 to 19 and the \"more\" place of frame 10; the External pedals page and its button are gone. Calibrate, Choose a destination and Choose a "
+    },
+    {
+      "x": 10980,
+      "y": 25140.28125,
+      "width": 441.5859375,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 173.78125,
+      "x2": 441.5859375,
+      "y2": 200.28125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "control stay pages of their own (page 09)."
     }
   ],
   "pageId": "6da07bc4-5eef-8034-8008-dc5038a79611"

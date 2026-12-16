@@ -1,0 +1,287 @@
+{
+  "id": "a9202e95-2082-8048-8009-1a9b6235e3ca",
+  "name": "c \/ Reached from the Pedals screen \u00b7 SEG-197",
+  "type": "text",
+  "x": 4460,
+  "y": 19336,
+  "width": 1840,
+  "height": 196,
+  "rotation": 0,
+  "selrect": {
+    "x": 4460,
+    "y": 19336,
+    "width": 1840,
+    "height": 196,
+    "x1": 4460,
+    "y1": 19336,
+    "x2": 6300,
+    "y2": 19532
+  },
+  "points": [
+    {
+      "x": 4460,
+      "y": 19336
+    },
+    {
+      "x": 6300,
+      "y": 19336
+    },
+    {
+      "x": 6300,
+      "y": 19532
+    },
+    {
+      "x": 4460,
+      "y": 19532
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "f1f112df-e6be-4497-af11-197ce9788871",
+  "frameId": "f1f112df-e6be-4497-af11-197ce9788871",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-height",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "c\/ Reached from the Pedals screen \u00b7 SEG-197"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "The External pedals page is gone. CTRL 1 and CTRL 2 are set up on the Pedals screen (page 08, frames 12 to 19), and the frames that drew the old page were deleted from here. The five frames left are pages the app still shows, opened from page 08: Calibrate from an expression pedal's meter (frame 15 there), and Choose a destination, then Choose a control, from Add control or from Change control in the control dialog (frames 17 to 19 there). Back returns to the Pedals screen with the same jack selected. What is chosen goes into that screen's draft, so its one Save stores it."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 4460,
+      "y": 19371,
+      "width": 577.390625,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 3.5,
+      "x2": 577.390625,
+      "y2": 35,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "c\/ Reached from the Pedals screen \u00b7 SEG-197"
+    },
+    {
+      "x": 4460,
+      "y": 19410.1953125,
+      "width": 1806.5234375,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 42.6953125,
+      "x2": 1806.5234375,
+      "y2": 74.1953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "The External pedals page is gone. CTRL 1 and CTRL 2 are set up on the Pedals screen (page 08, frames 12 to 19), and the frames that drew the "
+    },
+    {
+      "x": 4460,
+      "y": 19449.390625,
+      "width": 1783.84375,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 81.890625,
+      "x2": 1783.84375,
+      "y2": 113.390625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "old page were deleted from here. The five frames left are pages the app still shows, opened from page 08: Calibrate from an expression pedal's "
+    },
+    {
+      "x": 4460,
+      "y": 19488.5859375,
+      "width": 1816.296875,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 121.0859375,
+      "x2": 1816.296875,
+      "y2": 152.5859375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "meter (frame 15 there), and Choose a destination, then Choose a control, from Add control or from Change control in the control dialog (frames 17 "
+    },
+    {
+      "x": 4460,
+      "y": 19527.78125,
+      "width": 1807.5859375,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 160.28125,
+      "x2": 1807.5859375,
+      "y2": 191.78125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "to 19 there). Back returns to the Pedals screen with the same jack selected. What is chosen goes into that screen's draft, so its one Save stores it."
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc50391cda77"
+}
