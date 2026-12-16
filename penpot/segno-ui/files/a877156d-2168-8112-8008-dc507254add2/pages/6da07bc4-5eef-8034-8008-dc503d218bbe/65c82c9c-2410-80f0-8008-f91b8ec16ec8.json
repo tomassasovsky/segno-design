@@ -1,38 +1,38 @@
 {
   "id": "65c82c9c-2410-80f0-8008-f91b8ec16ec8",
-  "name": "c \/ Sessions in the picker \u00b7 #1910",
+  "name": "c \/ Replaced by the Pedals screen \u00b7 SEG-197",
   "type": "text",
-  "x": 8900,
-  "y": 49920,
+  "x": 6820,
+  "y": 48648,
   "width": 1840,
-  "height": 101,
+  "height": 135,
   "rotation": 0,
   "selrect": {
-    "x": 8900,
-    "y": 49920,
+    "x": 6820,
+    "y": 48648,
     "width": 1840,
-    "height": 101,
-    "x1": 8900,
-    "y1": 49920,
-    "x2": 10740,
-    "y2": 50021
+    "height": 135,
+    "x1": 6820,
+    "y1": 48648,
+    "x2": 8660,
+    "y2": 48783
   },
   "points": [
     {
-      "x": 8900,
-      "y": 49920
+      "x": 6820,
+      "y": 48648
     },
     {
-      "x": 10740,
-      "y": 49920
+      "x": 8660,
+      "y": 48648
     },
     {
-      "x": 10740,
-      "y": 50021
+      "x": 8660,
+      "y": 48783
     },
     {
-      "x": 8900,
-      "y": 50021
+      "x": 6820,
+      "y": 48783
     }
   ],
   "transform": {
@@ -85,7 +85,7 @@
                   }
                 ],
                 "fontFamily": "Arimo",
-                "text": "c\/ Sessions in the picker \u00b7 #1910"
+                "text": "c\/ Replaced by the Pedals screen \u00b7 SEG-197"
               }
             ],
             "textTransform": "none",
@@ -129,7 +129,7 @@
                   }
                 ],
                 "fontFamily": "Arimo",
-                "text": "This picker is the one Pedal setup uses (page 08). It lists Sessions with the modes and functions, and the two session commands, New session and Save session. Load previous session and Load next session are not listed: the Sessions face replaced them (page 19). The reasoning is in the c\/ note on page 08."
+                "text": "This page drew Press and Hold of a CTRL switch on the External pedals page, with the function list inside that page. The page is gone. A jack's Press, Hold and On change are fields on the Pedals screen (page 08, frames 12 to 14), and each opens the action sheet the built-in pedals use. The sheet lists the same functions, tracks and FX pedals these frames listed, and Sessions with its two commands (the c\/ note on page 08)."
               }
             ],
             "textTransform": "none",
@@ -158,14 +158,14 @@
   "constraintsH": "left",
   "positionData": [
     {
-      "x": 8900,
-      "y": 49950.55000305176,
-      "width": 346.8833312988281,
-      "height": 27.5,
+      "x": 6820,
+      "y": 48678,
+      "width": 477.5859375,
+      "height": 26.5,
       "x1": 0,
-      "y1": 3.0500030517578125,
-      "x2": 346.8833312988281,
-      "y2": 30.550003051757812,
+      "y1": 3.5,
+      "x2": 477.5859375,
+      "y2": 30,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "24px",
@@ -180,17 +180,17 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "c\/ Sessions in the picker \u00b7 #1910"
+      "text": "c\/ Replaced by the Pedals screen \u00b7 SEG-197"
     },
     {
-      "x": 8900,
-      "y": 49984.149993896484,
-      "width": 1755.7833251953125,
-      "height": 27.5,
+      "x": 6820,
+      "y": 48711.59375,
+      "width": 1826.9765625,
+      "height": 26.5,
       "x1": 0,
-      "y1": 36.649993896484375,
-      "x2": 1755.7833251953125,
-      "y2": 64.14999389648438,
+      "y1": 37.09375,
+      "x2": 1826.9765625,
+      "y2": 63.59375,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "24px",
@@ -205,17 +205,17 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "This picker is the one Pedal setup uses (page 08). It lists Sessions with the modes and functions, and the two session commands, New loop and Save session. Load "
+      "text": "This page drew Press and Hold of a CTRL switch on the External pedals page, with the function list inside that page. The page is gone. A jack's Press, Hold and On change "
     },
     {
-      "x": 8900,
-      "y": 50017.75,
-      "width": 1509.11669921875,
-      "height": 27.5,
+      "x": 6820,
+      "y": 48745.1875,
+      "width": 1763.265625,
+      "height": 26.5,
       "x1": 0,
-      "y1": 70.25,
-      "x2": 1509.11669921875,
-      "y2": 97.75,
+      "y1": 70.6875,
+      "x2": 1763.265625,
+      "y2": 97.1875,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "24px",
@@ -230,7 +230,32 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "previous session and Load next session are not listed: the Sessions face replaced them (page 19). The reasoning is in the c\/ note on page 08."
+      "text": "are fields on the Pedals screen (page 08, frames 12 to 14), and each opens the action sheet the built-in pedals use. The sheet lists the same functions, tracks and FX "
+    },
+    {
+      "x": 6820,
+      "y": 48778.78125,
+      "width": 952.5,
+      "height": 26.5,
+      "x1": 0,
+      "y1": 104.28125,
+      "x2": 952.5,
+      "y2": 130.78125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "pedals these frames listed, and Sessions with its two commands (the c\/ note on page 08)."
     }
   ],
   "pageId": "6da07bc4-5eef-8034-8008-dc503d218bbe"

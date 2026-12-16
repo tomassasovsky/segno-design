@@ -2,37 +2,37 @@
   "id": "15f44fc2-7fa9-4cde-ac99-78890d5e5df8",
   "name": "Input 1 \u00b7 Acoustic guitar",
   "type": "text",
-  "x": 433,
-  "y": 19279,
-  "width": 303.063,
+  "x": 2513,
+  "y": 18007,
+  "width": 304,
   "height": 29,
   "rotation": 0,
   "selrect": {
-    "x": 433,
-    "y": 19279,
-    "width": 303.063,
+    "x": 2513,
+    "y": 18007,
+    "width": 304,
     "height": 29,
-    "x1": 433,
-    "y1": 19279,
-    "x2": 736.063,
-    "y2": 19308
+    "x1": 2513,
+    "y1": 18007,
+    "x2": 2817,
+    "y2": 18036
   },
   "points": [
     {
-      "x": 433,
-      "y": 19279
+      "x": 2513,
+      "y": 18007
     },
     {
-      "x": 736.063,
-      "y": 19279
+      "x": 2817,
+      "y": 18007
     },
     {
-      "x": 736.063,
-      "y": 19308
+      "x": 2817,
+      "y": 18036
     },
     {
-      "x": 433,
-      "y": 19308
+      "x": 2513,
+      "y": 18036
     }
   ],
   "transform": {
@@ -111,15 +111,20 @@
   "pageId": "6da07bc4-5eef-8034-8008-dc50391cda77",
   "positionData": [
     {
-      "y": 19309,
+      "x": 2513,
+      "y": 18037.5,
+      "width": 303.0625,
+      "height": 32.5,
+      "x1": 0,
+      "y1": -2,
+      "x2": 303.0625,
+      "y2": 30.5,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "29px",
       "fontWeight": "400",
-      "width": 303.063,
       "textDecoration": "none",
-      "letterSpacing": "0px",
-      "x": 433,
+      "letterSpacing": "normal",
       "fills": [
         {
           "fillColor": "#e7edf6",
@@ -128,7 +133,6 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "height": 32,
       "text": "Input 1 \u00b7 Acoustic guitar"
     }
   ]

@@ -2,36 +2,36 @@
   "id": "3de85ba8-359a-41a6-9812-bf9385057b08",
   "name": "Teach the pedal\u2019s travel",
   "type": "text",
-  "x": 4990,
+  "x": 830,
   "y": 18028.906,
-  "width": 335.625,
+  "width": 336,
   "height": 32,
   "rotation": 0,
   "selrect": {
-    "x": 4990,
+    "x": 830,
     "y": 18028.906,
-    "width": 335.625,
+    "width": 336,
     "height": 32,
-    "x1": 4990,
+    "x1": 830,
     "y1": 18028.906,
-    "x2": 5325.625,
+    "x2": 1166,
     "y2": 18060.906
   },
   "points": [
     {
-      "x": 4990,
+      "x": 830,
       "y": 18028.906
     },
     {
-      "x": 5325.625,
+      "x": 1166,
       "y": 18028.906
     },
     {
-      "x": 5325.625,
+      "x": 1166,
       "y": 18060.906
     },
     {
-      "x": 4990,
+      "x": 830,
       "y": 18060.906
     }
   ],
@@ -111,15 +111,20 @@
   "pageId": "6da07bc4-5eef-8034-8008-dc50391cda77",
   "positionData": [
     {
+      "x": 830,
       "y": 18062.906,
+      "width": 335.625,
+      "height": 36,
+      "x1": 0,
+      "y1": -2,
+      "x2": 335.625,
+      "y2": 34,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "32px",
       "fontWeight": "400",
-      "width": 335.625,
       "textDecoration": "none",
-      "letterSpacing": "0px",
-      "x": 4990,
+      "letterSpacing": "normal",
       "fills": [
         {
           "fillColor": "#e7edf6",
@@ -128,7 +133,6 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "height": 36,
       "text": "Teach the pedal\u2019s travel"
     }
   ]

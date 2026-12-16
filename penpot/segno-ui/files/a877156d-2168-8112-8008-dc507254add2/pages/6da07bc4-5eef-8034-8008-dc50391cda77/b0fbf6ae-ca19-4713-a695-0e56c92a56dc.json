@@ -2,37 +2,37 @@
   "id": "b0fbf6ae-ca19-4713-a695-0e56c92a56dc",
   "name": "Screen label \/ External pedals \/ Choose destination",
   "type": "text",
-  "x": 300,
-  "y": 18866,
+  "x": 2380,
+  "y": 17594,
   "width": 1920,
-  "height": 37,
+  "height": 36,
   "rotation": 0,
   "selrect": {
-    "x": 300,
-    "y": 18866,
+    "x": 2380,
+    "y": 17594,
     "width": 1920,
-    "height": 37,
-    "x1": 300,
-    "y1": 18866,
-    "x2": 2220,
-    "y2": 18903
+    "height": 36,
+    "x1": 2380,
+    "y1": 17594,
+    "x2": 4300,
+    "y2": 17630
   },
   "points": [
     {
-      "x": 300,
-      "y": 18866
+      "x": 2380,
+      "y": 17594
     },
     {
-      "x": 2220,
-      "y": 18866
+      "x": 4300,
+      "y": 17594
     },
     {
-      "x": 2220,
-      "y": 18903
+      "x": 4300,
+      "y": 17630
     },
     {
-      "x": 300,
-      "y": 18903
+      "x": 2380,
+      "y": 17630
     }
   ],
   "transform": {
@@ -111,15 +111,20 @@
   "pageId": "6da07bc4-5eef-8034-8008-dc50391cda77",
   "positionData": [
     {
-      "y": 18902,
+      "x": 2380,
+      "y": 17630,
+      "width": 613.5,
+      "height": 36,
+      "x1": 0,
+      "y1": 0,
+      "x2": 613.5,
+      "y2": 36,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "32px",
       "fontWeight": "700",
-      "width": 613.5,
       "textDecoration": "none",
-      "letterSpacing": "0px",
-      "x": 300,
+      "letterSpacing": "normal",
       "fills": [
         {
           "fillColor": "#c9ced9",
@@ -128,7 +133,6 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "height": 36,
       "text": "04  External pedals \/ Choose destination"
     }
   ]

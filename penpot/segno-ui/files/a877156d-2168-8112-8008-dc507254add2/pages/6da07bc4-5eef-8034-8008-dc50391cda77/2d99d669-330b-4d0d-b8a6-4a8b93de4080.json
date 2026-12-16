@@ -2,37 +2,37 @@
   "id": "2d99d669-330b-4d0d-b8a6-4a8b93de4080",
   "name": "Delay \u00b7 Time",
   "type": "text",
-  "x": 3717,
-  "y": 19508,
-  "width": 140.313,
+  "x": 5797,
+  "y": 18236,
+  "width": 141,
   "height": 25,
   "rotation": 0,
   "selrect": {
-    "x": 3717,
-    "y": 19508,
-    "width": 140.313,
+    "x": 5797,
+    "y": 18236,
+    "width": 141,
     "height": 25,
-    "x1": 3717,
-    "y1": 19508,
-    "x2": 3857.313,
-    "y2": 19533
+    "x1": 5797,
+    "y1": 18236,
+    "x2": 5938,
+    "y2": 18261
   },
   "points": [
     {
-      "x": 3717,
-      "y": 19508
+      "x": 5797,
+      "y": 18236
     },
     {
-      "x": 3857.313,
-      "y": 19508
+      "x": 5938,
+      "y": 18236
     },
     {
-      "x": 3857.313,
-      "y": 19533
+      "x": 5938,
+      "y": 18261
     },
     {
-      "x": 3717,
-      "y": 19533
+      "x": 5797,
+      "y": 18261
     }
   ],
   "transform": {
@@ -111,15 +111,20 @@
   "pageId": "6da07bc4-5eef-8034-8008-dc50391cda77",
   "positionData": [
     {
-      "y": 19534,
+      "x": 5797,
+      "y": 18262.5,
+      "width": 140.3125,
+      "height": 28,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 140.3125,
+      "y2": 26.5,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "25px",
       "fontWeight": "400",
-      "width": 140.313,
       "textDecoration": "none",
-      "letterSpacing": "0px",
-      "x": 3717,
+      "letterSpacing": "normal",
       "fills": [
         {
           "fillColor": "#e7edf6",
@@ -128,7 +133,6 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "height": 28,
       "text": "Delay \u00b7 Time"
     }
   ]

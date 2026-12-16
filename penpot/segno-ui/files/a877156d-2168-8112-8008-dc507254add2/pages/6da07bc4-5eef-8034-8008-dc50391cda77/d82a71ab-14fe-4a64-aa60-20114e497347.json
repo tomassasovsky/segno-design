@@ -2,37 +2,37 @@
   "id": "d82a71ab-14fe-4a64-aa60-20114e497347",
   "name": "Pumper \u00b7 Rate",
   "type": "text",
-  "x": 3143,
-  "y": 21893,
-  "width": 162.563,
+  "x": 5223,
+  "y": 20621,
+  "width": 163,
   "height": 25,
   "rotation": 0,
   "selrect": {
-    "x": 3143,
-    "y": 21893,
-    "width": 162.563,
+    "x": 5223,
+    "y": 20621,
+    "width": 163,
     "height": 25,
-    "x1": 3143,
-    "y1": 21893,
-    "x2": 3305.563,
-    "y2": 21918
+    "x1": 5223,
+    "y1": 20621,
+    "x2": 5386,
+    "y2": 20646
   },
   "points": [
     {
-      "x": 3143,
-      "y": 21893
+      "x": 5223,
+      "y": 20621
     },
     {
-      "x": 3305.563,
-      "y": 21893
+      "x": 5386,
+      "y": 20621
     },
     {
-      "x": 3305.563,
-      "y": 21918
+      "x": 5386,
+      "y": 20646
     },
     {
-      "x": 3143,
-      "y": 21918
+      "x": 5223,
+      "y": 20646
     }
   ],
   "transform": {
@@ -111,15 +111,20 @@
   "pageId": "6da07bc4-5eef-8034-8008-dc50391cda77",
   "positionData": [
     {
-      "y": 21919,
+      "x": 5223,
+      "y": 20647.5,
+      "width": 162.5625,
+      "height": 28,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 162.5625,
+      "y2": 26.5,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "25px",
       "fontWeight": "400",
-      "width": 162.563,
       "textDecoration": "none",
-      "letterSpacing": "0px",
-      "x": 3143,
+      "letterSpacing": "normal",
       "fills": [
         {
           "fillColor": "#e7edf6",
@@ -128,7 +133,6 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "height": 28,
       "text": "Pumper \u00b7 Rate"
     }
   ]
