@@ -1,0 +1,143 @@
+{
+  "id": "2c374c35-2f50-8038-8009-11e0967e63a3",
+  "name": "Envelopes",
+  "type": "text",
+  "x": 2842,
+  "y": 106783,
+  "width": 162,
+  "height": 29,
+  "rotation": 0,
+  "selrect": {
+    "x": 2842,
+    "y": 106783,
+    "width": 162,
+    "height": 29,
+    "x1": 2842,
+    "y1": 106783,
+    "x2": 3004,
+    "y2": 106812
+  },
+  "points": [
+    {
+      "x": 2842,
+      "y": 106783
+    },
+    {
+      "x": 3004,
+      "y": 106783
+    },
+    {
+      "x": 3004,
+      "y": 106812
+    },
+    {
+      "x": 2842,
+      "y": 106812
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2c374c35-2f50-8038-8009-11e0965531ff",
+  "frameId": "2c374c35-2f50-8038-8009-11e0965531ff",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-height",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "24",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#edf3fc",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Envelopes"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "24",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#edf3fc",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 2866.949996948242,
+      "y": 106811.14999389648,
+      "width": 112.08334350585938,
+      "height": 27.5,
+      "x1": 24.949996948242188,
+      "y1": 0.649993896484375,
+      "x2": 137.03334045410156,
+      "y2": 28.149993896484375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#edf3fc",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Envelopes"
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc503eed38eb"
+}

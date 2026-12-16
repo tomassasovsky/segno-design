@@ -1,0 +1,142 @@
+{
+  "id": "2c374c35-2f50-8038-8009-11f4450f46ab",
+  "name": "A",
+  "type": "text",
+  "x": 7246.491999999998,
+  "y": 100590,
+  "width": 126,
+  "height": 24,
+  "rotation": 0,
+  "selrect": {
+    "x": 7246.491999999998,
+    "y": 100590,
+    "width": 126,
+    "height": 24,
+    "x1": 7246.491999999998,
+    "y1": 100590,
+    "x2": 7372.491999999998,
+    "y2": 100614
+  },
+  "points": [
+    {
+      "x": 7246.491999999998,
+      "y": 100590
+    },
+    {
+      "x": 7372.491999999998,
+      "y": 100590
+    },
+    {
+      "x": 7372.491999999998,
+      "y": 100614
+    },
+    {
+      "x": 7246.491999999998,
+      "y": 100614
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2c374c35-2f50-8038-8009-11f4450f46a7",
+  "frameId": "2c374c35-2f50-8038-8009-11f4450f46a7",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "24",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#e7edf6",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Press a key"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "24",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#e7edf6",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "pageId": "6da07bc4-5eef-8034-8008-dc503eed38eb",
+  "positionData": [
+    {
+      "x": 7246.491999999998,
+      "y": 100615.75,
+      "width": 125.38333129882812,
+      "height": 27.5,
+      "x1": 0,
+      "y1": -1.75,
+      "x2": 125.38333129882812,
+      "y2": 25.75,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#e7edf6",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Press a key"
+    }
+  ]
+}

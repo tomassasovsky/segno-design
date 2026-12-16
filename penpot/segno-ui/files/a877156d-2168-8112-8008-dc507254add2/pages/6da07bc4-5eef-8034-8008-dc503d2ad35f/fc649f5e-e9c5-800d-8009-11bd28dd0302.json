@@ -1,0 +1,144 @@
+{
+  "id": "fc649f5e-e9c5-800d-8009-11bd28dd0302",
+  "name": "stage-setup",
+  "type": "text",
+  "x": 584.625,
+  "y": 50175,
+  "width": 320,
+  "height": 20,
+  "rotation": 0,
+  "selrect": {
+    "x": 584.625,
+    "y": 50175,
+    "width": 320,
+    "height": 20,
+    "x1": 584.625,
+    "y1": 50175,
+    "x2": 904.625,
+    "y2": 50195
+  },
+  "points": [
+    {
+      "x": 584.625,
+      "y": 50175
+    },
+    {
+      "x": 904.625,
+      "y": 50175
+    },
+    {
+      "x": 904.625,
+      "y": 50195
+    },
+    {
+      "x": 584.625,
+      "y": 50195
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "f605e27a-2547-45d1-8ab3-c81c48c734c1",
+  "frameId": "f605e27a-2547-45d1-8ab3-c81c48c734c1",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "20",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#9999a2",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "\u00b7  Count-in 1 bar  \u00b7  Click: Recording"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "20",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#9999a2",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "pageId": "6da07bc4-5eef-8034-8008-dc503d2ad35f",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 584.625,
+      "y": 50196,
+      "width": 319.0078125,
+      "height": 22,
+      "x1": 0,
+      "y1": -1,
+      "x2": 319.0078125,
+      "y2": 21,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#9999a2",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "\u00b7  Count-in 1 bar  \u00b7  Click: Recording"
+    }
+  ]
+}

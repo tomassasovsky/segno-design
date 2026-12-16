@@ -2,36 +2,36 @@
   "id": "fc91e3bb-6040-43d3-8f07-7b0a47940f56",
   "name": "BPM",
   "type": "text",
-  "x": 482.938,
+  "x": 454.938,
   "y": 50172,
-  "width": 52.016,
+  "width": 53.00000000000006,
   "height": 24,
   "rotation": 0,
   "selrect": {
-    "x": 482.938,
+    "x": 454.938,
     "y": 50172,
-    "width": 52.016,
+    "width": 53.00000000000006,
     "height": 24,
-    "x1": 482.938,
+    "x1": 454.938,
     "y1": 50172,
-    "x2": 534.954,
+    "x2": 507.93800000000005,
     "y2": 50196
   },
   "points": [
     {
-      "x": 482.938,
+      "x": 454.938,
       "y": 50172
     },
     {
-      "x": 534.954,
+      "x": 507.93800000000005,
       "y": 50172
     },
     {
-      "x": 534.954,
+      "x": 507.93800000000005,
       "y": 50196
     },
     {
-      "x": 482.938,
+      "x": 454.938,
       "y": 50196
     }
   ],
@@ -111,15 +111,20 @@
   "pageId": "6da07bc4-5eef-8034-8008-dc503d2ad35f",
   "positionData": [
     {
+      "x": 454.938,
       "y": 50197,
+      "width": 52.0078125,
+      "height": 26.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 52.0078125,
+      "y2": 25,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "24px",
       "fontWeight": "400",
-      "width": 52.016,
       "textDecoration": "none",
-      "letterSpacing": "0px",
-      "x": 482.938,
+      "letterSpacing": "normal",
       "fills": [
         {
           "fillColor": "#9999a2",
@@ -128,7 +133,6 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "height": 27,
       "text": "BPM"
     }
   ]

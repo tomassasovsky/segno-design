@@ -1,0 +1,789 @@
+{
+  "id": "fc649f5e-e9c5-800d-8009-11bcf97eea24",
+  "name": "c \/ Tempo panel above the footer (SEG-194)",
+  "type": "text",
+  "x": 4460,
+  "y": 58228,
+  "width": 1840,
+  "height": 706,
+  "rotation": 0,
+  "selrect": {
+    "x": 4460,
+    "y": 58228,
+    "width": 1840,
+    "height": 706,
+    "x1": 4460,
+    "y1": 58228,
+    "x2": 6300,
+    "y2": 58934
+  },
+  "points": [
+    {
+      "x": 4460,
+      "y": 58228
+    },
+    {
+      "x": 6300,
+      "y": 58228
+    },
+    {
+      "x": 6300,
+      "y": 58934
+    },
+    {
+      "x": 4460,
+      "y": 58934
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1e2f37ef-8710-404f-b470-50c4a53f3d26",
+  "frameId": "1e2f37ef-8710-404f-b470-50c4a53f3d26",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-height",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "c\/ Tempo panel above the footer (SEG-194)"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Touching the footer's tempo opens a panel above the footer instead of pushing Loop settings over the stage. It is 820 wide, its left edge on the stage's side inset (60) and its bottom edge 110 above the screen's bottom: card fill, 1 px strong border, radius 12, padding 32. The stage stays behind a scrim (35% of the scrim colour). Rows: Tempo (76-square minus and plus, the figure in mono 64, BPM and the signature, Tap tempo 190 \u00d7 76), Count-in (Off, 1, 2, 4 bars; 64 high), Hear click (Off, First recording, Recording, Play & record; 64 high), then All loop settings (260 wide) and Done (125 wide, accent). Minus and plus step 1 BPM and repeat while held. Done, a touch outside the panel and Escape close it; All loop settings closes it and opens Loop settings at Tempo & click. While it is open the stage's keyboard shortcuts do not run. The panel writes the same settings as the Tempo & click tab."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "A row that cannot change is drawn at the disabled opacity with its reason under it at 20, secondary colour: the tempo while a take records or while it follows MIDI clock, the count-in when Start recording is Sound. When recorded loops follow the tempo, the line saying that a change alters their timing is in the warning colour."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Footer: the tempo slot takes two of the strip's five shares and the clock, the output level and the mode one each, so the clock sits on the stage's centre line. After the signature the footer names the count-in and the click at 20, secondary colour (Count-in off or Count-in 1 bar; Click: Recording). The longest pair in Spanish (Cuenta 4 compases \u00b7 Clic: Reproducir y grabar) fits at 1920."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Count-in: while a count-in runs, the top bar's centre shows Count-in 4 in the record colour with tabular figures, in place of the session name. It also shows over a standing must-act message for its beats; a passing message takes the line for its time. The footer's signature no longer turns into the count."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "The Track tile and these two show the footer as built. The other tiles on this page still draw the earlier footer (four equal slots, no count-in or click)."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "pageId": "6da07bc4-5eef-8034-8008-dc503d2ad35f",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 4460,
+      "y": 58263,
+      "width": 541.1328125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 3.5,
+      "x2": 541.1328125,
+      "y2": 35,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "c\/ Tempo panel above the footer (SEG-194)"
+    },
+    {
+      "x": 4460,
+      "y": 58302.1953125,
+      "width": 1762.7421875,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 42.6953125,
+      "x2": 1762.7421875,
+      "y2": 74.1953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Touching the footer's tempo opens a panel above the footer instead of pushing Loop settings over the stage. It is 820 wide, its left edge on the "
+    },
+    {
+      "x": 4460,
+      "y": 58341.390625,
+      "width": 1763.8125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 81.890625,
+      "x2": 1763.8125,
+      "y2": 113.390625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "stage's side inset (60) and its bottom edge 110 above the screen's bottom: card fill, 1 px strong border, radius 12, padding 32. The stage stays "
+    },
+    {
+      "x": 4460,
+      "y": 58380.5859375,
+      "width": 1836.2578125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 121.0859375,
+      "x2": 1836.2578125,
+      "y2": 152.5859375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "behind a scrim (35% of the scrim colour). Rows: Tempo (76-square minus and plus, the figure in mono 64, BPM and the signature, Tap tempo 190 \u00d7 "
+    },
+    {
+      "x": 4460,
+      "y": 58419.78125,
+      "width": 1791.828125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 160.28125,
+      "x2": 1791.828125,
+      "y2": 191.78125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "76), Count-in (Off, 1, 2, 4 bars; 64 high), Hear click (Off, First recording, Recording, Play & record; 64 high), then All loop settings (260 wide) and "
+    },
+    {
+      "x": 4460,
+      "y": 58458.9765625,
+      "width": 1813.328125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 199.4765625,
+      "x2": 1813.328125,
+      "y2": 230.9765625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Done (125 wide, accent). Minus and plus step 1 BPM and repeat while held. Done, a touch outside the panel and Escape close it; All loop settings "
+    },
+    {
+      "x": 4460,
+      "y": 58498.171875,
+      "width": 1806.6328125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 238.671875,
+      "x2": 1806.6328125,
+      "y2": 270.171875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "closes it and opens Loop settings at Tempo & click. While it is open the stage's keyboard shortcuts do not run. The panel writes the same settings "
+    },
+    {
+      "x": 4460,
+      "y": 58537.3671875,
+      "width": 310.75,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 277.8671875,
+      "x2": 310.75,
+      "y2": 309.3671875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "as the Tempo & click tab."
+    },
+    {
+      "x": 4460,
+      "y": 58576.5625,
+      "width": 1831.8984375,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 317.0625,
+      "x2": 1831.8984375,
+      "y2": 348.5625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "A row that cannot change is drawn at the disabled opacity with its reason under it at 20, secondary colour: the tempo while a take records or while it "
+    },
+    {
+      "x": 4460,
+      "y": 58615.7578125,
+      "width": 1780.4921875,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 356.2578125,
+      "x2": 1780.4921875,
+      "y2": 387.7578125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "follows MIDI clock, the count-in when Start recording is Sound. When recorded loops follow the tempo, the line saying that a change alters their "
+    },
+    {
+      "x": 4460,
+      "y": 58654.953125,
+      "width": 375.078125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 395.453125,
+      "x2": 375.078125,
+      "y2": 426.953125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "timing is in the warning colour."
+    },
+    {
+      "x": 4460,
+      "y": 58694.1484375,
+      "width": 1781.9140625,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 434.6484375,
+      "x2": 1781.9140625,
+      "y2": 466.1484375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Footer: the tempo slot takes two of the strip's five shares and the clock, the output level and the mode one each, so the clock sits on the stage's "
+    },
+    {
+      "x": 4460,
+      "y": 58733.34375,
+      "width": 1829.2734375,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 473.84375,
+      "x2": 1829.2734375,
+      "y2": 505.34375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "centre line. After the signature the footer names the count-in and the click at 20, secondary colour (Count-in off or Count-in 1 bar; Click: Recording). "
+    },
+    {
+      "x": 4460,
+      "y": 58772.5390625,
+      "width": 1101.875,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 513.0390625,
+      "x2": 1101.875,
+      "y2": 544.5390625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "The longest pair in Spanish (Cuenta 4 compases \u00b7 Clic: Reproducir y grabar) fits at 1920."
+    },
+    {
+      "x": 4460,
+      "y": 58811.734375,
+      "width": 1815.40625,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 552.234375,
+      "x2": 1815.40625,
+      "y2": 583.734375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Count-in: while a count-in runs, the top bar's centre shows Count-in 4 in the record colour with tabular figures, in place of the session name. It also "
+    },
+    {
+      "x": 4460,
+      "y": 58850.9296875,
+      "width": 1821.09375,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 591.4296875,
+      "x2": 1821.09375,
+      "y2": 622.9296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "shows over a standing must-act message for its beats; a passing message takes the line for its time. The footer's signature no longer turns into the "
+    },
+    {
+      "x": 4460,
+      "y": 58890.125,
+      "width": 76.28125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 630.625,
+      "x2": 76.28125,
+      "y2": 662.125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "count."
+    },
+    {
+      "x": 4460,
+      "y": 58929.3203125,
+      "width": 1800.1640625,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 669.8203125,
+      "x2": 1800.1640625,
+      "y2": 701.3203125,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "The Track tile and these two show the footer as built. The other tiles on this page still draw the earlier footer (four equal slots, no count-in or click)."
+    }
+  ]
+}
