@@ -5,17 +5,17 @@
   "x": 2380,
   "y": 14160,
   "width": 1840,
-  "height": 567,
+  "height": 643,
   "rotation": 0,
   "selrect": {
     "x": 2380,
     "y": 14160,
     "width": 1840,
-    "height": 567,
+    "height": 643,
     "x1": 2380,
     "y1": 14160,
     "x2": 4220,
-    "y2": 14727
+    "y2": 14803
   },
   "points": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "x": 4220,
-      "y": 14727
+      "y": 14803
     },
     {
       "x": 2380,
-      "y": 14727
+      "y": 14803
     }
   ],
   "transform": {
@@ -306,6 +306,50 @@
                 ],
                 "fontFamily": "Arimo",
                 "text": "After the switch the panel closes and one line under the cards says what happened (15)."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.35",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.35",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "The Undo sentence: from Song or Free it names that mode to switch back to. From Multi, Sync or Band it says \"switch to Free and press Undo\", because those modes can refuse the cleared length (SEG-200)."
               }
             ],
             "textTransform": "none",
@@ -707,12 +751,62 @@
     {
       "x": 2380,
       "y": 14685.859375,
-      "width": 1770.71875,
+      "width": 1789.3203125,
       "height": 31.5,
       "x1": 0,
       "y1": 494.359375,
-      "x2": 1770.71875,
+      "x2": 1789.3203125,
       "y2": 525.859375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "The Undo sentence: from Song or Free it names that mode to switch back to. From Multi, Sync or Band it says \"switch to Free and press Undo\", "
+    },
+    {
+      "x": 2380,
+      "y": 14723.65625,
+      "width": 792.25,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 532.15625,
+      "x2": 792.25,
+      "y2": 563.65625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "because those modes can refuse the cleared length (SEG-200)."
+    },
+    {
+      "x": 2380,
+      "y": 14761.453125,
+      "width": 1770.71875,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 569.953125,
+      "x2": 1770.71875,
+      "y2": 601.453125,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -731,13 +825,13 @@
     },
     {
       "x": 2380,
-      "y": 14723.65625,
+      "y": 14799.25,
       "width": 1629.5,
       "height": 31.5,
       "x1": 0,
-      "y1": 532.15625,
+      "y1": 607.75,
       "x2": 1629.5,
-      "y2": 563.65625,
+      "y2": 639.25,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
