@@ -5,17 +5,17 @@
   "x": 260,
   "y": 103836,
   "width": 1840,
-  "height": 549,
+  "height": 588,
   "rotation": 0,
   "selrect": {
     "x": 260,
     "y": 103836,
     "width": 1840,
-    "height": 549,
+    "height": 588,
     "x1": 260,
     "y1": 103836,
     "x2": 2100,
-    "y2": 104385
+    "y2": 104424
   },
   "points": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "x": 2100,
-      "y": 104385
+      "y": 104424
     },
     {
       "x": 260,
-      "y": 104385
+      "y": 104424
     }
   ],
   "transform": {
@@ -261,7 +261,7 @@
                   }
                 ],
                 "fontFamily": "Arimo",
-                "text": "Devices: Drift first, with its preset count, then every other device found, by name, dimmed and marked \"This device is not supported yet\". They still open, so the player can see which presets were found."
+                "text": "Devices: the ones Segno plays first (Analog, Collision, Drift, Electric, Meld, Operator and Tension), by name, each with its preset count; then every other device found, by name, dimmed and marked \"This device is not supported yet\". Each has the name Live shows. They still open, so the player can see which presets were found."
               }
             ],
             "textTransform": "none",
@@ -599,11 +599,11 @@
     {
       "x": 260,
       "y": 104145.75,
-      "width": 1815.5166015625,
+      "width": 1815.933349609375,
       "height": 31.5,
       "x1": 0,
       "y1": 278.25,
-      "x2": 1815.5166015625,
+      "x2": 1815.933349609375,
       "y2": 309.75,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -619,16 +619,16 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "Devices: Drift first, with its preset count, then every other device found, by name, dimmed and marked \"This device is not supported yet\". They still "
+      "text": "Devices: the ones Segno plays first (Analog, Collision, Drift, Electric, Meld, Operator and Tension), by name, each with its preset count; then every "
     },
     {
       "x": 260,
       "y": 104184.95001220703,
-      "width": 676.9500122070312,
+      "width": 1828.0999755859375,
       "height": 31.5,
       "x1": 0,
       "y1": 317.45001220703125,
-      "x2": 676.9500122070312,
+      "x2": 1828.0999755859375,
       "y2": 348.95001220703125,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -644,17 +644,42 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "open, so the player can see which presets were found."
+      "text": "other device found, by name, dimmed and marked \"This device is not supported yet\". Each has the name Live shows. They still open, so the player "
     },
     {
       "x": 260,
       "y": 104224.14999389648,
-      "width": 1793.8333740234375,
+      "width": 431.04998779296875,
       "height": 31.5,
       "x1": 0,
       "y1": 356.6499938964844,
-      "x2": 1793.8333740234375,
+      "x2": 431.04998779296875,
       "y2": 388.1499938964844,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "can see which presets were found."
+    },
+    {
+      "x": 260,
+      "y": 104263.35000610352,
+      "width": 1793.8333740234375,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 395.8500061035156,
+      "x2": 1793.8333740234375,
+      "y2": 427.3500061035156,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -673,13 +698,13 @@
     },
     {
       "x": 260,
-      "y": 104263.35000610352,
+      "y": 104302.54998779297,
       "width": 1352.2833251953125,
       "height": 31.5,
       "x1": 0,
-      "y1": 395.8500061035156,
+      "y1": 435.04998779296875,
       "x2": 1352.2833251953125,
-      "y2": 427.3500061035156,
+      "y2": 466.54998779296875,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -698,13 +723,13 @@
     },
     {
       "x": 260,
-      "y": 104302.54998779297,
+      "y": 104341.75,
       "width": 1675.6666259765625,
       "height": 31.5,
       "x1": 0,
-      "y1": 435.04998779296875,
+      "y1": 474.25,
       "x2": 1675.6666259765625,
-      "y2": 466.54998779296875,
+      "y2": 505.75,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -723,13 +748,13 @@
     },
     {
       "x": 260,
-      "y": 104341.75,
+      "y": 104380.95001220703,
       "width": 1829.0333251953125,
       "height": 31.5,
       "x1": 0,
-      "y1": 474.25,
+      "y1": 513.4500122070312,
       "x2": 1829.0333251953125,
-      "y2": 505.75,
+      "y2": 544.9500122070312,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -748,13 +773,13 @@
     },
     {
       "x": 260,
-      "y": 104380.95001220703,
+      "y": 104420.15002441406,
       "width": 109.51666259765625,
       "height": 31.5,
       "x1": 0,
-      "y1": 513.4500122070312,
+      "y1": 552.6500244140625,
       "x2": 109.51666259765625,
-      "y2": 544.9500122070312,
+      "y2": 584.1500244140625,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
