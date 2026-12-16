@@ -1,0 +1,143 @@
+{
+  "id": "a9202e95-2082-8048-8009-1a84ca73adb3",
+  "name": "Body",
+  "type": "text",
+  "x": 9022,
+  "y": 119563,
+  "width": 116,
+  "height": 29,
+  "rotation": 0,
+  "selrect": {
+    "x": 9022,
+    "y": 119563,
+    "width": 116,
+    "height": 29,
+    "x1": 9022,
+    "y1": 119563,
+    "x2": 9138,
+    "y2": 119592
+  },
+  "points": [
+    {
+      "x": 9022,
+      "y": 119563
+    },
+    {
+      "x": 9138,
+      "y": 119563
+    },
+    {
+      "x": 9138,
+      "y": 119592
+    },
+    {
+      "x": 9022,
+      "y": 119592
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "a9202e95-2082-8048-8009-1a84ca73adb2",
+  "frameId": "a9202e95-2082-8048-8009-1a84ca73adb2",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-height",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "24",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#e7edf6",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Body"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "24",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#e7edf6",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 9052.649993896484,
+      "y": 119591.14999389648,
+      "width": 54.70001220703125,
+      "height": 27.5,
+      "x1": 30.649993896484375,
+      "y1": 0.649993896484375,
+      "x2": 85.35000610351562,
+      "y2": 28.149993896484375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#e7edf6",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Body"
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc503eed38eb"
+}
