@@ -5,17 +5,17 @@
   "x": 10980,
   "y": 3740,
   "width": 1840,
-  "height": 236,
+  "height": 300,
   "rotation": 0,
   "selrect": {
     "x": 10980,
     "y": 3740,
     "width": 1840,
-    "height": 236,
+    "height": 300,
     "x1": 10980,
     "y1": 3740,
     "x2": 12820,
-    "y2": 3976
+    "y2": 4040
   },
   "points": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "x": 12820,
-      "y": 3976
+      "y": 4040
     },
     {
       "x": 10980,
-      "y": 3976
+      "y": 4040
     }
   ],
   "transform": {
@@ -55,7 +55,7 @@
   "frameId": "e26a5a68-b621-4dce-aa59-e300905ee295",
   "flipX": null,
   "flipY": null,
-  "growType": "auto-height",
+  "growType": "fixed",
   "content": {
     "type": "root",
     "children": [
@@ -85,7 +85,7 @@
                   }
                 ],
                 "fontFamily": "Arimo",
-                "text": "c\/ EQ frequency ranges (SEG-129, SEG-133)"
+                "text": "c\/ EQ frequency ranges (SEG-129, SEG-133, SEG-214)"
               }
             ],
             "textTransform": "none",
@@ -173,7 +173,7 @@
                   }
                 ],
                 "fontFamily": "Arimo",
-                "text": "The EQ's rows are the Looper X's own controls. Lo mid freq, and the Drum Rack's Mid freq (the same band), span 40 Hz to 8.0 kHz; Hi mid freq spans 120 Hz to 16.0 kHz. Both were 20 Hz to 20.0 kHz. The Parametric EQ's single band (Dub, Lo-Fi and Rhythmic racks) is the high-mid band, as on the Looper X, so its Mid freq spans 120 Hz to 16.0 kHz. The readings are unchanged; each slider sits where that frequency falls on the new range. In the Drum Rack's shelves layout, Low and High still read \u00b118 dB and Q 0.4 to 10, as the Looper X shows them, and apply \u00b112 dB and Q 0.4 to 2, as the Looper X's shelves do."
+                "text": "The EQ's rows are the Looper X's own controls. Lo mid freq, and the Drum Rack's Mid freq (the same band), span 40 Hz to 8.0 kHz; Hi mid freq spans 120 Hz to 16.0 kHz. Both were 20 Hz to 20.0 kHz. The Parametric EQ's single band (Lo-Fi and Rhythmic racks) is the high-mid band, as on the Looper X, so its Mid freq spans 120 Hz to 16.0 kHz. In the Dub Rack the band stays at 2 kHz and Mid freq sets its gain, as on the Looper X (SEG-214). Mid freq and Mid set the same gain, so moving one moves the other. The readings are unchanged; each slider sits where that frequency falls on the new range. In the Drum Rack's shelves layout, Low and High still read \u00b118 dB and Q 0.4 to 10, as the Looper X shows them, and apply \u00b112 dB and Q 0.4 to 2, as the Looper X's shelves do."
               }
             ],
             "textTransform": "none",
@@ -204,11 +204,11 @@
     {
       "x": 10980,
       "y": 3772.550003051758,
-      "width": 566.433349609375,
+      "width": 697.1666870117188,
       "height": 31.5,
       "x1": 0,
       "y1": 1.0500030517578125,
-      "x2": 566.433349609375,
+      "x2": 697.1666870117188,
       "y2": 32.55000305175781,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -224,7 +224,7 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "c\/ EQ frequency ranges (SEG-129, SEG-133)"
+      "text": "c\/ EQ frequency ranges (SEG-129, SEG-133, SEG-214)"
     },
     {
       "x": 10980,
@@ -279,11 +279,11 @@
     {
       "x": 10980,
       "y": 3873.3500061035156,
-      "width": 1804.13330078125,
+      "width": 1813.4833984375,
       "height": 31.5,
       "x1": 0,
       "y1": 101.85000610351562,
-      "x2": 1804.13330078125,
+      "x2": 1813.4833984375,
       "y2": 133.35000610351562,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -299,16 +299,16 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "spans 120 Hz to 16.0 kHz. Both were 20 Hz to 20.0 kHz. The Parametric EQ's single band (Dub, Lo-Fi and Rhythmic racks) is the high-mid band, "
+      "text": "spans 120 Hz to 16.0 kHz. Both were 20 Hz to 20.0 kHz. The Parametric EQ's single band (Lo-Fi and Rhythmic racks) is the high-mid band, as on "
     },
     {
       "x": 10980,
       "y": 3906.949996948242,
-      "width": 1808.300048828125,
+      "width": 1774.11669921875,
       "height": 31.5,
       "x1": 0,
       "y1": 135.4499969482422,
-      "x2": 1808.300048828125,
+      "x2": 1774.11669921875,
       "y2": 166.9499969482422,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -324,16 +324,16 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "as on the Looper X, so its Mid freq spans 120 Hz to 16.0 kHz. The readings are unchanged; each slider sits where that frequency falls on the new "
+      "text": "the Looper X, so its Mid freq spans 120 Hz to 16.0 kHz. In the Dub Rack the band stays at 2 kHz and Mid freq sets its gain, as on the Looper X "
     },
     {
       "x": 10980,
       "y": 3940.550003051758,
-      "width": 1800.88330078125,
+      "width": 1711.7333984375,
       "height": 31.5,
       "x1": 0,
       "y1": 169.0500030517578,
-      "x2": 1800.88330078125,
+      "x2": 1711.7333984375,
       "y2": 200.5500030517578,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -349,16 +349,16 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "range. In the Drum Rack's shelves layout, Low and High still read \u00b118 dB and Q 0.4 to 10, as the Looper X shows them, and apply \u00b112 dB and Q "
+      "text": "(SEG-214). Mid freq and Mid set the same gain, so moving one moves the other. The readings are unchanged; each slider sits where that "
     },
     {
       "x": 10980,
       "y": 3974.1499938964844,
-      "width": 475.3833312988281,
+      "width": 1824.36669921875,
       "height": 31.5,
       "x1": 0,
       "y1": 202.64999389648438,
-      "x2": 475.3833312988281,
+      "x2": 1824.36669921875,
       "y2": 234.14999389648438,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -374,7 +374,32 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "0.4 to 2, as the Looper X's shelves do."
+      "text": "frequency falls on the new range. In the Drum Rack's shelves layout, Low and High still read \u00b118 dB and Q 0.4 to 10, as the Looper X shows them, "
+    },
+    {
+      "x": 10980,
+      "y": 4007.75,
+      "width": 784.933349609375,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 236.25,
+      "x2": 784.933349609375,
+      "y2": 267.75,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "and apply \u00b112 dB and Q 0.4 to 2, as the Looper X's shelves do."
     }
   ],
   "pageId": "6da07bc4-5eef-8034-8008-dc5038288efc"

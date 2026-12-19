@@ -1,0 +1,144 @@
+{
+  "id": "ad4d6bd6-8021-80bd-8009-1f7107a09967",
+  "name": "effect: Pumper",
+  "type": "text",
+  "x": 11928,
+  "y": 4972,
+  "width": 240,
+  "height": 18,
+  "rotation": 0,
+  "selrect": {
+    "x": 11928,
+    "y": 4972,
+    "width": 240,
+    "height": 18,
+    "x1": 11928,
+    "y1": 4972,
+    "x2": 12168,
+    "y2": 4990
+  },
+  "points": [
+    {
+      "x": 11928,
+      "y": 4972
+    },
+    {
+      "x": 12168,
+      "y": 4972
+    },
+    {
+      "x": 12168,
+      "y": 4990
+    },
+    {
+      "x": 11928,
+      "y": 4990
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "ad4d6bd6-8021-80bd-8009-1f70e42b2af6",
+  "frameId": "ad4d6bd6-8021-80bd-8009-1f70e42b2af6",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-height",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "18",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Pumper"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "18",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "pageId": "6da07bc4-5eef-8034-8008-dc5038288efc",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 11928,
+      "y": 4991.25,
+      "width": 63.05000305175781,
+      "height": 20.5,
+      "x1": 0,
+      "y1": -1.25,
+      "x2": 63.05000305175781,
+      "y2": 19.25,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Pumper"
+    }
+  ]
+}
