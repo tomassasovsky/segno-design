@@ -1,0 +1,143 @@
+{
+  "id": "a9202e95-2082-8048-8009-1aa4e7fba88d",
+  "name": "Smooth sample and hold",
+  "type": "text",
+  "x": 10973,
+  "y": 127272,
+  "width": 244,
+  "height": 27,
+  "rotation": 0,
+  "selrect": {
+    "x": 10973,
+    "y": 127272,
+    "width": 244,
+    "height": 27,
+    "x1": 10973,
+    "y1": 127272,
+    "x2": 11217,
+    "y2": 127299
+  },
+  "points": [
+    {
+      "x": 10973,
+      "y": 127272
+    },
+    {
+      "x": 11217,
+      "y": 127272
+    },
+    {
+      "x": 11217,
+      "y": 127299
+    },
+    {
+      "x": 10973,
+      "y": 127299
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "a9202e95-2082-8048-8009-1aa4e7fba88c",
+  "frameId": "a9202e95-2082-8048-8009-1aa4e7fba88c",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "22",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#e7edf6",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Smooth sample and hold"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "22",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#e7edf6",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 10973,
+      "y": 127297.69999694824,
+      "width": 243.36666870117188,
+      "height": 25,
+      "x1": 0,
+      "y1": 0.6999969482421875,
+      "x2": 243.36666870117188,
+      "y2": 25.699996948242188,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#e7edf6",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Smooth sample and hold"
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc503eed38eb"
+}
