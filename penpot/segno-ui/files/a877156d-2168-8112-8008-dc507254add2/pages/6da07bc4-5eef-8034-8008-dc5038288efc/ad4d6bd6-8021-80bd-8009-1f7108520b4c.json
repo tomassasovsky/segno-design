@@ -1,0 +1,142 @@
+{
+  "id": "ad4d6bd6-8021-80bd-8009-1f7108520b4c",
+  "name": "Off",
+  "type": "text",
+  "x": 12232,
+  "y": 5070,
+  "width": 108,
+  "height": 24,
+  "rotation": 0,
+  "selrect": {
+    "x": 12232,
+    "y": 5070,
+    "width": 108,
+    "height": 24,
+    "x1": 12232,
+    "y1": 5070,
+    "x2": 12340,
+    "y2": 5094
+  },
+  "points": [
+    {
+      "x": 12232,
+      "y": 5070
+    },
+    {
+      "x": 12340,
+      "y": 5070
+    },
+    {
+      "x": 12340,
+      "y": 5094
+    },
+    {
+      "x": 12232,
+      "y": 5094
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "ad4d6bd6-8021-80bd-8009-1f7108520b4a",
+  "frameId": "ad4d6bd6-8021-80bd-8009-1f7108520b4a",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "24",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#edf3fc",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Note"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "24",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#edf3fc",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ],
+    "verticalAlign": "top"
+  },
+  "pageId": "6da07bc4-5eef-8034-8008-dc5038288efc",
+  "positionData": [
+    {
+      "x": 12260.649993896484,
+      "y": 5095.75,
+      "width": 50.70001220703125,
+      "height": 27.5,
+      "x1": 28.649993896484375,
+      "y1": -1.75,
+      "x2": 79.35000610351562,
+      "y2": 25.75,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#edf3fc",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Note"
+    }
+  ]
+}
