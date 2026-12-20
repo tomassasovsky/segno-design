@@ -1,0 +1,139 @@
+{
+  "id": "ad4d6bd6-8021-80bd-8009-1f7f17e0277d",
+  "name": "Stage",
+  "type": "text",
+  "x": 12456.125,
+  "y": 129735,
+  "width": 63,
+  "height": 24,
+  "rotation": 0,
+  "selrect": {
+    "x": 12456.125,
+    "y": 129735,
+    "width": 63,
+    "height": 24,
+    "x1": 12456.125,
+    "y1": 129735,
+    "x2": 12519.125,
+    "y2": 129759
+  },
+  "points": [
+    {
+      "x": 12456.125,
+      "y": 129735
+    },
+    {
+      "x": 12519.125,
+      "y": 129735
+    },
+    {
+      "x": 12519.125,
+      "y": 129759
+    },
+    {
+      "x": 12456.125,
+      "y": 129759
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "ad4d6bd6-8021-80bd-8009-1f7f17e02778",
+  "frameId": "ad4d6bd6-8021-80bd-8009-1f7f17e02778",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "verticalAlign": "top",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "24",
+                "fontWeight": "400",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#e7edf6",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Stage"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "24",
+            "fontWeight": "400",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#e7edf6",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ]
+  },
+  "pageId": "6da07bc4-5eef-8034-8008-dc503eed38eb",
+  "positionData": [
+    {
+      "x": 12456.125,
+      "y": 129760,
+      "width": 62.71875,
+      "height": 26.5,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 62.71875,
+      "y2": 25,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#e7edf6",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Stage"
+    }
+  ]
+}

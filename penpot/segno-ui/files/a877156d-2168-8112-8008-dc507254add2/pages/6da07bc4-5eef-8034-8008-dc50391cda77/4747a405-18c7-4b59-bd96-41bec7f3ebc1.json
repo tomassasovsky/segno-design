@@ -2,37 +2,37 @@
   "id": "4747a405-18c7-4b59-bd96-41bec7f3ebc1",
   "name": "Reverb \u00b7 Length",
   "type": "text",
-  "x": 3717,
-  "y": 21893,
-  "width": 179.281,
+  "x": 5797,
+  "y": 20621,
+  "width": 180,
   "height": 25,
   "rotation": 0,
   "selrect": {
-    "x": 3717,
-    "y": 21893,
-    "width": 179.281,
+    "x": 5797,
+    "y": 20621,
+    "width": 180,
     "height": 25,
-    "x1": 3717,
-    "y1": 21893,
-    "x2": 3896.281,
-    "y2": 21918
+    "x1": 5797,
+    "y1": 20621,
+    "x2": 5977,
+    "y2": 20646
   },
   "points": [
     {
-      "x": 3717,
-      "y": 21893
+      "x": 5797,
+      "y": 20621
     },
     {
-      "x": 3896.281,
-      "y": 21893
+      "x": 5977,
+      "y": 20621
     },
     {
-      "x": 3896.281,
-      "y": 21918
+      "x": 5977,
+      "y": 20646
     },
     {
-      "x": 3717,
-      "y": 21918
+      "x": 5797,
+      "y": 20646
     }
   ],
   "transform": {
@@ -111,15 +111,20 @@
   "pageId": "6da07bc4-5eef-8034-8008-dc50391cda77",
   "positionData": [
     {
-      "y": 21919,
+      "x": 5797,
+      "y": 20647.5,
+      "width": 179.2734375,
+      "height": 28,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 179.2734375,
+      "y2": 26.5,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "25px",
       "fontWeight": "400",
-      "width": 179.281,
       "textDecoration": "none",
-      "letterSpacing": "0px",
-      "x": 3717,
+      "letterSpacing": "normal",
       "fills": [
         {
           "fillColor": "#e7edf6",
@@ -128,7 +133,6 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "height": 28,
       "text": "Reverb \u00b7 Length"
     }
   ]

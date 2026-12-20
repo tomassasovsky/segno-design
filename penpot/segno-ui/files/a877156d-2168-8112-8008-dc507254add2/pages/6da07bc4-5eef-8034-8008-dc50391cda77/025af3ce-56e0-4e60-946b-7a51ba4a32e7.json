@@ -2,37 +2,37 @@
   "id": "025af3ce-56e0-4e60-946b-7a51ba4a32e7",
   "name": "Delay \u00b7 Mix",
   "type": "text",
-  "x": 3143,
-  "y": 19508,
-  "width": 125.016,
+  "x": 5223,
+  "y": 18236,
+  "width": 126,
   "height": 25,
   "rotation": 0,
   "selrect": {
-    "x": 3143,
-    "y": 19508,
-    "width": 125.016,
+    "x": 5223,
+    "y": 18236,
+    "width": 126,
     "height": 25,
-    "x1": 3143,
-    "y1": 19508,
-    "x2": 3268.016,
-    "y2": 19533
+    "x1": 5223,
+    "y1": 18236,
+    "x2": 5349,
+    "y2": 18261
   },
   "points": [
     {
-      "x": 3143,
-      "y": 19508
+      "x": 5223,
+      "y": 18236
     },
     {
-      "x": 3268.016,
-      "y": 19508
+      "x": 5349,
+      "y": 18236
     },
     {
-      "x": 3268.016,
-      "y": 19533
+      "x": 5349,
+      "y": 18261
     },
     {
-      "x": 3143,
-      "y": 19533
+      "x": 5223,
+      "y": 18261
     }
   ],
   "transform": {
@@ -111,15 +111,20 @@
   "pageId": "6da07bc4-5eef-8034-8008-dc50391cda77",
   "positionData": [
     {
-      "y": 19534,
+      "x": 5223,
+      "y": 18262.5,
+      "width": 125.015625,
+      "height": 28,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 125.015625,
+      "y2": 26.5,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "25px",
       "fontWeight": "400",
-      "width": 125.016,
       "textDecoration": "none",
-      "letterSpacing": "0px",
-      "x": 3143,
+      "letterSpacing": "normal",
       "fills": [
         {
           "fillColor": "#e7edf6",
@@ -128,7 +133,6 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "height": 28,
       "text": "Delay \u00b7 Mix"
     }
   ]
