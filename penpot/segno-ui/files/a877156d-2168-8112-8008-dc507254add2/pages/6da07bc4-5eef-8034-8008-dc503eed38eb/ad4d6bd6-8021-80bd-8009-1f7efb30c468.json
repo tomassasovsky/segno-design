@@ -1,0 +1,143 @@
+{
+  "id": "ad4d6bd6-8021-80bd-8009-1f7efb30c468",
+  "name": "Night Garden",
+  "type": "text",
+  "x": 4456,
+  "y": 129846,
+  "width": 250,
+  "height": 51,
+  "rotation": 0,
+  "selrect": {
+    "x": 4456,
+    "y": 129846,
+    "width": 250,
+    "height": 51,
+    "x1": 4456,
+    "y1": 129846,
+    "x2": 4706,
+    "y2": 129897
+  },
+  "points": [
+    {
+      "x": 4456,
+      "y": 129846
+    },
+    {
+      "x": 4706,
+      "y": 129846
+    },
+    {
+      "x": 4706,
+      "y": 129897
+    },
+    {
+      "x": 4456,
+      "y": 129897
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "ad4d6bd6-8021-80bd-8009-1f7efb30c467",
+  "frameId": "ad4d6bd6-8021-80bd-8009-1f7efb30c467",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "42",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#e7edf6",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Night Garden"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "42",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#e7edf6",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 4456,
+      "y": 129894.5,
+      "width": 249.8125,
+      "height": 47,
+      "x1": 0,
+      "y1": 1.5,
+      "x2": 249.8125,
+      "y2": 48.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "42px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#e7edf6",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Night Garden"
+    }
+  ],
+  "pageId": "6da07bc4-5eef-8034-8008-dc503eed38eb"
+}

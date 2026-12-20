@@ -2,37 +2,37 @@
   "id": "a9202e95-2082-8048-8009-19ee610329ae",
   "name": "c \/ Implementation \u00b7 Instruments as destinations",
   "type": "text",
-  "x": 2380,
-  "y": 23944,
+  "x": 4460,
+  "y": 18856,
   "width": 1840,
   "height": 432,
   "rotation": 0,
   "selrect": {
-    "x": 2380,
-    "y": 23944,
+    "x": 4460,
+    "y": 18856,
     "width": 1840,
     "height": 432,
-    "x1": 2380,
-    "y1": 23944,
-    "x2": 4220,
-    "y2": 24376
+    "x1": 4460,
+    "y1": 18856,
+    "x2": 6300,
+    "y2": 19288
   },
   "points": [
     {
-      "x": 2380,
-      "y": 23944
+      "x": 4460,
+      "y": 18856
     },
     {
-      "x": 4220,
-      "y": 23944
+      "x": 6300,
+      "y": 18856
     },
     {
-      "x": 4220,
-      "y": 24376
+      "x": 6300,
+      "y": 19288
     },
     {
-      "x": 2380,
-      "y": 24376
+      "x": 4460,
+      "y": 19288
     }
   ],
   "transform": {
@@ -334,8 +334,8 @@
   "constraintsH": "left",
   "positionData": [
     {
-      "x": 2380,
-      "y": 23979,
+      "x": 4460,
+      "y": 18891,
       "width": 1246.546875,
       "height": 31.5,
       "x1": 0,
@@ -359,8 +359,8 @@
       "text": "c\/ Implementation \u00b7 Instruments as destinations (SEG-57, branch feat\/instruments-param-target-p8b)"
     },
     {
-      "x": 2380,
-      "y": 24018.1953125,
+      "x": 4460,
+      "y": 18930.1953125,
       "width": 1811.625,
       "height": 31.5,
       "x1": 0,
@@ -384,8 +384,8 @@
       "text": "Instruments is its own tab, between Live inputs and Recorded tracks, because an instrument is a live source like an input and its name is what the "
     },
     {
-      "x": 2380,
-      "y": 24057.390625,
+      "x": 4460,
+      "y": 18969.390625,
       "width": 1187.9921875,
       "height": 31.5,
       "x1": 0,
@@ -409,8 +409,8 @@
       "text": "player looks for. An expression pedal, a CTRL button and a MIDI control all choose from this list."
     },
     {
-      "x": 2380,
-      "y": 24096.5859375,
+      "x": 4460,
+      "y": 19008.5859375,
       "width": 1802.4765625,
       "height": 31.5,
       "x1": 0,
@@ -434,8 +434,8 @@
       "text": "Choose a control lists Volume and Pan first, as every other destination does, then the sound's own parameters in the order its editor shows them. "
     },
     {
-      "x": 2380,
-      "y": 24135.78125,
+      "x": 4460,
+      "y": 19047.78125,
       "width": 1831.3515625,
       "height": 31.5,
       "x1": 0,
@@ -459,8 +459,8 @@
       "text": "They sit in one group: there is no rack between the instrument and its parameters, so there is nothing to name a second group after. The rows carry "
     },
     {
-      "x": 2380,
-      "y": 24174.9765625,
+      "x": 4460,
+      "y": 19086.9765625,
       "width": 130.75,
       "height": 31.5,
       "x1": 0,
@@ -484,8 +484,8 @@
       "text": "no picture."
     },
     {
-      "x": 2380,
-      "y": 24214.171875,
+      "x": 4460,
+      "y": 19126.171875,
       "width": 1839.59375,
       "height": 31.5,
       "x1": 0,
@@ -509,8 +509,8 @@
       "text": "The pedal's 0 to 100% is the parameter's 0 to 100, the same numbers the sound editor shows. An expression pedal leaves the sound where the foot "
     },
     {
-      "x": 2380,
-      "y": 24253.3671875,
+      "x": 4460,
+      "y": 19165.3671875,
       "width": 1807.140625,
       "height": 31.5,
       "x1": 0,
@@ -534,8 +534,8 @@
       "text": "stops and that is what is saved. A button set to Held \/ Released plays the held value while it is down and saves the released one, so a held button "
     },
     {
-      "x": 2380,
-      "y": 24292.5625,
+      "x": 4460,
+      "y": 19204.5625,
       "width": 404.734375,
       "height": 31.5,
       "x1": 0,
@@ -559,8 +559,8 @@
       "text": "never changes the saved sound."
     },
     {
-      "x": 2380,
-      "y": 24331.7578125,
+      "x": 4460,
+      "y": 19243.7578125,
       "width": 1229.078125,
       "height": 31.5,
       "x1": 0,
@@ -584,8 +584,8 @@
       "text": "Ableton device presets show only Volume and Pan here. Their parameters stay in the device editor."
     },
     {
-      "x": 2380,
-      "y": 24370.953125,
+      "x": 4460,
+      "y": 19282.953125,
       "width": 1196.8671875,
       "height": 31.5,
       "x1": 0,

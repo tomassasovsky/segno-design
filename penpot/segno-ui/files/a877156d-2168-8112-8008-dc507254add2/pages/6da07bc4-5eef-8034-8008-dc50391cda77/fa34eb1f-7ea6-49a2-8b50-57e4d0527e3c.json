@@ -2,37 +2,37 @@
   "id": "fa34eb1f-7ea6-49a2-8b50-57e4d0527e3c",
   "name": "Modulation \u00b7 Rate",
   "type": "text",
-  "x": 2569,
-  "y": 19716,
-  "width": 197.328,
+  "x": 4649,
+  "y": 18444,
+  "width": 198,
   "height": 25,
   "rotation": 0,
   "selrect": {
-    "x": 2569,
-    "y": 19716,
-    "width": 197.328,
+    "x": 4649,
+    "y": 18444,
+    "width": 198,
     "height": 25,
-    "x1": 2569,
-    "y1": 19716,
-    "x2": 2766.328,
-    "y2": 19741
+    "x1": 4649,
+    "y1": 18444,
+    "x2": 4847,
+    "y2": 18469
   },
   "points": [
     {
-      "x": 2569,
-      "y": 19716
+      "x": 4649,
+      "y": 18444
     },
     {
-      "x": 2766.328,
-      "y": 19716
+      "x": 4847,
+      "y": 18444
     },
     {
-      "x": 2766.328,
-      "y": 19741
+      "x": 4847,
+      "y": 18469
     },
     {
-      "x": 2569,
-      "y": 19741
+      "x": 4649,
+      "y": 18469
     }
   ],
   "transform": {
@@ -111,15 +111,20 @@
   "pageId": "6da07bc4-5eef-8034-8008-dc50391cda77",
   "positionData": [
     {
-      "y": 19742,
+      "x": 4649,
+      "y": 18470.5,
+      "width": 197.328125,
+      "height": 28,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 197.328125,
+      "y2": 26.5,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "25px",
       "fontWeight": "400",
-      "width": 197.328,
       "textDecoration": "none",
-      "letterSpacing": "0px",
-      "x": 2569,
+      "letterSpacing": "normal",
       "fills": [
         {
           "fillColor": "#e7edf6",
@@ -128,7 +133,6 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "height": 28,
       "text": "Modulation \u00b7 Rate"
     }
   ]

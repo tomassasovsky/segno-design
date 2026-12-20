@@ -2,37 +2,37 @@
   "id": "603dc233-8e1d-4d3d-ac40-67e981fef172",
   "name": "Input 2 \u00b7 Lead vocal microphone",
   "type": "text",
-  "x": 1301,
-  "y": 19279,
-  "width": 414.313,
+  "x": 3381,
+  "y": 18007,
+  "width": 415,
   "height": 29,
   "rotation": 0,
   "selrect": {
-    "x": 1301,
-    "y": 19279,
-    "width": 414.313,
+    "x": 3381,
+    "y": 18007,
+    "width": 415,
     "height": 29,
-    "x1": 1301,
-    "y1": 19279,
-    "x2": 1715.313,
-    "y2": 19308
+    "x1": 3381,
+    "y1": 18007,
+    "x2": 3796,
+    "y2": 18036
   },
   "points": [
     {
-      "x": 1301,
-      "y": 19279
+      "x": 3381,
+      "y": 18007
     },
     {
-      "x": 1715.313,
-      "y": 19279
+      "x": 3796,
+      "y": 18007
     },
     {
-      "x": 1715.313,
-      "y": 19308
+      "x": 3796,
+      "y": 18036
     },
     {
-      "x": 1301,
-      "y": 19308
+      "x": 3381,
+      "y": 18036
     }
   ],
   "transform": {
@@ -111,15 +111,20 @@
   "pageId": "6da07bc4-5eef-8034-8008-dc50391cda77",
   "positionData": [
     {
-      "y": 19309,
+      "x": 3381,
+      "y": 18037.5,
+      "width": 414.3125,
+      "height": 32.5,
+      "x1": 0,
+      "y1": -2,
+      "x2": 414.3125,
+      "y2": 30.5,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "29px",
       "fontWeight": "400",
-      "width": 414.313,
       "textDecoration": "none",
-      "letterSpacing": "0px",
-      "x": 1301,
+      "letterSpacing": "normal",
       "fills": [
         {
           "fillColor": "#e7edf6",
@@ -128,7 +133,6 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "height": 32,
       "text": "Input 2 \u00b7 Lead vocal microphone"
     }
   ]

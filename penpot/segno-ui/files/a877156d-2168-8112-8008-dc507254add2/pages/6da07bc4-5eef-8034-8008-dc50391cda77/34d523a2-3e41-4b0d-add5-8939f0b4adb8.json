@@ -2,37 +2,37 @@
   "id": "34d523a2-3e41-4b0d-add5-8939f0b4adb8",
   "name": "Low-pass Filter \u00b7 Rate",
   "type": "text",
-  "x": 2569,
-  "y": 21789,
-  "width": 244.531,
+  "x": 4649,
+  "y": 20517,
+  "width": 245,
   "height": 25,
   "rotation": 0,
   "selrect": {
-    "x": 2569,
-    "y": 21789,
-    "width": 244.531,
+    "x": 4649,
+    "y": 20517,
+    "width": 245,
     "height": 25,
-    "x1": 2569,
-    "y1": 21789,
-    "x2": 2813.531,
-    "y2": 21814
+    "x1": 4649,
+    "y1": 20517,
+    "x2": 4894,
+    "y2": 20542
   },
   "points": [
     {
-      "x": 2569,
-      "y": 21789
+      "x": 4649,
+      "y": 20517
     },
     {
-      "x": 2813.531,
-      "y": 21789
+      "x": 4894,
+      "y": 20517
     },
     {
-      "x": 2813.531,
-      "y": 21814
+      "x": 4894,
+      "y": 20542
     },
     {
-      "x": 2569,
-      "y": 21814
+      "x": 4649,
+      "y": 20542
     }
   ],
   "transform": {
@@ -111,15 +111,20 @@
   "pageId": "6da07bc4-5eef-8034-8008-dc50391cda77",
   "positionData": [
     {
-      "y": 21815,
+      "x": 4649,
+      "y": 20543.5,
+      "width": 244.5234375,
+      "height": 28,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 244.5234375,
+      "y2": 26.5,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "25px",
       "fontWeight": "400",
-      "width": 244.531,
       "textDecoration": "none",
-      "letterSpacing": "0px",
-      "x": 2569,
+      "letterSpacing": "normal",
       "fills": [
         {
           "fillColor": "#e7edf6",
@@ -128,7 +133,6 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "height": 28,
       "text": "Low-pass Filter \u00b7 Rate"
     }
   ]

@@ -2,37 +2,37 @@
   "id": "383b25c5-fc28-41d4-8b48-f460656d39d9",
   "name": "Slicer \u00b7 Mix",
   "type": "text",
-  "x": 3143,
-  "y": 21997,
-  "width": 123.609,
+  "x": 5223,
+  "y": 20725,
+  "width": 124,
   "height": 25,
   "rotation": 0,
   "selrect": {
-    "x": 3143,
-    "y": 21997,
-    "width": 123.609,
+    "x": 5223,
+    "y": 20725,
+    "width": 124,
     "height": 25,
-    "x1": 3143,
-    "y1": 21997,
-    "x2": 3266.609,
-    "y2": 22022
+    "x1": 5223,
+    "y1": 20725,
+    "x2": 5347,
+    "y2": 20750
   },
   "points": [
     {
-      "x": 3143,
-      "y": 21997
+      "x": 5223,
+      "y": 20725
     },
     {
-      "x": 3266.609,
-      "y": 21997
+      "x": 5347,
+      "y": 20725
     },
     {
-      "x": 3266.609,
-      "y": 22022
+      "x": 5347,
+      "y": 20750
     },
     {
-      "x": 3143,
-      "y": 22022
+      "x": 5223,
+      "y": 20750
     }
   ],
   "transform": {
@@ -111,15 +111,20 @@
   "pageId": "6da07bc4-5eef-8034-8008-dc50391cda77",
   "positionData": [
     {
-      "y": 22023,
+      "x": 5223,
+      "y": 20751.5,
+      "width": 123.609375,
+      "height": 28,
+      "x1": 0,
+      "y1": -1.5,
+      "x2": 123.609375,
+      "y2": 26.5,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "25px",
       "fontWeight": "400",
-      "width": 123.609,
       "textDecoration": "none",
-      "letterSpacing": "0px",
-      "x": 3143,
+      "letterSpacing": "normal",
       "fills": [
         {
           "fillColor": "#e7edf6",
@@ -128,7 +133,6 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "height": 28,
       "text": "Slicer \u00b7 Mix"
     }
   ]
