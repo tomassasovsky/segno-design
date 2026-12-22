@@ -1,0 +1,143 @@
+{
+  "id": "b85ea581-1fce-802e-8009-231d83e8c4b6",
+  "name": "A track can keep its own length, start, playback and pitch.",
+  "type": "text",
+  "x": 2128,
+  "y": 2136.0999999999985,
+  "width": 520,
+  "height": 23,
+  "rotation": 0,
+  "selrect": {
+    "x": 2128,
+    "y": 2136.0999999999985,
+    "width": 520,
+    "height": 23,
+    "x1": 2128,
+    "y1": 2136.0999999999985,
+    "x2": 2648,
+    "y2": 2159.0999999999985
+  },
+  "points": [
+    {
+      "x": 2128,
+      "y": 2136.0999999999985
+    },
+    {
+      "x": 2648,
+      "y": 2136.0999999999985
+    },
+    {
+      "x": 2648,
+      "y": 2159.0999999999985
+    },
+    {
+      "x": 2128,
+      "y": 2159.0999999999985
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b85ea581-1fce-802e-8009-231d83df1310",
+  "frameId": "b85ea581-1fce-802e-8009-231d83df1310",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+                "fontSize": "19",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a0a0aa",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter",
+                "text": "A track can keep its own length, start, playback and pitch."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+            "fontSize": "19",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a0a0aa",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 2128,
+      "y": 2158.5999999999985,
+      "width": 519.2265625,
+      "height": 23,
+      "x1": 0,
+      "y1": -0.5,
+      "x2": 519.2265625,
+      "y2": 22.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "19px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a0a0aa",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "A track can keep its own length, start, playback and pitch."
+    }
+  ],
+  "pageId": "b85ea581-1fce-802e-8009-231cfbcf413d"
+}

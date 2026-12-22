@@ -1,0 +1,143 @@
+{
+  "id": "b85ea581-1fce-802e-8009-231d1957140a",
+  "name": "Replace",
+  "type": "text",
+  "x": 1803.8999999999942,
+  "y": 308.1999999999998,
+  "width": 69,
+  "height": 22,
+  "rotation": 0,
+  "selrect": {
+    "x": 1803.8999999999942,
+    "y": 308.1999999999998,
+    "width": 69,
+    "height": 22,
+    "x1": 1803.8999999999942,
+    "y1": 308.1999999999998,
+    "x2": 1872.8999999999942,
+    "y2": 330.1999999999998
+  },
+  "points": [
+    {
+      "x": 1803.8999999999942,
+      "y": 308.1999999999998
+    },
+    {
+      "x": 1872.8999999999942,
+      "y": 308.1999999999998
+    },
+    {
+      "x": 1872.8999999999942,
+      "y": 330.1999999999998
+    },
+    {
+      "x": 1803.8999999999942,
+      "y": 330.1999999999998
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b85ea581-1fce-802e-8009-231d19457eb5",
+  "frameId": "b85ea581-1fce-802e-8009-231d19457eb5",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+                "fontSize": "18",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a0a0aa",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter",
+                "text": "Replace"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+            "fontSize": "18",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a0a0aa",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 1803.8999999999942,
+      "y": 329.6999999999998,
+      "width": 68.0859375,
+      "height": 22,
+      "x1": 0,
+      "y1": -0.5,
+      "x2": 68.0859375,
+      "y2": 21.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a0a0aa",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "Replace"
+    }
+  ],
+  "pageId": "b85ea581-1fce-802e-8009-231cfbcf413d"
+}
