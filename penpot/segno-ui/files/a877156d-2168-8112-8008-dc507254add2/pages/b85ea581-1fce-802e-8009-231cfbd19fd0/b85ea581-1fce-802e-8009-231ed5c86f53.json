@@ -3,36 +3,36 @@
   "name": "c \/ Auto loop detection notice",
   "type": "text",
   "x": 0,
-  "y": 2380,
+  "y": 3620,
   "width": 1920,
-  "height": 260,
+  "height": 350,
   "rotation": 0,
   "selrect": {
     "x": 0,
-    "y": 2380,
+    "y": 3620,
     "width": 1920,
-    "height": 260,
+    "height": 350,
     "x1": 0,
-    "y1": 2380,
+    "y1": 3620,
     "x2": 1920,
-    "y2": 2640
+    "y2": 3970
   },
   "points": [
     {
       "x": 0,
-      "y": 2380
+      "y": 3620
     },
     {
       "x": 1920,
-      "y": 2380
+      "y": 3620
     },
     {
       "x": 1920,
-      "y": 2640
+      "y": 3970
     },
     {
       "x": 0,
-      "y": 2640
+      "y": 3970
     }
   ],
   "transform": {
@@ -85,7 +85,7 @@
                   }
                 ],
                 "fontFamily": "Inter",
-                "text": "SEG-226. The boards NoticeDetect, NoticeDetectDub and NoticeDetectBand of the redesign canvas (approved 2026-12-22)."
+                "text": "SEG-226. The boards NoticeDetect, NoticeDetectDub, NoticeDetectBand (approved 2026-12-22), NoticeDetectRings and NoticePassingRings (approved 2026-12-23) of the redesign canvas."
               }
             ],
             "textTransform": "none",
@@ -261,7 +261,51 @@
                   }
                 ],
                 "fontFamily": "Inter",
-                "text": "The message takes the meter only: the bar segments and the bars and layers line above it stay visible, for every track message in the Meters view (owner, 2026-12-22). Waves has no such line, and in Rings the message replaces the ring and the count inside it."
+                "text": "The message takes the meter only: the bar segments and the bars and layers line above it stay visible, for every track message in the Meters view (owner, 2026-12-22). Waves has no such line."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+            "fontSize": "22",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#505058",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter"
+          },
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+                "fontSize": "22",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#505058",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter",
+                "text": "In the Rings view the ring and its count stay whole and the message sits in the room under the ring, for every track message (owner, 2026-12-23). A message whose words fill that room shows without its mark."
               }
             ],
             "textTransform": "none",
@@ -289,12 +333,12 @@
   "positionData": [
     {
       "x": 0,
-      "y": 2408.5,
-      "width": 1296.8671875,
+      "y": 3648.5,
+      "width": 1891.671875,
       "height": 27,
       "x1": 0,
       "y1": 1.5,
-      "x2": 1296.8671875,
+      "x2": 1891.671875,
       "y2": 28.5,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -310,17 +354,42 @@
       ],
       "direction": "ltr",
       "fontFamily": "Inter",
-      "text": "SEG-226. The boards NoticeDetect, NoticeDetectDub and NoticeDetectBand of the redesign canvas (approved 2026-12-22)."
+      "text": "SEG-226. The boards NoticeDetect, NoticeDetectDub, NoticeDetectBand (approved 2026-12-22), NoticeDetectRings and NoticePassingRings (approved 2026-12-23) of the redesign "
     },
     {
       "x": 0,
-      "y": 2439.296875,
-      "width": 1859.078125,
+      "y": 3679.296875,
+      "width": 80.375,
       "height": 27,
       "x1": 0,
       "y1": 32.296875,
-      "x2": 1859.078125,
+      "x2": 80.375,
       "y2": 59.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#505058",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "canvas."
+    },
+    {
+      "x": 0,
+      "y": 3710.09375,
+      "width": 1859.078125,
+      "height": 27,
+      "x1": 0,
+      "y1": 63.09375,
+      "x2": 1859.078125,
+      "y2": 90.09375,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "22px",
@@ -339,13 +408,13 @@
     },
     {
       "x": 0,
-      "y": 2470.09375,
+      "y": 3740.890625,
       "width": 539.34375,
       "height": 27,
       "x1": 0,
-      "y1": 63.09375,
+      "y1": 93.890625,
       "x2": 539.34375,
-      "y2": 90.09375,
+      "y2": 120.890625,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "22px",
@@ -364,13 +433,13 @@
     },
     {
       "x": 0,
-      "y": 2500.890625,
+      "y": 3771.6875,
       "width": 1888.8671875,
       "height": 27,
       "x1": 0,
-      "y1": 93.890625,
+      "y1": 124.6875,
       "x2": 1888.8671875,
-      "y2": 120.890625,
+      "y2": 151.6875,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "22px",
@@ -389,13 +458,13 @@
     },
     {
       "x": 0,
-      "y": 2531.6875,
+      "y": 3802.484375,
       "width": 39.7421875,
       "height": 27,
       "x1": 0,
-      "y1": 124.6875,
+      "y1": 155.484375,
       "x2": 39.7421875,
-      "y2": 151.6875,
+      "y2": 182.484375,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "22px",
@@ -414,13 +483,13 @@
     },
     {
       "x": 0,
-      "y": 2562.484375,
+      "y": 3833.28125,
       "width": 422.578125,
       "height": 27,
       "x1": 0,
-      "y1": 155.484375,
+      "y1": 186.28125,
       "x2": 422.578125,
-      "y2": 182.484375,
+      "y2": 213.28125,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "22px",
@@ -439,13 +508,13 @@
     },
     {
       "x": 0,
-      "y": 2593.28125,
+      "y": 3864.078125,
       "width": 1899.78125,
       "height": 27,
       "x1": 0,
-      "y1": 186.28125,
+      "y1": 217.078125,
       "x2": 1899.78125,
-      "y2": 213.28125,
+      "y2": 244.078125,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "22px",
@@ -464,13 +533,13 @@
     },
     {
       "x": 0,
-      "y": 2624.078125,
-      "width": 794.90625,
+      "y": 3894.875,
+      "width": 99.2109375,
       "height": 27,
       "x1": 0,
-      "y1": 217.078125,
-      "x2": 794.90625,
-      "y2": 244.078125,
+      "y1": 247.875,
+      "x2": 99.2109375,
+      "y2": 274.875,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "22px",
@@ -485,7 +554,57 @@
       ],
       "direction": "ltr",
       "fontFamily": "Inter",
-      "text": "such line, and in Rings the message replaces the ring and the count inside it."
+      "text": "such line."
+    },
+    {
+      "x": 0,
+      "y": 3925.671875,
+      "width": 1863.46875,
+      "height": 27,
+      "x1": 0,
+      "y1": 278.671875,
+      "x2": 1863.46875,
+      "y2": 305.671875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#505058",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "In the Rings view the ring and its count stay whole and the message sits in the room under the ring, for every track message (owner, 2026-12-23). A message whose words fill that "
+    },
+    {
+      "x": 0,
+      "y": 3956.46875,
+      "width": 304.875,
+      "height": 27,
+      "x1": 0,
+      "y1": 309.46875,
+      "x2": 304.875,
+      "y2": 336.46875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#505058",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "room shows without its mark."
     }
   ],
   "pageId": "b85ea581-1fce-802e-8009-231cfbd19fd0"
