@@ -5,17 +5,17 @@
   "x": 0,
   "y": 2380,
   "width": 1920,
-  "height": 200,
+  "height": 260,
   "rotation": 0,
   "selrect": {
     "x": 0,
     "y": 2380,
     "width": 1920,
-    "height": 200,
+    "height": 260,
     "x1": 0,
     "y1": 2380,
     "x2": 1920,
-    "y2": 2580
+    "y2": 2640
   },
   "points": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "x": 1920,
-      "y": 2580
+      "y": 2640
     },
     {
       "x": 0,
-      "y": 2580
+      "y": 2640
     }
   ],
   "transform": {
@@ -261,7 +261,7 @@
                   }
                 ],
                 "fontFamily": "Inter",
-                "text": "In the app, a track's message covers the loop's bars and layers line as well as the meter, on the column's own ground (owner change, SEG-230). These boards keep that line. Which one holds here is with the owner."
+                "text": "The message takes the meter only: the bar segments and the bars and layers line above it stay visible, for every track message in the Meters view (owner, 2026-12-22). Waves has no such line, and in Rings the message replaces the ring and the count inside it."
               }
             ],
             "textTransform": "none",
@@ -440,11 +440,11 @@
     {
       "x": 0,
       "y": 2593.28125,
-      "width": 1881.0390625,
+      "width": 1899.78125,
       "height": 27,
       "x1": 0,
       "y1": 186.28125,
-      "x2": 1881.0390625,
+      "x2": 1899.78125,
       "y2": 213.28125,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -460,16 +460,16 @@
       ],
       "direction": "ltr",
       "fontFamily": "Inter",
-      "text": "In the app, a track's message covers the loop's bars and layers line as well as the meter, on the column's own ground (owner change, SEG-230). These boards keep that line. Which "
+      "text": "The message takes the meter only: the bar segments and the bars and layers line above it stay visible, for every track message in the Meters view (owner, 2026-12-22). Waves has no "
     },
     {
       "x": 0,
       "y": 2624.078125,
-      "width": 342.7109375,
+      "width": 794.90625,
       "height": 27,
       "x1": 0,
       "y1": 217.078125,
-      "x2": 342.7109375,
+      "x2": 794.90625,
       "y2": 244.078125,
       "fontStyle": "normal",
       "textTransform": "none",
@@ -485,7 +485,7 @@
       ],
       "direction": "ltr",
       "fontFamily": "Inter",
-      "text": "one holds here is with the owner."
+      "text": "such line, and in Rings the message replaces the ring and the count inside it."
     }
   ],
   "pageId": "b85ea581-1fce-802e-8009-231cfbd19fd0"
