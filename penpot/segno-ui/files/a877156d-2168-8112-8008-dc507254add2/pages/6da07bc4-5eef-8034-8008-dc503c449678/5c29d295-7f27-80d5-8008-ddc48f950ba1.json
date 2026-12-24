@@ -5,17 +5,17 @@
   "x": 2380,
   "y": 37152,
   "width": 1840,
-  "height": 667,
+  "height": 941,
   "rotation": 0,
   "selrect": {
     "x": 2380,
     "y": 37152,
     "width": 1840,
-    "height": 667,
+    "height": 941,
     "x1": 2380,
     "y1": 37152,
     "x2": 4220,
-    "y2": 37819
+    "y2": 38093
   },
   "points": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "x": 4220,
-      "y": 37819
+      "y": 38093
     },
     {
       "x": 2380,
-      "y": 37819
+      "y": 38093
     }
   ],
   "transform": {
@@ -261,7 +261,7 @@
                   }
                 ],
                 "fontFamily": "Arimo",
-                "text": "Ed's setup starts the new session like Empty tracks, then names tracks 1 to 4 Guitar, Boom, RC20 and Vox and puts one Ed's Rack sound on each track: Acoustic Rhythm 1, Boom Dry, Bass Octave 1 and Vocal Close. The track names come from a published breakdown of Ed Sheeran's pedal; the sounds are our choice, not his settings, and the sheet does not claim otherwise. Each rack holds only the pedals its preset turns on, so the four fit the 96 kHz effects budget. The racks are heard on playback, as every track rack is, and no footswitch is bound. Inputs, outputs, All tracks, tracks 5 to 8, tempo and pedal setup stay as Empty tracks keeps them. The four new-loop tiles that get a sound are outlined."
+                "text": "Ed's setup starts the new session like Empty tracks, then names tracks 1 to 4 Guitar, Boom, RC20 and Vox and puts one Ed's Rack sound on three of them: Acoustic Rhythm 1, Boom Dry and Vocal Close. RC20 starts with no effects (SEG-279): it takes vocals, guitar or beats, so no one sound suits it. The track names come from a published breakdown of Ed Sheeran's pedal; the sounds are our choice, not his settings, and the sheet does not claim otherwise. Each rack holds only the pedals its preset turns on, so they all fit the 96 kHz effects budget. The racks are heard on playback, as every track rack is, and no footswitch is bound. Outputs, All tracks, tracks 5 to 8, tempo and pedal setup stay as Empty tracks keeps them. The four new-loop tiles it sets up are outlined."
               }
             ],
             "textTransform": "none",
@@ -369,6 +369,94 @@
               }
             ],
             "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": ""
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
+          },
+          {
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.4",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a3adbd",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Arimo",
+                "text": "Ed's setup also sets what each track records (SEG-280): Guitar and Boom the guitar, Vox the mic, RC20 both. The sheet has one row for each, with the tracks that record it under its name and a cell per input. The names of the inputs give the first choice; otherwise it is the first two inputs. A stereo pair is one cell. With more inputs than fit, the cells scroll. With one input the rows give way to \"All four tracks record Input 1.\"; with none, a line says the tracks keep the inputs they have. When Ed's setup cannot start, its line takes the rows' place (card 08). In the app the sheet keeps one size whichever start is chosen."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-99a2c890-1804-450c-8af8-6b60ee9a6b27",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a3adbd",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Arimo"
           }
         ]
       }
@@ -379,13 +467,13 @@
   "positionData": [
     {
       "x": 2380,
-      "y": 37187.350006103516,
-      "width": 654.2999877929688,
+      "y": 37187,
+      "width": 654.40625,
       "height": 31.5,
       "x1": 0,
-      "y1": 3.850006103515625,
-      "x2": 654.2999877929688,
-      "y2": 35.350006103515625,
+      "y1": 3.5,
+      "x2": 654.40625,
+      "y2": 35,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -404,13 +492,13 @@
     },
     {
       "x": 2380,
-      "y": 37226.55000305176,
-      "width": 7.7833404541015625,
+      "y": 37226.1953125,
+      "width": 7.78125,
       "height": 31.5,
       "x1": 0,
-      "y1": 43.05000305175781,
-      "x2": 7.7833404541015625,
-      "y2": 74.55000305175781,
+      "y1": 42.6953125,
+      "x2": 7.78125,
+      "y2": 74.1953125,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -429,13 +517,13 @@
     },
     {
       "x": 2380,
-      "y": 37265.75,
-      "width": 1792.449951171875,
+      "y": 37265.390625,
+      "width": 1792.65625,
       "height": 31.5,
       "x1": 0,
-      "y1": 82.25,
-      "x2": 1792.449951171875,
-      "y2": 113.75,
+      "y1": 81.890625,
+      "x2": 1792.65625,
+      "y2": 113.390625,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -454,13 +542,13 @@
     },
     {
       "x": 2380,
-      "y": 37304.94999694824,
-      "width": 1784.9000244140625,
+      "y": 37304.5859375,
+      "width": 1785.2109375,
       "height": 31.5,
       "x1": 0,
-      "y1": 121.44999694824219,
-      "x2": 1784.9000244140625,
-      "y2": 152.9499969482422,
+      "y1": 121.0859375,
+      "x2": 1785.2109375,
+      "y2": 152.5859375,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -479,13 +567,13 @@
     },
     {
       "x": 2380,
-      "y": 37344.149993896484,
-      "width": 1831.38330078125,
+      "y": 37343.78125,
+      "width": 1831.203125,
       "height": 31.5,
       "x1": 0,
-      "y1": 160.64999389648438,
-      "x2": 1831.38330078125,
-      "y2": 192.14999389648438,
+      "y1": 160.28125,
+      "x2": 1831.203125,
+      "y2": 191.78125,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -504,13 +592,13 @@
     },
     {
       "x": 2380,
-      "y": 37383.350006103516,
-      "width": 985.1666870117188,
+      "y": 37382.9765625,
+      "width": 985.3046875,
       "height": 31.5,
       "x1": 0,
-      "y1": 199.85000610351562,
-      "x2": 985.1666870117188,
-      "y2": 231.35000610351562,
+      "y1": 199.4765625,
+      "x2": 985.3046875,
+      "y2": 230.9765625,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -529,13 +617,13 @@
     },
     {
       "x": 2380,
-      "y": 37422.55000305176,
-      "width": 7.7833404541015625,
+      "y": 37422.171875,
+      "width": 7.78125,
       "height": 31.5,
       "x1": 0,
-      "y1": 239.0500030517578,
-      "x2": 7.7833404541015625,
-      "y2": 270.5500030517578,
+      "y1": 238.671875,
+      "x2": 7.78125,
+      "y2": 270.171875,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -554,13 +642,13 @@
     },
     {
       "x": 2380,
-      "y": 37461.75,
-      "width": 1825.2666015625,
+      "y": 37461.3671875,
+      "width": 1828.53125,
       "height": 31.5,
       "x1": 0,
-      "y1": 278.25,
-      "x2": 1825.2666015625,
-      "y2": 309.75,
+      "y1": 277.8671875,
+      "x2": 1828.53125,
+      "y2": 309.3671875,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -575,17 +663,17 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "Ed's setup starts the new session like Empty tracks, then names tracks 1 to 4 Guitar, Boom, RC20 and Vox and puts one Ed's Rack sound on each "
+      "text": "Ed's setup starts the new session like Empty tracks, then names tracks 1 to 4 Guitar, Boom, RC20 and Vox and puts one Ed's Rack sound on three "
     },
     {
       "x": 2380,
-      "y": 37500.95001220703,
-      "width": 1813.0166015625,
+      "y": 37500.5625,
+      "width": 1798.5625,
       "height": 31.5,
       "x1": 0,
-      "y1": 317.45001220703125,
-      "x2": 1813.0166015625,
-      "y2": 348.95001220703125,
+      "y1": 317.0625,
+      "x2": 1798.5625,
+      "y2": 348.5625,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -600,17 +688,17 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "track: Acoustic Rhythm 1, Boom Dry, Bass Octave 1 and Vocal Close. The track names come from a published breakdown of Ed Sheeran's pedal; "
+      "text": "of them: Acoustic Rhythm 1, Boom Dry and Vocal Close. RC20 starts with no effects (SEG-279): it takes vocals, guitar or beats, so no one sound "
     },
     {
       "x": 2380,
-      "y": 37540.149993896484,
-      "width": 1822.3333740234375,
+      "y": 37539.7578125,
+      "width": 1822.78125,
       "height": 31.5,
       "x1": 0,
-      "y1": 356.6499938964844,
-      "x2": 1822.3333740234375,
-      "y2": 388.1499938964844,
+      "y1": 356.2578125,
+      "x2": 1822.78125,
+      "y2": 387.7578125,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -625,17 +713,17 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "the sounds are our choice, not his settings, and the sheet does not claim otherwise. Each rack holds only the pedals its preset turns on, so the four "
+      "text": "suits it. The track names come from a published breakdown of Ed Sheeran's pedal; the sounds are our choice, not his settings, and the sheet does "
     },
     {
       "x": 2380,
-      "y": 37579.350006103516,
-      "width": 1821.7333984375,
+      "y": 37578.953125,
+      "width": 1815.2734375,
       "height": 31.5,
       "x1": 0,
-      "y1": 395.8500061035156,
-      "x2": 1821.7333984375,
-      "y2": 427.3500061035156,
+      "y1": 395.453125,
+      "x2": 1815.2734375,
+      "y2": 426.953125,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -650,17 +738,17 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "fit the 96 kHz effects budget. The racks are heard on playback, as every track rack is, and no footswitch is bound. Inputs, outputs, All tracks, tracks "
+      "text": "not claim otherwise. Each rack holds only the pedals its preset turns on, so they all fit the 96 kHz effects budget. The racks are heard on playback, "
     },
     {
       "x": 2380,
-      "y": 37618.54998779297,
-      "width": 1458.183349609375,
+      "y": 37618.1484375,
+      "width": 1809.4453125,
       "height": 31.5,
       "x1": 0,
-      "y1": 435.04998779296875,
-      "x2": 1458.183349609375,
-      "y2": 466.54998779296875,
+      "y1": 434.6484375,
+      "x2": 1809.4453125,
+      "y2": 466.1484375,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -675,17 +763,42 @@
       ],
       "direction": "ltr",
       "fontFamily": "Arimo",
-      "text": "5 to 8, tempo and pedal setup stay as Empty tracks keeps them. The four new-loop tiles that get a sound are outlined."
+      "text": "as every track rack is, and no footswitch is bound. Outputs, All tracks, tracks 5 to 8, tempo and pedal setup stay as Empty tracks keeps them. The "
     },
     {
       "x": 2380,
-      "y": 37657.75,
-      "width": 7.7833404541015625,
+      "y": 37657.34375,
+      "width": 508.953125,
       "height": 31.5,
       "x1": 0,
-      "y1": 474.25,
-      "x2": 7.7833404541015625,
-      "y2": 505.75,
+      "y1": 473.84375,
+      "x2": 508.953125,
+      "y2": 505.34375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "four new-loop tiles it sets up are outlined."
+    },
+    {
+      "x": 2380,
+      "y": 37696.5390625,
+      "width": 7.78125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 513.0390625,
+      "x2": 7.78125,
+      "y2": 544.5390625,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -704,13 +817,13 @@
     },
     {
       "x": 2380,
-      "y": 37696.95001220703,
-      "width": 1827.4166259765625,
+      "y": 37735.734375,
+      "width": 1827.6875,
       "height": 31.5,
       "x1": 0,
-      "y1": 513.4500122070312,
-      "x2": 1827.4166259765625,
-      "y2": 544.9500122070312,
+      "y1": 552.234375,
+      "x2": 1827.6875,
+      "y2": 583.734375,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -729,13 +842,13 @@
     },
     {
       "x": 2380,
-      "y": 37736.15002441406,
-      "width": 1799.9833984375,
+      "y": 37774.9296875,
+      "width": 1800.234375,
       "height": 31.5,
       "x1": 0,
-      "y1": 552.6500244140625,
-      "x2": 1799.9833984375,
-      "y2": 584.1500244140625,
+      "y1": 591.4296875,
+      "x2": 1800.234375,
+      "y2": 622.9296875,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -754,13 +867,13 @@
     },
     {
       "x": 2380,
-      "y": 37775.34997558594,
-      "width": 1812.550048828125,
+      "y": 37814.125,
+      "width": 1812.3359375,
       "height": 31.5,
       "x1": 0,
-      "y1": 591.8499755859375,
-      "x2": 1812.550048828125,
-      "y2": 623.3499755859375,
+      "y1": 630.625,
+      "x2": 1812.3359375,
+      "y2": 662.125,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -779,13 +892,13 @@
     },
     {
       "x": 2380,
-      "y": 37814.54998779297,
-      "width": 861.2166748046875,
+      "y": 37853.3203125,
+      "width": 861.328125,
       "height": 31.5,
       "x1": 0,
-      "y1": 631.0499877929688,
-      "x2": 861.2166748046875,
-      "y2": 662.5499877929688,
+      "y1": 669.8203125,
+      "x2": 861.328125,
+      "y2": 701.3203125,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "28px",
@@ -801,6 +914,156 @@
       "direction": "ltr",
       "fontFamily": "Arimo",
       "text": "the custom names on tracks 1 to 4 that Ed's setup replaces (card 08)."
+    },
+    {
+      "x": 2380,
+      "y": 37892.515625,
+      "width": 7.78125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 709.015625,
+      "x2": 7.78125,
+      "y2": 740.515625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "\u00a0"
+    },
+    {
+      "x": 2380,
+      "y": 37931.7109375,
+      "width": 1836.65625,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 748.2109375,
+      "x2": 1836.65625,
+      "y2": 779.7109375,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "Ed's setup also sets what each track records (SEG-280): Guitar and Boom the guitar, Vox the mic, RC20 both. The sheet has one row for each, with "
+    },
+    {
+      "x": 2380,
+      "y": 37970.90625,
+      "width": 1828.1953125,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 787.40625,
+      "x2": 1828.1953125,
+      "y2": 818.90625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "the tracks that record it under its name and a cell per input. The names of the inputs give the first choice; otherwise it is the first two inputs. A stereo "
+    },
+    {
+      "x": 2380,
+      "y": 38010.1015625,
+      "width": 1820.46875,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 826.6015625,
+      "x2": 1820.46875,
+      "y2": 858.1015625,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "pair is one cell. With more inputs than fit, the cells scroll. With one input the rows give way to \"All four tracks record Input 1.\"; with none, a line says "
+    },
+    {
+      "x": 2380,
+      "y": 38049.296875,
+      "width": 1777.25,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 865.796875,
+      "x2": 1777.25,
+      "y2": 897.296875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "the tracks keep the inputs they have. When Ed's setup cannot start, its line takes the rows' place (card 08). In the app the sheet keeps one size "
+    },
+    {
+      "x": 2380,
+      "y": 38088.4921875,
+      "width": 322.140625,
+      "height": 31.5,
+      "x1": 0,
+      "y1": 904.9921875,
+      "x2": 322.140625,
+      "y2": 936.4921875,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a3adbd",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Arimo",
+      "text": "whichever start is chosen."
     }
   ],
   "pageId": "6da07bc4-5eef-8034-8008-dc503c449678"
