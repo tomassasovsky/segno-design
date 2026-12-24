@@ -1,0 +1,143 @@
+{
+  "id": "b85ea581-1fce-802e-8009-231d7e56aabd",
+  "name": "Recorded audio follows the session tempo.",
+  "type": "text",
+  "x": 2756,
+  "y": 663.1000000000004,
+  "width": 386,
+  "height": 23,
+  "rotation": 0,
+  "selrect": {
+    "x": 2756,
+    "y": 663.1000000000004,
+    "width": 386,
+    "height": 23,
+    "x1": 2756,
+    "y1": 663.1000000000004,
+    "x2": 3142,
+    "y2": 686.1000000000004
+  },
+  "points": [
+    {
+      "x": 2756,
+      "y": 663.1000000000004
+    },
+    {
+      "x": 3142,
+      "y": 663.1000000000004
+    },
+    {
+      "x": 3142,
+      "y": 686.1000000000004
+    },
+    {
+      "x": 2756,
+      "y": 686.1000000000004
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b85ea581-1fce-802e-8009-231d7e4f1a6b",
+  "frameId": "b85ea581-1fce-802e-8009-231d7e4f1a6b",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+                "fontSize": "19",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-400",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#a0a0aa",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter",
+                "text": "Recorded audio follows the session tempo."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+            "fontSize": "19",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-400",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#a0a0aa",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 2756,
+      "y": 685.6000000000004,
+      "width": 385.5703125,
+      "height": 23,
+      "x1": 0,
+      "y1": -0.5,
+      "x2": 385.5703125,
+      "y2": 22.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "19px",
+      "fontWeight": "400",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#a0a0aa",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "Recorded audio follows the session tempo."
+    }
+  ],
+  "pageId": "b85ea581-1fce-802e-8009-231cfbcf413d"
+}

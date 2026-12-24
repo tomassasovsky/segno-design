@@ -1,0 +1,143 @@
+{
+  "id": "b85ea581-1fce-802e-8009-231e113336d4",
+  "name": "Loop trimmed to the beat",
+  "type": "text",
+  "x": 70.29999999999927,
+  "y": 662.7000000000007,
+  "width": 364,
+  "height": 36,
+  "rotation": 0,
+  "selrect": {
+    "x": 70.29999999999927,
+    "y": 662.7000000000007,
+    "width": 364,
+    "height": 36,
+    "x1": 70.29999999999927,
+    "y1": 662.7000000000007,
+    "x2": 434.2999999999993,
+    "y2": 698.7000000000007
+  },
+  "points": [
+    {
+      "x": 70.29999999999927,
+      "y": 662.7000000000007
+    },
+    {
+      "x": 434.2999999999993,
+      "y": 662.7000000000007
+    },
+    {
+      "x": 434.2999999999993,
+      "y": 698.7000000000007
+    },
+    {
+      "x": 70.29999999999927,
+      "y": 698.7000000000007
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b85ea581-1fce-802e-8009-231e10ff561d",
+  "frameId": "b85ea581-1fce-802e-8009-231e10ff561d",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+                "fontSize": "30",
+                "fontWeight": "600",
+                "textDirection": "ltr",
+                "fontVariantId": "normal-600",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#f3f4f7",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter",
+                "text": "Loop trimmed to the beat"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "custom-55ea1d0f-da97-4707-a8aa-51a6f1855ee9",
+            "fontSize": "30",
+            "fontWeight": "600",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "normal-600",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#f3f4f7",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 70.29999999999927,
+      "y": 698.7000000000007,
+      "width": 363.359375,
+      "height": 36,
+      "x1": 0,
+      "y1": 0,
+      "x2": 363.359375,
+      "y2": 36,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "30px",
+      "fontWeight": "600",
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "fills": [
+        {
+          "fillColor": "#f3f4f7",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "Loop trimmed to the beat"
+    }
+  ],
+  "pageId": "b85ea581-1fce-802e-8009-231cfbd19fd0"
+}

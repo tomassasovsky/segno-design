@@ -1,0 +1,143 @@
+{
+  "id": "b85ea581-1fce-802e-8009-2381a5ee4615",
+  "name": "GUITAR",
+  "type": "text",
+  "x": 102,
+  "y": 2623.5,
+  "width": 164,
+  "height": 53,
+  "rotation": 0,
+  "selrect": {
+    "x": 102,
+    "y": 2623.5,
+    "width": 164,
+    "height": 53,
+    "x1": 102,
+    "y1": 2623.5,
+    "x2": 266,
+    "y2": 2676.5
+  },
+  "points": [
+    {
+      "x": 102,
+      "y": 2623.5
+    },
+    {
+      "x": 266,
+      "y": 2623.5
+    },
+    {
+      "x": 266,
+      "y": 2676.5
+    },
+    {
+      "x": 102,
+      "y": 2676.5
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b85ea581-1fce-802e-8009-2381a5e4d0aa",
+  "frameId": "b85ea581-1fce-802e-8009-2381a5e4d0aa",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter",
+                "fontSize": "44",
+                "fontWeight": "800",
+                "textDirection": "ltr",
+                "fontVariantId": "800",
+                "textDecoration": "none",
+                "letterSpacing": "-0.44",
+                "fills": [
+                  {
+                    "fillColor": "#f3f4f7",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter",
+                "text": "GUITAR"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter",
+            "fontSize": "44",
+            "fontWeight": "800",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "800",
+            "textDecoration": "none",
+            "letterSpacing": "-0.44",
+            "fills": [
+              {
+                "fillColor": "#f3f4f7",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter"
+          }
+        ]
+      }
+    ]
+  },
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "x": 102,
+      "y": 2676,
+      "width": 163.8203125,
+      "height": 53,
+      "x1": 0,
+      "y1": -0.5,
+      "x2": 163.8203125,
+      "y2": 52.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "44px",
+      "fontWeight": "800",
+      "textDecoration": "none",
+      "letterSpacing": "-0.44px",
+      "fills": [
+        {
+          "fillColor": "#f3f4f7",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter",
+      "text": "GUITAR"
+    }
+  ],
+  "pageId": "b85ea581-1fce-802e-8009-231cfbd19fd0"
+}
