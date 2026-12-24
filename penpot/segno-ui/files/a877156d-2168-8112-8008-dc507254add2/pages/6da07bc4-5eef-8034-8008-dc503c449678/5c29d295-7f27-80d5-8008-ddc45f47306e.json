@@ -3,36 +3,36 @@
   "name": "Ed's setup summary",
   "type": "text",
   "x": 876.0000000000001,
-  "y": 37813.5,
+  "y": 37732.5,
   "width": 767.9999999999999,
   "height": 68,
   "rotation": 0,
   "selrect": {
     "x": 876.0000000000001,
-    "y": 37813.5,
+    "y": 37732.5,
     "width": 767.9999999999999,
     "height": 68,
     "x1": 876.0000000000001,
-    "y1": 37813.5,
+    "y1": 37732.5,
     "x2": 1644,
-    "y2": 37881.5
+    "y2": 37800.5
   },
   "points": [
     {
       "x": 876,
-      "y": 37813.5
+      "y": 37732.5
     },
     {
       "x": 1643.9999999999998,
-      "y": 37813.5
+      "y": 37732.5
     },
     {
       "x": 1643.9999999999998,
-      "y": 37881.5
+      "y": 37800.5
     },
     {
       "x": 876,
-      "y": 37881.5
+      "y": 37800.5
     }
   ],
   "transform": {
@@ -85,7 +85,7 @@
                   }
                 ],
                 "fontFamily": "Arimo",
-                "text": "Tracks 1 to 4 become Guitar, Boom, RC20 and Vox, each with an Ed's Rack sound. Your other effects, tempo and pedal setup stay."
+                "text": "Tracks 1 to 4 become Guitar, Boom, RC20 and Vox, with their inputs and Ed's Rack sounds. RC20 has no effects."
               }
             ],
             "textTransform": "none",
@@ -115,13 +115,13 @@
   "positionData": [
     {
       "x": 876.0000000000001,
-      "y": 37844.05000305176,
-      "width": 752.11669921875,
-      "height": 27.5,
+      "y": 37762.5,
+      "width": 731.4609375,
+      "height": 26.5,
       "x1": 0,
-      "y1": 3.0500030517578125,
-      "x2": 752.11669921875,
-      "y2": 30.550003051757812,
+      "y1": 3.5,
+      "x2": 731.4609375,
+      "y2": 30,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "24px",
@@ -135,18 +135,18 @@
         }
       ],
       "direction": "ltr",
-      "fontFamily": "\"Arimo\"",
-      "text": "Tracks 1 to 4 become Guitar, Boom, RC20 and Vox, each with an Ed's "
+      "fontFamily": "Arimo",
+      "text": "Tracks 1 to 4 become Guitar, Boom, RC20 and Vox, with their inputs "
     },
     {
       "x": 876.0000000000001,
-      "y": 37877.649993896484,
-      "width": 640.0166625976562,
-      "height": 27.5,
+      "y": 37796.09375,
+      "width": 475.078125,
+      "height": 26.5,
       "x1": 0,
-      "y1": 36.649993896484375,
-      "x2": 640.0166625976562,
-      "y2": 64.14999389648438,
+      "y1": 37.09375,
+      "x2": 475.078125,
+      "y2": 63.59375,
       "fontStyle": "normal",
       "textTransform": "none",
       "fontSize": "24px",
@@ -160,8 +160,8 @@
         }
       ],
       "direction": "ltr",
-      "fontFamily": "\"Arimo\"",
-      "text": "Rack sound. Your other effects, tempo and pedal setup stay."
+      "fontFamily": "Arimo",
+      "text": "and Ed's Rack sounds. RC20 has no effects."
     }
   ]
 }
